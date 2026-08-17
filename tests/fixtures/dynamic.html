@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Fixture — dynamic value</title>
+    <style>
+      body { font: 16px/1.6 system-ui, sans-serif; max-width: 520px; margin: 60px auto; }
+      .val { font-size: 32px; font-weight: 700; }
+    </style>
+  </head>
+  <body>
+    <h1>Live counter</h1>
+    <!-- Mutates in place without navigation — exercises live MutationObserver mode. -->
+    <div class="val" data-testid="counter" id="counter">0</div>
+    <button id="bump">+1 now</button>
+    <script>
+      let n = 0;
+      const el = document.getElementById('counter');
+      setInterval(() => {
+        n += 1;
+        el.textContent = String(n);
+      }, 4000);
+      document.getElementById('bump').addEventListener('click', () => {
+        n += 1;
+        el.textContent = String(n);
+      });
+    </script>
+  </body>
+</html>

@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>AutoRefreshPage — test fixtures</title>
+    <style>
+      body { font: 15px/1.6 system-ui, sans-serif; max-width: 640px; margin: 40px auto; padding: 0 16px; }
+      li { margin: 6px 0; }
+      code { background: #f3f4f6; padding: 1px 4px; border-radius: 4px; }
+    </style>
+  </head>
+  <body>
+    <h1>AutoRefreshPage test fixtures</h1>
+    <p>Open these local pages while the unpacked extension is loaded to exercise monitoring. Serve them
+      with any static server (e.g. <code>npx serve tests/fixtures</code>) or open the files directly.</p>
+    <ul>
+      <li><a href="./price.html">price.html</a> — a price that changes on each reload (number conditions).</li>
+      <li><a href="./stock.html">stock.html</a> — a status badge that appears/disappears (presence).</li>
+      <li><a href="./numbers.html">numbers.html</a> — US / European / Swiss number formats (parser).</li>
+      <li><a href="./dynamic.html">dynamic.html</a> — a value that mutates without navigation (live mode).</li>
+      <li><a href="./form.html">form.html</a> — an editable form (modified-form protection).</li>
+    </ul>
+  </body>
+</html>

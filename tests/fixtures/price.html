@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Fixture — price</title>
+    <style>
+      body { font: 16px/1.6 system-ui, sans-serif; max-width: 520px; margin: 60px auto; }
+      .price { font-size: 40px; font-weight: 700; color: #16a34a; }
+      .muted { color: #6b7280; }
+    </style>
+  </head>
+  <body>
+    <h1>Widget XL</h1>
+    <!-- Price changes on each reload so numeric conditions can be exercised. -->
+    <div class="price" data-testid="price" id="price">$0.00</div>
+    <p class="muted">Reloaded at <span id="ts"></span></p>
+    <script>
+      // Deterministic-ish pseudo-random price seeded by minute, so reloads differ.
+      const base = 80 + Math.floor(Math.random() * 60);
+      const cents = Math.floor(Math.random() * 100);
+      document.getElementById('price').textContent =
+        '$' + base.toLocaleString('en-US') + '.' + String(cents).padStart(2, '0');
+      document.getElementById('ts').textContent = new Date().toLocaleTimeString();
+    </script>
+  </body>
+</html>

@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Fixture — form protection</title>
+    <style>
+      body { font: 16px/1.6 system-ui, sans-serif; max-width: 520px; margin: 60px auto; }
+      input, textarea { display: block; width: 100%; margin: 8px 0 16px; padding: 8px; }
+    </style>
+  </head>
+  <body>
+    <h1>Editable form</h1>
+    <p>Start an auto-refresh job on this tab, then type below. With site access granted, the refresh
+      should be postponed while you edit and resume after the quiet period.</p>
+    <label>Name <input type="text" name="name" /></label>
+    <label>Notes <textarea name="notes" rows="4"></textarea></label>
+    <label>Editable region <div contenteditable="true" style="border:1px solid #ccc;padding:8px;min-height:40px"></div></label>
+  </body>
+</html>

@@ -1,0 +1,39 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Type-check
+        run: npm run typecheck
+
+      - name: Unit tests
+        run: npm test
+
+      - name: Build
+        run: npm run build
+
+      - name: Verify no outbound-call primitives in the bundle
+        run: |
+          set -e
+          if grep -rEn "fetch\(|XMLHttpRequest|WebSocket|EventSource|sendBeacon" dist --include=*.js ; then
+            echo "::error::Found an outbound-call primitive in the production bundle."
+            exit 1
+          fi
+          echo "Bundle is clean: no fetch/XHR/WebSocket/EventSource/sendBeacon."
