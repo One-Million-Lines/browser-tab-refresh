@@ -101,8 +101,63 @@ input[type='number'], input[type='text'], input[type='datetime-local'], select {
 .disclosure[open] summary { margin-bottom: 10px; }
 
 .footer { display: flex; justify-content: space-between; align-items: center; margin-top: 10px; font-size: 12px; }
+.footer-links { display: flex; align-items: center; gap: 10px; }
 .notice { background: var(--chip); border-radius: 8px; padding: 10px; color: var(--muted); font-size: 13px; }
 .badge-local { font-size: 11px; color: var(--ok); font-weight: 700; }
 .hint { font-size: 11px; color: var(--muted); margin-top: -4px; margin-bottom: 10px; }
 .snooze { display: flex; gap: 6px; margin-top: 8px; }
 .snooze button { flex: 1; font-size: 12px; padding: 6px 0; }
+.feedback-modal {
+  position: fixed;
+  inset: 0;
+  background: rgba(15, 23, 42, 0.45);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 12px;
+}
+.feedback-card {
+  width: 100%;
+  max-width: 340px;
+  background: var(--bg);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.2);
+}
+.feedback-head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 8px;
+}
+.feedback-textarea {
+  min-height: 110px;
+  resize: vertical;
+  font: inherit;
+  color: var(--fg);
+  background: var(--bg);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 8px;
+  width: 100%;
+}
+.feedback-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 8px;
+}
+.feedback-error {
+  color: var(--alert);
+  font-size: 12px;
+}
+.feedback-honeypot {
+  position: absolute;
+  left: -9999px;
+  opacity: 0;
+  height: 0;
+  overflow: hidden;
+}
