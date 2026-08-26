@@ -10,6 +10,7 @@ import {
 import { defaultActions, defaultInteraction, defaultRefresh, defaultSchedule } from '../shared/defaults';
 import { isSupportedUrl } from '../shared/url-rules';
 import { createJob } from './job-controller';
+import { t } from '../shared/i18n';
 
 /** Profile helpers (spec 4.13): save a job's config as a reusable profile and
  * apply a profile to the active tab. */
@@ -27,7 +28,7 @@ export async function saveProfileFromJob(name: string, jobId?: string): Promise<
   const profile: RefreshProfile = {
     schemaVersion: SCHEMA_VERSION,
     id: crypto.randomUUID(),
-    name: name.trim() || 'Profile',
+    name: name.trim() || t('defaultProfileName'),
     schedule: source?.schedule ?? defaultSchedule(settings),
     refresh: source?.refresh ?? defaultRefresh(settings),
     interaction: source?.interaction ?? defaultInteraction(settings),

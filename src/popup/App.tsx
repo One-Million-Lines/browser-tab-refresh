@@ -14,12 +14,14 @@ import {
   startPicker,
 } from '../ui/client';
 import { formatDuration, formatClock, statusLabel, statusTone, jobSummary, monitorSummary } from '../ui/format';
+import { t } from '../shared/i18n';
+import { RELEASE_VERSION } from '../config';
 
 type Unit = 'seconds' | 'minutes' | 'hours';
 const UNIT_MS: Record<Unit, number> = { seconds: 1000, minutes: 60_000, hours: 3_600_000 };
 const FEEDBACK_API_URL = 'https://api.onemillionlines.com/api/extension-feedback';
 const FEEDBACK_EXTENSION = 'browser-tab-refresh';
-const FEEDBACK_VERSION = '1.1.0';
+const FEEDBACK_VERSION = RELEASE_VERSION;
 type FeedbackType = 'bug' | 'suggestion' | 'praise' | 'other';
 
 export function App() {
@@ -33,11 +35,12 @@ export function App() {
   };
 
   useEffect(() => {
+    document.title = t('popupPageTitle');
     void refresh();
   }, []);
 
-  if (loading) return <div class="notice">Loading…</div>;
-  if (!state) return <div class="notice">No active tab.</div>;
+  if (loading) return <div class="notice">{t('loading')}</div>;
+  if (!state) return <div class="notice">{t('noActiveTab')}</div>;
 
   return (
     <div>
@@ -59,7 +62,7 @@ function Header({ state }: { state: CurrentTabState }) {
     <div class="header">
       {state.favIconUrl ? <img src={state.favIconUrl} alt="" /> : <span style="width:20px" />}
       <div style="min-width:0;flex:1">
-        <div class="title">{state.title || 'Current tab'}</div>
+        <div class="title">{state.title || t('currentTab')}</div>
         <div class="host">{hostname(state.url)}</div>
       </div>
     </div>
@@ -133,7 +136,7 @@ function SetupView({ state, onStarted }: { state: CurrentTabState; onStarted: ()
     if (!state.url) return;
     const granted = state.hasHostPermission || (await requestHostPermission(state.url));
     if (!granted) {
-      alert('Site access was not granted. You can still use refresh-only mode.');
+      alert(t('siteAccessDenied'));
       return;
     }
     await startPicker(state.tabId);
@@ -144,23 +147,22 @@ function SetupView({ state, onStarted }: { state: CurrentTabState; onStarted: ()
     <div>
       <div class="tabs">
         <button class={mode === 'refresh' ? 'active' : ''} onClick={() => setMode('refresh')}>
-          Refresh
+          {t('tabRefresh')}
         </button>
         <button class={mode === 'monitor' ? 'active' : ''} onClick={() => setMode('monitor')}>
-          Monitor
+          {t('tabMonitor')}
         </button>
       </div>
 
       {mode === 'monitor' ? (
         <div>
           <div class="notice" style="margin-bottom:12px">
-            Watch a specific element for changes — a price, a status, a phrase, or a count. Nothing is
-            sent anywhere.
+            {t('monitorIntro')}
           </div>
           <button class="btn primary" onClick={startMonitor}>
-            Select element to monitor
+            {t('selectElementToMonitor')}
           </button>
-          <div class="hint">You'll be asked for access to this site so the page can be read locally.</div>
+          <div class="hint">{t('siteAccessHint')}</div>
         </div>
       ) : (
         <div>
@@ -174,8 +176,8 @@ function SetupView({ state, onStarted }: { state: CurrentTabState; onStarted: ()
                     setPresetMs(p.ms);
                   }}
                 >
-                  {p.label}
-                  {p.fast && <span class="fast">fast</span>}
+                  {intervalPresetLabel(p.ms)}
+                  {p.fast && <span class="fast">{t('fastBadge')}</span>}
                 </button>
               ))}
             </div>
@@ -184,18 +186,18 @@ function SetupView({ state, onStarted }: { state: CurrentTabState; onStarted: ()
           <div class="row">
             <label class="switch">
               <input type="checkbox" checked={random} onChange={(e) => setRandom((e.target as HTMLInputElement).checked)} />
-              Random interval
+              {t('randomInterval')}
             </label>
           </div>
 
           {random ? (
             <div class="row">
               <label class="field">
-                Min (seconds)
+                {t('minSeconds')}
                 <input type="number" min={5} value={minVal} onInput={(e) => setMinVal(Number((e.target as HTMLInputElement).value))} />
               </label>
               <label class="field">
-                Max (seconds)
+                {t('maxSeconds')}
                 <input type="number" min={5} value={maxVal} onInput={(e) => setMaxVal(Number((e.target as HTMLInputElement).value))} />
               </label>
             </div>
@@ -203,15 +205,15 @@ function SetupView({ state, onStarted }: { state: CurrentTabState; onStarted: ()
             <div class="row">
               <label class="switch">
                 <input type="checkbox" checked={useCustom} onChange={(e) => setUseCustom((e.target as HTMLInputElement).checked)} />
-                Custom
+                {t('custom')}
               </label>
               {useCustom && (
                 <>
                   <input type="number" min={1} value={customVal} onInput={(e) => setCustomVal(Number((e.target as HTMLInputElement).value))} />
                   <select value={customUnit} onChange={(e) => setCustomUnit((e.target as HTMLSelectElement).value as Unit)}>
-                    <option value="seconds">seconds</option>
-                    <option value="minutes">minutes</option>
-                    <option value="hours">hours</option>
+                    <option value="seconds">{t('unitSeconds')}</option>
+                    <option value="minutes">{t('unitMinutes')}</option>
+                    <option value="hours">{t('unitHours')}</option>
                   </select>
                 </>
               )}
@@ -220,49 +222,49 @@ function SetupView({ state, onStarted }: { state: CurrentTabState; onStarted: ()
 
           {(isFast || randFast) && (
             <div class="hint">
-              Fast mode (under 30s) is best effort — inactive tabs, sleep, or throttling can delay it.
+              {t('fastModeHint')}
             </div>
           )}
 
           <label class="switch" style="margin-bottom:12px">
             <input type="checkbox" checked={bypassCache} onChange={(e) => setBypassCache((e.target as HTMLInputElement).checked)} />
-            Hard reload (bypass cache)
+            {t('hardReloadBypassCache')}
           </label>
 
           <button class="btn primary" onClick={start} disabled={busy}>
-            {busy ? 'Starting…' : 'Start auto refresh'}
+            {busy ? t('starting') : t('startAutoRefresh')}
           </button>
 
           <button class="btn block ghost" style="margin-top:8px" onClick={() => setMode('monitor')}>
-            Monitor part of page…
+            {t('monitorPartPage')}
           </button>
 
           <details class="disclosure">
-            <summary>Advanced options</summary>
+            <summary>{t('advancedOptions')}</summary>
             <label class="field" style="margin-bottom:10px">
-              Apply to
+              {t('applyTo')}
               <select value={target} onChange={(e) => setTarget((e.target as HTMLSelectElement).value as CreateJobInput['target'])}>
-                <option value="current">This tab</option>
-                <option value="same_domain">All tabs on this site</option>
-                <option value="window">All tabs in this window</option>
-                <option value="all">All browser tabs</option>
+                <option value="current">{t('targetThisTab')}</option>
+                <option value="same_domain">{t('targetSameDomain')}</option>
+                <option value="window">{t('targetWindow')}</option>
+                <option value="all">{t('targetAll')}</option>
               </select>
             </label>
             <label class="field" style="margin-bottom:10px">
-              Refresh only when tab is
+              {t('refreshWhen')}
               <select value={activityPolicy} onChange={(e) => setActivityPolicy((e.target as HTMLSelectElement).value as any)}>
-                <option value="always">Always</option>
-                <option value="active_only">Active (focused)</option>
-                <option value="inactive_only">Inactive (background)</option>
+                <option value="always">{t('policyAlways')}</option>
+                <option value="active_only">{t('policyActive')}</option>
+                <option value="inactive_only">{t('policyInactive')}</option>
               </select>
             </label>
             <label class="field">
-              Stop after N refreshes (optional)
+              {t('stopAfterN')}
               <input
                 type="number"
                 min={1}
                 value={maxRefreshes}
-                placeholder="unlimited"
+                placeholder={t('placeholderUnlimited')}
                 onInput={(e) => {
                   const v = (e.target as HTMLInputElement).value;
                   setMaxRefreshes(v ? Number(v) : '');
@@ -308,35 +310,35 @@ function ActiveView({ state, onChange }: { state: CurrentTabState; onChange: () 
   return (
     <div>
       <div class={`countdown ${statusTone(job.status)}`}>
-        {paused ? 'Paused' : job.status === 'matched' ? '⚑' : formatDuration(remaining)}
+        {paused ? t('statusPaused') : job.status === 'matched' ? '⚑' : formatDuration(remaining)}
       </div>
       <div class={`status ${statusTone(job.status)}`}>{statusLabel(job.status)}</div>
 
       <div class="meta">
-        <div class="line"><span>Schedule</span><span>{jobSummary(job)}</span></div>
-        <div class="line"><span>Last refresh</span><span>{formatClock(job.runtime.lastCompletedAt)}</span></div>
+        <div class="line"><span>{t('labelSchedule')}</span><span>{jobSummary(job)}</span></div>
+        <div class="line"><span>{t('lastRefresh')}</span><span>{formatClock(job.runtime.lastCompletedAt)}</span></div>
         <div class="line">
-          <span>Refreshes</span>
+          <span>{t('labelRefreshes')}</span>
           <span>
             {job.counters.refreshCount}
             {job.schedule.maxRefreshes ? ` / ${job.schedule.maxRefreshes}` : ''}
           </span>
         </div>
         {monitor && (
-          <div class="line"><span>Watching</span><span style="max-width:200px;text-align:right">{monitor}</span></div>
+          <div class="line"><span>{t('labelWatching')}</span><span style="max-width:200px;text-align:right">{monitor}</span></div>
         )}
       </div>
 
       <div class="btn-row">
-        <button class="btn" onClick={() => act('refresh_now')}>Refresh now</button>
-        <button class="btn" onClick={() => act(paused ? 'resume' : 'pause')}>{paused ? 'Resume' : 'Pause'}</button>
-        <button class="btn danger" onClick={() => act('stop')}>Stop</button>
+        <button class="btn" onClick={() => act('refresh_now')}>{t('refreshNow')}</button>
+        <button class="btn" onClick={() => act(paused ? 'resume' : 'pause')}>{paused ? t('resume') : t('pause')}</button>
+        <button class="btn danger" onClick={() => act('stop')}>{t('stop')}</button>
       </div>
 
       <div class="snooze">
-        <button class="btn" onClick={() => snooze(5 * 60_000)}>Snooze 5m</button>
-        <button class="btn" onClick={() => snooze(15 * 60_000)}>15m</button>
-        <button class="btn" onClick={() => snooze(60 * 60_000)}>1h</button>
+        <button class="btn" onClick={() => snooze(5 * 60_000)}>{t('snooze5m')}</button>
+        <button class="btn" onClick={() => snooze(15 * 60_000)}>{t('snooze15m')}</button>
+        <button class="btn" onClick={() => snooze(60 * 60_000)}>{t('snooze1h')}</button>
       </div>
     </div>
   );
@@ -348,13 +350,13 @@ function Footer() {
   return (
     <>
       <div class="footer">
-        <span class="badge-local">● Local only</span>
+        <span class="badge-local">{t('localOnly')}</span>
         <div class="footer-links">
           <a href="#" onClick={(e) => { e.preventDefault(); setFeedbackOpen(true); }}>
-            Feedback
+            {t('feedback')}
           </a>
           <a href="#" onClick={(e) => { e.preventDefault(); void openDashboard(); }}>
-            Dashboard & history
+            {t('dashboardHistory')}
           </a>
         </div>
       </div>
@@ -374,7 +376,7 @@ function FeedbackModal({ onClose }: { onClose: () => void }) {
   const submit = async () => {
     const text = description.trim();
     if (!text) {
-      setError('Please describe your feedback.');
+      setError(t('feedbackErrorDescribe'));
       return;
     }
     setSubmitting(true);
@@ -397,7 +399,7 @@ function FeedbackModal({ onClose }: { onClose: () => void }) {
       setDescription('');
       setHoneypot('');
     } catch {
-      setError('Could not send feedback. Please try again.');
+      setError(t('feedbackErrorSend'));
     } finally {
       setSubmitting(false);
     }
@@ -408,38 +410,38 @@ function FeedbackModal({ onClose }: { onClose: () => void }) {
       <div class="feedback-card">
         <div class="feedback-head">
           <div>
-            <div class="title">Send feedback</div>
-            <div class="host">Help improve AutoRefreshPage</div>
+            <div class="title">{t('sendFeedbackTitle')}</div>
+            <div class="host">{t('sendFeedbackSubtitle')}</div>
           </div>
-          <button class="btn ghost" onClick={onClose}>Close</button>
+          <button class="btn ghost" onClick={onClose}>{t('close')}</button>
         </div>
         {success ? (
           <div class="notice">
-            Thanks — your feedback was sent.
+            {t('feedbackThanks')}
           </div>
         ) : (
           <>
             <label class="field">
-              Feedback type
+              {t('feedbackType')}
               <select value={type} onChange={(e) => setType((e.target as HTMLSelectElement).value as FeedbackType)}>
-                <option value="bug">Bug report</option>
-                <option value="suggestion">Suggestion</option>
-                <option value="praise">Praise</option>
-                <option value="other">Other</option>
+                <option value="bug">{t('feedbackBug')}</option>
+                <option value="suggestion">{t('feedbackSuggestion')}</option>
+                <option value="praise">{t('feedbackPraise')}</option>
+                <option value="other">{t('feedbackOther')}</option>
               </select>
             </label>
             <label class="field">
-              Description
+              {t('description')}
               <textarea
                 class="feedback-textarea"
-                placeholder="Describe your feedback…"
+                placeholder={t('feedbackPlaceholder')}
                 maxLength={2000}
                 value={description}
                 onInput={(e) => setDescription((e.target as HTMLTextAreaElement).value)}
               />
             </label>
             <label class="feedback-honeypot" aria-hidden="true">
-              Leave this empty
+              {t('leaveEmpty')}
               <input
                 type="text"
                 tabIndex={-1}
@@ -453,12 +455,12 @@ function FeedbackModal({ onClose }: { onClose: () => void }) {
         )}
         <div class="feedback-actions">
           {success ? (
-            <button class="btn primary" onClick={onClose}>Done</button>
+            <button class="btn primary" onClick={onClose}>{t('done')}</button>
           ) : (
             <>
-              <button class="btn ghost" onClick={onClose} disabled={submitting}>Cancel</button>
+              <button class="btn ghost" onClick={onClose} disabled={submitting}>{t('cancel')}</button>
               <button class="btn primary" onClick={submit} disabled={submitting}>
-                {submitting ? 'Sending…' : 'Send feedback'}
+                {submitting ? t('sending') : t('sendFeedback')}
               </button>
             </>
           )}
@@ -466,6 +468,29 @@ function FeedbackModal({ onClose }: { onClose: () => void }) {
       </div>
     </div>
   );
+}
+
+function intervalPresetLabel(ms: number): string {
+  switch (ms) {
+    case 5_000:
+      return t('preset5s');
+    case 10_000:
+      return t('preset10s');
+    case 30_000:
+      return t('preset30s');
+    case 60_000:
+      return t('preset1m');
+    case 300_000:
+      return t('preset5m');
+    case 900_000:
+      return t('preset15m');
+    case 1_800_000:
+      return t('preset30m');
+    case 3_600_000:
+      return t('preset1h');
+    default:
+      return formatDuration(ms);
+  }
 }
 
 function hostname(url?: string): string {

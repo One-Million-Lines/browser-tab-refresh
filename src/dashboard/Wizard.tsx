@@ -9,6 +9,7 @@ import type { CreateJobInput } from '../shared/messages';
 import { defaultNormalization } from '../shared/normalization';
 import { INTERVAL_PRESETS } from '../shared/constants';
 import { createJob, previewExtraction } from '../ui/client';
+import { t } from '../shared/i18n';
 
 /** Pending picker payload stored by the service worker after an element pick. */
 export interface PendingPicker {
@@ -23,52 +24,52 @@ export interface PendingPicker {
   matchCount: number;
 }
 
-const OPS_BY_MODE: Record<ExtractionMode, { op: ConditionOperator; label: string; input: 'none' | 'text' | 'number' }[]> = {
+const OPS_BY_MODE: Record<ExtractionMode, { op: ConditionOperator; labelKey: string; input: 'none' | 'text' | 'number' }[]> = {
   text: [
-    { op: 'text_any_change', label: 'changes at all', input: 'none' },
-    { op: 'text_contains', label: 'contains', input: 'text' },
-    { op: 'text_not_contains', label: 'no longer contains', input: 'text' },
-    { op: 'text_equals', label: 'equals', input: 'text' },
-    { op: 'text_appears', label: 'a phrase appears', input: 'text' },
-    { op: 'text_disappears', label: 'a phrase disappears', input: 'text' },
-    { op: 'text_matches_regex', label: 'matches regex', input: 'text' },
+    { op: 'text_any_change', labelKey: 'opChangesAtAll', input: 'none' },
+    { op: 'text_contains', labelKey: 'opContains', input: 'text' },
+    { op: 'text_not_contains', labelKey: 'opNoLongerContains', input: 'text' },
+    { op: 'text_equals', labelKey: 'opEquals', input: 'text' },
+    { op: 'text_appears', labelKey: 'opPhraseAppears', input: 'text' },
+    { op: 'text_disappears', labelKey: 'opPhraseDisappears', input: 'text' },
+    { op: 'text_matches_regex', labelKey: 'opMatchesRegex', input: 'text' },
   ],
   number: [
-    { op: 'num_any_change', label: 'changes at all', input: 'none' },
-    { op: 'num_increases', label: 'increases', input: 'none' },
-    { op: 'num_decreases', label: 'decreases', input: 'none' },
-    { op: 'num_greater_than', label: 'goes above', input: 'number' },
-    { op: 'num_less_than', label: 'drops below', input: 'number' },
-    { op: 'num_crosses_above', label: 'crosses above', input: 'number' },
-    { op: 'num_crosses_below', label: 'crosses below', input: 'number' },
-    { op: 'num_changes_by_pct', label: 'changes by at least (%)', input: 'number' },
+    { op: 'num_any_change', labelKey: 'opChangesAtAll', input: 'none' },
+    { op: 'num_increases', labelKey: 'opIncreases', input: 'none' },
+    { op: 'num_decreases', labelKey: 'opDecreases', input: 'none' },
+    { op: 'num_greater_than', labelKey: 'opGoesAbove', input: 'number' },
+    { op: 'num_less_than', labelKey: 'opDropsBelow', input: 'number' },
+    { op: 'num_crosses_above', labelKey: 'opCrossesAbove', input: 'number' },
+    { op: 'num_crosses_below', labelKey: 'opCrossesBelow', input: 'number' },
+    { op: 'num_changes_by_pct', labelKey: 'opChangesByAtLeastPct', input: 'number' },
   ],
   existence: [
-    { op: 'element_appears', label: 'appears', input: 'none' },
-    { op: 'element_disappears', label: 'disappears', input: 'none' },
+    { op: 'element_appears', labelKey: 'opAppears', input: 'none' },
+    { op: 'element_disappears', labelKey: 'opDisappears', input: 'none' },
   ],
   count: [
-    { op: 'count_changes', label: 'changes', input: 'none' },
-    { op: 'count_increases', label: 'increases', input: 'none' },
-    { op: 'count_decreases', label: 'decreases', input: 'none' },
-    { op: 'count_greater_than', label: 'is above', input: 'number' },
-    { op: 'count_less_than', label: 'is below', input: 'number' },
+    { op: 'count_changes', labelKey: 'opChanges', input: 'none' },
+    { op: 'count_increases', labelKey: 'opIncreases', input: 'none' },
+    { op: 'count_decreases', labelKey: 'opDecreases', input: 'none' },
+    { op: 'count_greater_than', labelKey: 'opIsAbove', input: 'number' },
+    { op: 'count_less_than', labelKey: 'opIsBelow', input: 'number' },
   ],
   attribute: [
-    { op: 'text_any_change', label: 'changes at all', input: 'none' },
-    { op: 'text_equals', label: 'equals', input: 'text' },
-    { op: 'text_contains', label: 'contains', input: 'text' },
+    { op: 'text_any_change', labelKey: 'opChangesAtAll', input: 'none' },
+    { op: 'text_equals', labelKey: 'opEquals', input: 'text' },
+    { op: 'text_contains', labelKey: 'opContains', input: 'text' },
   ],
-  html: [{ op: 'text_any_change', label: 'changes at all', input: 'none' }],
+  html: [{ op: 'text_any_change', labelKey: 'opChangesAtAll', input: 'none' }],
 };
 
-const VALUE_LABELS: Record<ExtractionMode, string> = {
-  text: 'Text',
-  number: 'Number / price',
-  existence: 'Whether it exists',
-  count: 'How many match',
-  attribute: 'An attribute',
-  html: 'Inner HTML',
+const VALUE_LABEL_KEYS: Record<ExtractionMode, string> = {
+  text: 'valueText',
+  number: 'valueNumberPrice',
+  existence: 'valueExists',
+  count: 'valueCount',
+  attribute: 'valueAttribute',
+  html: 'valueInnerHtml',
 };
 
 export function Wizard({ pending, onDone }: { pending: PendingPicker; onDone: () => void }) {
@@ -127,17 +128,17 @@ export function Wizard({ pending, onDone }: { pending: PendingPicker; onDone: ()
         const v = res.value;
         setPreview(
           v.kind === 'number'
-            ? `Parsed number: ${v.number} (from “${v.raw}”)`
+            ? t('previewParsedNumber', [String(v.number), v.raw ?? ''])
             : v.kind === 'boolean'
               ? v.bool
-                ? 'Element is present'
-                : 'Element is absent'
+                ? t('previewElementPresent')
+                : t('previewElementAbsent')
               : v.kind === 'count'
-                ? `${v.count} matching element(s)`
-                : `“${(v.text ?? '').slice(0, 200)}”`,
+                ? t('previewMatchingElements', String(v.count))
+                : t('quotedText', (v.text ?? '').slice(0, 200)),
         );
       } else {
-        setPreview(`Could not read a value (${res?.error ?? 'unknown'}).`);
+        setPreview(t('previewReadFailed', res?.error ?? t('unknown')));
       }
     } finally {
       setBusy(false);
@@ -176,59 +177,59 @@ export function Wizard({ pending, onDone }: { pending: PendingPicker; onDone: ()
   };
 
   const opDef = ops.find((o) => o.op === op) ?? ops[0];
-  const reviewSentence = buildReview({ mode, op, opLabel: opDef.label, condValue, intervalMs, liveMode, onMatch });
+  const reviewSentence = buildReview({ mode, opLabel: t(opDef.labelKey), condValue, intervalMs, liveMode, onMatch });
 
   return (
     <div class="panel">
       <div class="banner">
-        Selected on <b>{host(pending.url)}</b>: <code>{pending.descriptor?.cssSelector}</code>{' '}
-        {pending.matchCount > 1 && <span class="tone-alert">· matches {pending.matchCount} elements</span>}
+        {t('selectedOn')} <b>{host(pending.url)}</b>: <code>{pending.descriptor?.cssSelector}</code>{' '}
+        {pending.matchCount > 1 && <span class="tone-alert">{t('matchesElements', String(pending.matchCount))}</span>}
       </div>
 
       <div class="wizard-steps">
-        {['Value', 'Condition', 'Frequency', 'Alert', 'Review'].map((s, i) => (
-          <span class={`step ${step === i + 1 ? 'active' : ''}`}>{i + 1}. {s}</span>
+        {['wizardStepValue', 'wizardStepCondition', 'wizardStepFrequency', 'wizardStepAlert', 'wizardStepReview'].map((key, i) => (
+          <span class={`step ${step === i + 1 ? 'active' : ''}`}>{i + 1}. {t(key)}</span>
         ))}
       </div>
 
       {step === 1 && (
         <div>
-          <h2>What should I watch on this element?</h2>
+          <h2>{t('wizardWatchQuestion')}</h2>
           <div class="chips" style="margin-bottom:12px">
-            {(Object.keys(VALUE_LABELS) as ExtractionMode[])
+            {(Object.keys(VALUE_LABEL_KEYS) as ExtractionMode[])
               .filter((m) => m !== 'html')
               .map((m) => (
                 <button class={`chip ${mode === m ? 'active' : ''}`} onClick={() => setMode(m)}>
-                  {VALUE_LABELS[m]}
+                  {t(VALUE_LABEL_KEYS[m])}
                 </button>
               ))}
           </div>
           {mode === 'attribute' && (
             <label class="field">
-              Attribute name
+              {t('attributeName')}
               <input value={attributeName} onInput={(e) => setAttributeName((e.target as HTMLInputElement).value)} />
             </label>
           )}
-          <div class="preview">Sample: {pending.sampleText ? `“${pending.sampleText.slice(0, 160)}”` : '(empty)'}</div>
-          <button class="btn" onClick={runPreview} disabled={busy}>Test on page</button>
+          <div class="preview">{t('sampleValue', pending.sampleText ? `“${pending.sampleText.slice(0, 160)}”` : t('emptyValue'))}</div>
+          <button class="btn" onClick={runPreview} disabled={busy}>{t('testOnPage')}</button>
           {preview && <div class="preview" style="margin-top:10px">{preview}</div>}
         </div>
       )}
 
       {step === 2 && (
         <div>
-          <h2>Alert me when the value…</h2>
+          <h2>{t('wizardAlertWhen')}</h2>
           <label class="field">
-            Condition
+            {t('condition')}
             <select value={op} onChange={(e) => setOp((e.target as HTMLSelectElement).value as ConditionOperator)}>
               {ops.map((o) => (
-                <option value={o.op}>{o.label}</option>
+                <option value={o.op}>{t(o.labelKey)}</option>
               ))}
             </select>
           </label>
           {opDef.input !== 'none' && (
             <label class="field">
-              {opDef.input === 'number' ? 'Value' : 'Text'}
+              {opDef.input === 'number' ? t('value') : t('text')}
               <input
                 type={opDef.input === 'number' ? 'number' : 'text'}
                 value={condValue}
@@ -239,18 +240,18 @@ export function Wizard({ pending, onDone }: { pending: PendingPicker; onDone: ()
           {(mode === 'text' || mode === 'attribute') && (
             <label class="switch">
               <input type="checkbox" checked={ignoreCase} onChange={(e) => setIgnoreCase((e.target as HTMLInputElement).checked)} />
-              Ignore capitalization
+              {t('ignoreCapitalization')}
             </label>
           )}
           <label class="field">
-            Baseline
+            {t('baseline')}
             <select value={baselineMode} onChange={(e) => setBaselineMode((e.target as HTMLSelectElement).value as any)}>
-              <option value="rolling">Compare with the previous check</option>
-              <option value="original">Compare with the first value</option>
+              <option value="rolling">{t('baselinePrevious')}</option>
+              <option value="original">{t('baselineFirst')}</option>
             </select>
           </label>
           <label class="field">
-            Require the condition to hold for N checks
+            {t('stableChecks')}
             <input type="number" min={1} max={5} value={stableChecks} onInput={(e) => setStableChecks(Number((e.target as HTMLInputElement).value))} />
           </label>
         </div>
@@ -258,16 +259,16 @@ export function Wizard({ pending, onDone }: { pending: PendingPicker; onDone: ()
 
       {step === 3 && (
         <div>
-          <h2>How often should I check?</h2>
+          <h2>{t('wizardFrequencyQuestion')}</h2>
           <label class="switch">
             <input type="checkbox" checked={liveMode} onChange={(e) => setLiveMode((e.target as HTMLInputElement).checked)} />
-            Watch live without reloading (best for single-page apps)
+            {t('watchLive')}
           </label>
           {!liveMode && (
             <div class="chips">
               {INTERVAL_PRESETS.filter((p) => !p.fast).map((p) => (
                 <button class={`chip ${intervalMs === p.ms ? 'active' : ''}`} onClick={() => setIntervalMs(p.ms)}>
-                  {p.label}
+                  {intervalPresetLabel(p.ms)}
                 </button>
               ))}
             </div>
@@ -277,47 +278,47 @@ export function Wizard({ pending, onDone }: { pending: PendingPicker; onDone: ()
 
       {step === 4 && (
         <div>
-          <h2>When a change is detected…</h2>
+          <h2>{t('wizardOnChange')}</h2>
           <label class="field">
-            Refresh behavior
+            {t('refreshBehavior')}
             <select value={onMatch} onChange={(e) => setOnMatch((e.target as HTMLSelectElement).value as ActionConfig['onMatch'])}>
-              <option value="notify_stop">Notify me and stop refreshing</option>
-              <option value="notify_pause">Notify me and pause</option>
-              <option value="notify_continue">Notify me and keep refreshing</option>
+              <option value="notify_stop">{t('notifyStop')}</option>
+              <option value="notify_pause">{t('notifyPause')}</option>
+              <option value="notify_continue">{t('notifyContinue')}</option>
             </select>
           </label>
           <label class="switch">
             <input type="checkbox" checked={notify} onChange={(e) => setNotify((e.target as HTMLInputElement).checked)} />
-            Show a desktop notification
+            {t('showDesktopNotification')}
           </label>
           <label class="switch">
             <input type="checkbox" checked={sound} onChange={(e) => setSound((e.target as HTMLInputElement).checked)} />
-            Play a local sound
+            {t('playLocalSound')}
           </label>
           <label class="switch">
             <input type="checkbox" checked={focus} onChange={(e) => setFocus((e.target as HTMLInputElement).checked)} />
-            Focus this tab
+            {t('focusThisTab')}
           </label>
         </div>
       )}
 
       {step === 5 && (
         <div>
-          <h2>Review</h2>
+          <h2>{t('review')}</h2>
           <div class="review">{reviewSentence}</div>
-          <div class="muted" style="margin-bottom:12px">Everything stays on this device. The first value becomes the baseline and never alerts.</div>
+          <div class="muted" style="margin-bottom:12px">{t('reviewPrivacy')}</div>
         </div>
       )}
 
       <div class="btn-row" style="margin-top:16px">
-        {step > 1 && <button class="btn" onClick={() => setStep(step - 1)}>Back</button>}
+        {step > 1 && <button class="btn" onClick={() => setStep(step - 1)}>{t('back')}</button>}
         <span class="spacer" />
-        <button class="btn ghost" onClick={onDone}>Cancel</button>
+        <button class="btn ghost" onClick={onDone}>{t('cancel')}</button>
         {step < 5 ? (
-          <button class="btn primary" onClick={() => setStep(step + 1)}>Next</button>
+          <button class="btn primary" onClick={() => setStep(step + 1)}>{t('next')}</button>
         ) : (
           <button class="btn primary" onClick={create} disabled={busy}>
-            {busy ? 'Creating…' : 'Start monitoring'}
+            {busy ? t('creating') : t('startMonitoring')}
           </button>
         )}
       </div>
@@ -327,30 +328,56 @@ export function Wizard({ pending, onDone }: { pending: PendingPicker; onDone: ()
 
 function buildReview(o: {
   mode: ExtractionMode;
-  op: ConditionOperator;
   opLabel: string;
   condValue: string;
   intervalMs: number;
   liveMode: boolean;
   onMatch: ActionConfig['onMatch'];
 }): string {
-  const freq = o.liveMode ? 'Watch this element live and' : `Every ${humanInterval(o.intervalMs)}, reload this page and`;
+  const freq = o.liveMode
+    ? t('reviewFreqLive')
+    : t('reviewFreqReload', humanInterval(o.intervalMs));
   const valueWord =
-    o.mode === 'number' ? 'the number' : o.mode === 'count' ? 'the match count' : o.mode === 'existence' ? 'the element' : 'the text';
+    o.mode === 'number'
+      ? t('reviewValueNumber')
+      : o.mode === 'count'
+        ? t('reviewValueCount')
+        : o.mode === 'existence'
+          ? t('reviewValueElement')
+          : t('reviewValueText');
   const cond = `${o.opLabel}${o.condValue ? ` ${o.condValue}` : ''}`;
   const after =
     o.onMatch === 'notify_stop'
-      ? 'Stop refreshing after the alert.'
+      ? t('reviewAfterStop')
       : o.onMatch === 'notify_pause'
-        ? 'Pause after the alert.'
-        : 'Keep refreshing after the alert.';
-  return `${freq} notify me when ${valueWord} ${cond}. ${after}`;
+        ? t('reviewAfterPause')
+        : t('reviewAfterContinue');
+  return t('reviewSentence', [freq, valueWord, cond, after]);
 }
 
 function humanInterval(ms: number): string {
-  if (ms % 3_600_000 === 0) return `${ms / 3_600_000} hour(s)`;
-  if (ms % 60_000 === 0) return `${ms / 60_000} minute(s)`;
-  return `${Math.round(ms / 1000)} seconds`;
+  if (ms % 3_600_000 === 0) return t('durationHoursLong', String(ms / 3_600_000));
+  if (ms % 60_000 === 0) return t('durationMinutesLong', String(ms / 60_000));
+  return t('durationSecondsLong', String(Math.round(ms / 1000)));
+}
+
+function intervalPresetLabel(ms: number): string {
+  switch (ms) {
+    case 30_000:
+      return t('preset30s');
+    case 60_000:
+      return t('preset1m');
+    case 300_000:
+      return t('preset5m');
+    case 900_000:
+      return t('preset15m');
+    case 1_800_000:
+      return t('preset30m');
+    case 3_600_000:
+      return t('preset1h');
+    default:
+      return humanInterval(ms);
+  }
 }
 
 function host(url: string): string {

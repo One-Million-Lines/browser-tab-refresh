@@ -6,6 +6,7 @@ import { reconcileGrantedOrigins } from './permissions';
 import { configureContentWatchers, orphanJob } from './job-controller';
 import { updateJobBadge } from './badge';
 import { recordEvent } from './history';
+import { t } from '../shared/i18n';
 
 /**
  * Startup recovery (spec 6.11). Reconciles saved jobs against live tabs, rebuilds
@@ -26,7 +27,7 @@ export async function runStartupRecovery(): Promise<void> {
     }
     await recordEvent({
       type: 'error',
-      message: `Storage migration failed (${migration.error}). Jobs paused; data preserved.`,
+      message: t('historyMigrationFailed', migration.error ?? ''),
     });
     return;
   }

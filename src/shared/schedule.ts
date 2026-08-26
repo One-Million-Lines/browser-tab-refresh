@@ -5,6 +5,7 @@ import {
   FAST_MIN_INTERVAL_MS,
   STANDARD_MIN_INTERVAL_MS,
 } from './constants';
+import { t } from './i18n';
 
 /**
  * Pure scheduling math (spec 6.5). Kept free of chrome APIs so it can be unit
@@ -46,19 +47,19 @@ export function validateSchedule(schedule: ScheduleConfig): ScheduleValidation {
   if (schedule.mode === 'fixed') {
     const v = schedule.intervalMs;
     if (typeof v !== 'number' || !Number.isFinite(v) || v < ABSOLUTE_MIN_INTERVAL_MS) {
-      return { ok: false, error: 'Enter a valid interval.' };
+      return { ok: false, error: t('scheduleErrorValidInterval') };
     }
     if (isFast && v > FAST_MAX_INTERVAL_MS) {
-      return { ok: false, error: 'Fast mode supports 5–29 seconds. Use standard mode for longer.' };
+      return { ok: false, error: t('scheduleErrorFastLong') };
     }
     if (!isFast && v < STANDARD_MIN_INTERVAL_MS) {
       return {
         ok: false,
         error:
-          'Chrome may delay background timers below 30 seconds. Use Fast mode as best effort, or choose 30 seconds or more.',
+          t('scheduleErrorBelow30'),
       };
     }
-    if (v < floor) return { ok: false, error: 'Interval is too short.' };
+    if (v < floor) return { ok: false, error: t('scheduleErrorTooShort') };
     return { ok: true };
   }
 
@@ -71,17 +72,17 @@ export function validateSchedule(schedule: ScheduleConfig): ScheduleValidation {
     !Number.isFinite(min) ||
     !Number.isFinite(max)
   ) {
-    return { ok: false, error: 'Enter both a minimum and maximum.' };
+    return { ok: false, error: t('scheduleErrorMinMax') };
   }
-  if (max < min) return { ok: false, error: 'Maximum must be at least the minimum.' };
+  if (max < min) return { ok: false, error: t('scheduleErrorMaxMin') };
   if (isFast && (min < FAST_MIN_INTERVAL_MS || max > FAST_MAX_INTERVAL_MS)) {
-    return { ok: false, error: 'Fast mode supports 5–29 seconds.' };
+    return { ok: false, error: t('scheduleErrorFastRange') };
   }
   if (!isFast && min < STANDARD_MIN_INTERVAL_MS) {
     return {
       ok: false,
       error:
-        'Chrome may delay background timers below 30 seconds. Use Fast mode, or choose 30 seconds or more.',
+        t('scheduleErrorRandomBelow30'),
     };
   }
   return { ok: true };
@@ -90,19 +91,16 @@ export function validateSchedule(schedule: ScheduleConfig): ScheduleValidation {
 /** Human-readable interval label, e.g. "2–4 minutes" or "30 seconds". */
 export function describeSchedule(schedule: ScheduleConfig): string {
   const fmt = (ms: number) => {
-    if (ms % 3_600_000 === 0) return `${ms / 3_600_000} hour${ms === 3_600_000 ? '' : 's'}`;
-    if (ms % 60_000 === 0) return `${ms / 60_000} minute${ms === 60_000 ? '' : 's'}`;
-    return `${Math.round(ms / 1000)} seconds`;
+    if (ms % 3_600_000 === 0) return t('durationHoursLong', String(ms / 3_600_000));
+    if (ms % 60_000 === 0) return t('durationMinutesLong', String(ms / 60_000));
+    return t('durationSecondsLong', String(Math.round(ms / 1000)));
   };
   if (schedule.mode === 'random') {
     const min = schedule.minIntervalMs ?? 0;
     const max = schedule.maxIntervalMs ?? min;
-    const unitMax = fmt(max);
-    // Collapse shared unit: "2–4 minutes".
-    const minVal = min % 60_000 === 0 ? String(min / 60_000) : `${Math.round(min / 1000)}s`;
-    return `${minVal}–${unitMax}`.replace('s–', '–');
+    return t('scheduleRange', [fmt(min), fmt(max)]);
   }
-  return `every ${fmt(schedule.intervalMs ?? STANDARD_MIN_INTERVAL_MS)}`;
+  return t('scheduleEvery', fmt(schedule.intervalMs ?? STANDARD_MIN_INTERVAL_MS));
 }
 
 export function isFastSchedule(schedule: ScheduleConfig): boolean {

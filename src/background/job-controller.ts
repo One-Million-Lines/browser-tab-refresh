@@ -46,6 +46,7 @@ import {
 } from './notifications';
 import { playAlertSound } from './offscreen';
 import { updateJobBadge } from './badge';
+import { t } from '../shared/i18n';
 
 /**
  * Job controller — owns the full lifecycle and the refresh+monitor cycle. Every
@@ -228,7 +229,7 @@ export async function pauseJob(jobId: string, reason = 'user'): Promise<RefreshJ
   await recordEvent({
     type: 'job_paused',
     job,
-    message: reason === 'user' ? undefined : `Paused: ${reason}`,
+    message: reason === 'user' ? undefined : t('historyPausedReason', reason),
   });
   await updateJobBadge(job);
   return job;
@@ -260,7 +261,7 @@ export async function stopJob(jobId: string, reason = 'user'): Promise<RefreshJo
   await recordEvent({
     type: 'job_stopped',
     job,
-    message: reason === 'user' ? undefined : `Stopped: ${reason}`,
+    message: reason === 'user' ? undefined : t('historyStoppedReason', reason),
   });
   await updateJobBadge(job);
   return job;
@@ -273,7 +274,7 @@ export async function orphanJob(jobId: string): Promise<void> {
   });
   if (!job) return;
   await clearJobAlarm(jobId);
-  await recordEvent({ type: 'job_stopped', job, message: 'The tab was closed, so this job stopped.' });
+  await recordEvent({ type: 'job_stopped', job, message: t('historyTabClosedStopped') });
 }
 
 /* ------------------------------- refresh -------------------------------- */
@@ -315,17 +316,17 @@ export async function runCycle(
     await recordEvent({
       type: 'refresh_delayed',
       job,
-      message: 'This check ran late because Chrome or the computer was inactive.',
+      message: t('historyRefreshDelayed'),
     });
   }
 
   // Deadline / count limits.
   if (job.schedule.stopAt && now >= job.schedule.stopAt) {
-    await stopJob(jobId, 'reached stop time');
+    await stopJob(jobId, t('stopReasonReachedStopTime'));
     return;
   }
   if (job.schedule.maxRefreshes && job.counters.refreshCount >= job.schedule.maxRefreshes) {
-    await stopJob(jobId, 'reached refresh limit');
+    await stopJob(jobId, t('stopReasonReachedRefreshLimit'));
     return;
   }
 
@@ -380,7 +381,7 @@ async function performCycle(
     await chrome.tabs.reload(job.tabId, { bypassCache: job.refresh.bypassCache });
   } catch {
     cancelWaiter(job.tabId);
-    await handleCycleFailure(jobId, gen, 'The tab could not be reloaded.');
+    await handleCycleFailure(jobId, gen, t('errorTabReloadFailed'));
     return;
   }
 
@@ -392,7 +393,7 @@ async function performCycle(
   if (load.error === 'superseded' || load.error === 'cancelled') return;
 
   if (load.timedOut || !load.ok) {
-    await handleCycleFailure(jobId, gen, 'The page took too long to load.');
+    await handleCycleFailure(jobId, gen, t('errorPageLoadTimeout'));
     return;
   }
 
@@ -402,7 +403,7 @@ async function performCycle(
   // Redirect policy.
   const decision = evaluateRedirect(job.targetPolicy, newUrl);
   if (decision === 'pause') {
-    await pauseJob(jobId, 'the page changed to a different address');
+    await pauseJob(jobId, t('pauseReasonAddressChanged'));
     return;
   }
 
@@ -425,7 +426,7 @@ async function performCycle(
 
   // Login/CAPTCHA heuristic (URL-level).
   if (settings.defaults.stopOnCaptchaLogin && looksLikeAuthUrl(newUrl)) {
-    await pauseJob(jobId, 'the page may require your attention');
+    await pauseJob(jobId, t('pauseReasonNeedsAttention'));
     return;
   }
 
@@ -545,7 +546,7 @@ async function evaluateMonitorCycle(
     await recordEvent({
       type: 'selector_recovered',
       job,
-      message: `Recovered selector: ${res.recoveredSelector}`,
+      message: t('historySelectorRecovered', res.recoveredSelector),
     });
   }
 
@@ -677,11 +678,11 @@ async function fireMatch(
 
   // 2. Stop / continue refresh.
   if (actions.onMatch === 'notify_stop') {
-    await stopJob(job.id, 'match');
+    await stopJob(job.id, t('stopReasonMatch'));
     return 'stop';
   }
   if (actions.onMatch === 'notify_pause') {
-    await pauseJob(job.id, 'match');
+    await pauseJob(job.id, t('pauseReasonMatch'));
     return 'pause';
   }
   return 'continue';
@@ -832,7 +833,7 @@ async function maybeNotifyError(job: RefreshJob, message: string): Promise<void>
     await chrome.notifications.create(`AutoRefreshPage:err:${job.id}:${Date.now()}`, {
       type: 'basic',
       iconUrl: chrome.runtime.getURL('icons/icon-128.png'),
-      title: `${job.name} — paused`,
+      title: t('notificationErrorTitle', job.name),
       message,
       silent: true,
     });
@@ -844,7 +845,7 @@ async function maybeNotifyError(job: RefreshJob, message: string): Promise<void>
 function describeValue(v: ExtractedValue | undefined): string {
   if (!v) return '';
   if (v.kind === 'number') return v.raw ?? String(v.number ?? '');
-  if (v.kind === 'boolean') return v.bool ? 'present' : 'absent';
+  if (v.kind === 'boolean') return v.bool ? t('valuePresent') : t('valueAbsent');
   if (v.kind === 'count') return String(v.count ?? 0);
   return v.text ?? '';
 }
@@ -852,15 +853,15 @@ function describeValue(v: ExtractedValue | undefined): string {
 function extractionErrorCopy(error?: string): string {
   switch (error) {
     case 'selector_missing':
-      return 'The selected element could not be found. The page layout may have changed.';
+      return t('extractErrorSelectorMissing');
     case 'selector_ambiguous':
-      return 'This selector now matches multiple elements. Choose the element again.';
+      return t('extractErrorSelectorAmbiguous');
     case 'number_parse':
-      return 'AutoRefreshPage found the text, but could not read it as a number.';
+      return t('extractErrorNumberParse');
     case 'missing_permission':
-      return 'Site access is needed to read this page.';
+      return t('extractErrorMissingPermission');
     default:
-      return 'The page content could not be read.';
+      return t('extractErrorGeneric');
   }
 }
 

@@ -6,6 +6,7 @@ import type {
 } from './models';
 import { DEFAULT_FLOAT_TOLERANCE } from './constants';
 import { computeDiff } from './diff';
+import { t } from './i18n';
 
 /**
  * Condition evaluation engine. Pure functions: given a condition, the current
@@ -245,52 +246,52 @@ export function evaluateConditions(
 
 /* --------------------------- human descriptions -------------------------- */
 
-const OP_LABELS: Record<ConditionOperator, string> = {
-  text_any_change: 'the text changes',
-  text_equals: 'the text equals “{t}”',
-  text_not_equals: 'the text is not “{t}”',
-  text_contains: 'the text contains “{t}”',
-  text_not_contains: 'the text no longer contains “{t}”',
-  text_starts_with: 'the text starts with “{t}”',
-  text_ends_with: 'the text ends with “{t}”',
-  text_appears: '“{t}” appears',
-  text_disappears: '“{t}” disappears',
-  text_matches_regex: 'the text matches /{t}/',
-  text_changes_by_chars: 'the text changes by at least {v} characters',
-  element_appears: 'the element appears',
-  element_disappears: 'the element disappears',
-  count_changes: 'the match count changes',
-  count_increases: 'the match count increases',
-  count_decreases: 'the match count decreases',
-  count_equals: 'the match count equals {v}',
-  count_greater_than: 'the match count is above {v}',
-  count_less_than: 'the match count is below {v}',
-  count_crosses_above: 'the match count rises above {v}',
-  count_crosses_below: 'the match count drops below {v}',
-  num_any_change: 'the number changes',
-  num_increases: 'the number increases',
-  num_decreases: 'the number decreases',
-  num_equals: 'the number equals {v}',
-  num_not_equals: 'the number is not {v}',
-  num_greater_than: 'the number is above {v}',
-  num_greater_equal: 'the number is at least {v}',
-  num_less_than: 'the number is below {v}',
-  num_less_equal: 'the number is at most {v}',
-  num_crosses_above: 'the number rises above {v}',
-  num_crosses_below: 'the number drops below {v}',
-  num_changes_by_abs: 'the number changes by at least {v}',
-  num_changes_by_pct: 'the number changes by at least {v}%',
+const OP_LABEL_KEYS: Record<ConditionOperator, string> = {
+  text_any_change: 'conditionTextAnyChange',
+  text_equals: 'conditionTextEquals',
+  text_not_equals: 'conditionTextNotEquals',
+  text_contains: 'conditionTextContains',
+  text_not_contains: 'conditionTextNotContains',
+  text_starts_with: 'conditionTextStartsWith',
+  text_ends_with: 'conditionTextEndsWith',
+  text_appears: 'conditionTextAppears',
+  text_disappears: 'conditionTextDisappears',
+  text_matches_regex: 'conditionTextMatchesRegex',
+  text_changes_by_chars: 'conditionTextChangesByChars',
+  element_appears: 'conditionElementAppears',
+  element_disappears: 'conditionElementDisappears',
+  count_changes: 'conditionCountChanges',
+  count_increases: 'conditionCountIncreases',
+  count_decreases: 'conditionCountDecreases',
+  count_equals: 'conditionCountEquals',
+  count_greater_than: 'conditionCountGreaterThan',
+  count_less_than: 'conditionCountLessThan',
+  count_crosses_above: 'conditionCountCrossesAbove',
+  count_crosses_below: 'conditionCountCrossesBelow',
+  num_any_change: 'conditionNumAnyChange',
+  num_increases: 'conditionNumIncreases',
+  num_decreases: 'conditionNumDecreases',
+  num_equals: 'conditionNumEquals',
+  num_not_equals: 'conditionNumNotEquals',
+  num_greater_than: 'conditionNumGreaterThan',
+  num_greater_equal: 'conditionNumGreaterEqual',
+  num_less_than: 'conditionNumLessThan',
+  num_less_equal: 'conditionNumLessEqual',
+  num_crosses_above: 'conditionNumCrossesAbove',
+  num_crosses_below: 'conditionNumCrossesBelow',
+  num_changes_by_abs: 'conditionNumChangesByAbs',
+  num_changes_by_pct: 'conditionNumChangesByPct',
 };
 
 export function describeCondition(cond: MonitorCondition): string {
-  const tpl = OP_LABELS[cond.operator] ?? cond.operator;
-  return tpl.replace('{t}', cond.text ?? '').replace('{v}', String(cond.value ?? ''));
+  const key = OP_LABEL_KEYS[cond.operator];
+  return key ? t(key, [cond.text ?? '', String(cond.value ?? '')]) : cond.operator;
 }
 
 export function describeConditions(monitor: MonitorConfig): string {
-  if (monitor.conditions.length === 0) return 'any change';
+  if (monitor.conditions.length === 0) return t('conditionAnyChange');
   const joined = monitor.conditions.map(describeCondition);
   if (joined.length === 1) return joined[0];
-  const sep = monitor.conditionMode === 'all' ? ' and ' : ' or ';
+  const sep = monitor.conditionMode === 'all' ? t('conditionJoinAnd') : t('conditionJoinOr');
   return joined.join(sep);
 }

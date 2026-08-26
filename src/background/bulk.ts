@@ -3,6 +3,7 @@ import type { RefreshJob } from '../shared/models';
 import { BULK_CONCURRENCY } from '../shared/constants';
 import { isSupportedUrl, safeParseUrl } from '../shared/url-rules';
 import { createJob } from './job-controller';
+import { t } from '../shared/i18n';
 
 /**
  * Bulk targeting (spec 4.2, 7.7). Expands a target mode to a concrete tab list,
@@ -50,7 +51,7 @@ export async function createBulkJobs(input: CreateJobInput): Promise<BulkOutcome
     if (tab.id == null) continue;
     const support = isSupportedUrl(tab.url);
     if (!support.supported) {
-      outcome.skipped.push({ tabId: tab.id, reason: support.reason ?? 'Unsupported page' });
+      outcome.skipped.push({ tabId: tab.id, reason: support.reason ?? t('unsupportedPage') });
       continue;
     }
     eligible.push(tab);

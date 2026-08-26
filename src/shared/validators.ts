@@ -1,5 +1,6 @@
 import type { RefreshJob, RefreshProfile, Settings } from './models';
 import { defaultSettings } from './defaults';
+import { t } from './i18n';
 
 /**
  * Validation utilities. Selector/regex validators guard user input; the import
@@ -17,31 +18,31 @@ export interface ValidationResult {
 
 /** Validates a CSS selector by attempting a (side-effect-free) match. */
 export function validateSelector(selector: string): ValidationResult {
-  if (!selector || !selector.trim()) return { ok: false, error: 'Enter a selector.' };
-  if (selector.length > MAX_SELECTOR_LEN) return { ok: false, error: 'Selector is too long.' };
+  if (!selector || !selector.trim()) return { ok: false, error: t('validatorEnterSelector') };
+  if (selector.length > MAX_SELECTOR_LEN) return { ok: false, error: t('validatorSelectorTooLong') };
   try {
     // In DOM contexts, let the engine validate by matching against a fragment.
     // In a worker (no document), fall back to a conservative structural check.
     if (typeof document !== 'undefined') {
       document.createDocumentFragment().querySelector(selector);
     } else if (/[<>{}]|javascript:/i.test(selector)) {
-      return { ok: false, error: 'This is not a valid CSS selector.' };
+      return { ok: false, error: t('validatorInvalidCssSelector') };
     }
     return { ok: true };
   } catch {
-    return { ok: false, error: 'This is not a valid CSS selector.' };
+    return { ok: false, error: t('validatorInvalidCssSelector') };
   }
 }
 
 /** Validates a regular expression and its flags, bounding input length. */
 export function validateRegex(pattern: string, flags = ''): ValidationResult {
-  if (pattern.length > MAX_REGEX_LEN) return { ok: false, error: 'Pattern is too long.' };
-  if (!/^[gimsuy]*$/.test(flags)) return { ok: false, error: 'Invalid regex flags.' };
+  if (pattern.length > MAX_REGEX_LEN) return { ok: false, error: t('validatorPatternTooLong') };
+  if (!/^[gimsuy]*$/.test(flags)) return { ok: false, error: t('validatorInvalidRegexFlags') };
   try {
     new RegExp(pattern, flags);
     return { ok: true };
   } catch (e) {
-    return { ok: false, error: `Invalid pattern: ${(e as Error).message}` };
+    return { ok: false, error: t('validatorInvalidPattern', (e as Error).message) };
   }
 }
 
@@ -134,10 +135,10 @@ export function validateImport(json: string): ImportResult {
   try {
     parsed = JSON.parse(json);
   } catch {
-    return { ok: false, error: 'The file is not valid JSON.' };
+    return { ok: false, error: t('validatorInvalidJson') };
   }
   if (typeof parsed !== 'object' || parsed === null) {
-    return { ok: false, error: 'The import file has an unexpected shape.' };
+    return { ok: false, error: t('validatorUnexpectedImportShape') };
   }
   const src = parsed as Record<string, unknown>;
 
@@ -158,7 +159,7 @@ export function validateImport(json: string): ImportResult {
   }
 
   if (!out.settings && !out.profiles && !out.jobs) {
-    return { ok: false, error: 'No settings, profiles, or jobs found in the file.' };
+    return { ok: false, error: t('validatorNoImportData') };
   }
   return { ok: true, data: out };
 }

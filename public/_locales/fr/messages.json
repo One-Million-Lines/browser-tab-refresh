@@ -1,0 +1,1259 @@
+{
+  "aboutBody1": {
+    "message": "$1 est gratuit et open source. Consultez le code, signalez un problème ou contribuez sur GitHub."
+  },
+  "aboutBody2After": {
+    "message": "Essayez tous nos outils — ils sont gratuits et open source."
+  },
+  "aboutBody2Before": {
+    "message": "Il fait partie du projet"
+  },
+  "aboutTitle": {
+    "message": "À propos de $1"
+  },
+  "actionTitle": {
+    "message": "AutoRefreshPage — actualisation automatique et surveillance"
+  },
+  "activeJobs": {
+    "message": "Tâches actives"
+  },
+  "advancedOptions": {
+    "message": "Options avancées"
+  },
+  "alerts": {
+    "message": "Alertes"
+  },
+  "allJobs": {
+    "message": "Toutes les tâches"
+  },
+  "applyCurrentTab": {
+    "message": "Appliquer à l’onglet actuel"
+  },
+  "applyTo": {
+    "message": "Appliquer à"
+  },
+  "attributeName": {
+    "message": "Nom de l’attribut"
+  },
+  "autoClickAmbiguousTarget": {
+    "message": "cible ambiguë"
+  },
+  "autoClickBlockedInputType": {
+    "message": "type de saisie bloqué"
+  },
+  "autoClickCooldown": {
+    "message": "temps d’attente"
+  },
+  "autoClickHighRiskLabel": {
+    "message": "libellé à haut risque : $1"
+  },
+  "autoClickPaymentField": {
+    "message": "champ de paiement"
+  },
+  "autoClickTargetNotFound": {
+    "message": "cible introuvable"
+  },
+  "back": {
+    "message": "Retour"
+  },
+  "backupData": {
+    "message": "Sauvegarde et données"
+  },
+  "badgeError": {
+    "message": "ERREUR"
+  },
+  "badgeFast": {
+    "message": "RAP"
+  },
+  "baseline": {
+    "message": "Référence"
+  },
+  "baselineFirst": {
+    "message": "Comparer avec la première valeur"
+  },
+  "baselinePrevious": {
+    "message": "Comparer avec la vérification précédente"
+  },
+  "bestEffort": {
+    "message": "effort optimal"
+  },
+  "cancel": {
+    "message": "Annuler"
+  },
+  "clear": {
+    "message": "Effacer"
+  },
+  "close": {
+    "message": "Fermer"
+  },
+  "cmdOpen": {
+    "message": "Ouvrir AutoRefreshPage"
+  },
+  "cmdPickElement": {
+    "message": "Sélectionner un élément à surveiller"
+  },
+  "cmdRefreshNow": {
+    "message": "Actualiser l’onglet actuel maintenant"
+  },
+  "cmdStopCurrent": {
+    "message": "Arrêter l’actualisation automatique de l’onglet actuel"
+  },
+  "cmdToggleCurrent": {
+    "message": "Démarrer / suspendre l’actualisation automatique de l’onglet actuel"
+  },
+  "condition": {
+    "message": "Critère"
+  },
+  "conditionAnyChange": {
+    "message": "tout changement"
+  },
+  "conditionCountChanges": {
+    "message": "le nombre de correspondances change"
+  },
+  "conditionCountCrossesAbove": {
+    "message": "le nombre de correspondances dépasse $2"
+  },
+  "conditionCountCrossesBelow": {
+    "message": "le nombre de correspondances passe sous $2"
+  },
+  "conditionCountDecreases": {
+    "message": "le nombre de correspondances diminue"
+  },
+  "conditionCountEquals": {
+    "message": "le nombre de correspondances est $2"
+  },
+  "conditionCountGreaterThan": {
+    "message": "le nombre de correspondances est supérieur à $2"
+  },
+  "conditionCountIncreases": {
+    "message": "le nombre de correspondances augmente"
+  },
+  "conditionCountLessThan": {
+    "message": "le nombre de correspondances est inférieur à $2"
+  },
+  "conditionElementAppears": {
+    "message": "l’élément apparaît"
+  },
+  "conditionElementDisappears": {
+    "message": "l’élément disparaît"
+  },
+  "conditionJoinAnd": {
+    "message": " et "
+  },
+  "conditionJoinOr": {
+    "message": " ou "
+  },
+  "conditionNumAnyChange": {
+    "message": "le nombre change"
+  },
+  "conditionNumChangesByAbs": {
+    "message": "le nombre change d’au moins $2"
+  },
+  "conditionNumChangesByPct": {
+    "message": "le nombre change d’au moins $2 %"
+  },
+  "conditionNumCrossesAbove": {
+    "message": "le nombre dépasse $2"
+  },
+  "conditionNumCrossesBelow": {
+    "message": "le nombre passe sous $2"
+  },
+  "conditionNumDecreases": {
+    "message": "le nombre diminue"
+  },
+  "conditionNumEquals": {
+    "message": "le nombre est égal à $2"
+  },
+  "conditionNumGreaterEqual": {
+    "message": "le nombre est au moins $2"
+  },
+  "conditionNumGreaterThan": {
+    "message": "le nombre est supérieur à $2"
+  },
+  "conditionNumIncreases": {
+    "message": "le nombre augmente"
+  },
+  "conditionNumLessEqual": {
+    "message": "le nombre est au plus $2"
+  },
+  "conditionNumLessThan": {
+    "message": "le nombre est inférieur à $2"
+  },
+  "conditionNumNotEquals": {
+    "message": "le nombre n’est pas $2"
+  },
+  "conditionTextAnyChange": {
+    "message": "le texte change"
+  },
+  "conditionTextAppears": {
+    "message": "« $1 » apparaît"
+  },
+  "conditionTextChangesByChars": {
+    "message": "le texte change d’au moins $2 caractères"
+  },
+  "conditionTextContains": {
+    "message": "le texte contient « $1 »"
+  },
+  "conditionTextDisappears": {
+    "message": "« $1 » disparaît"
+  },
+  "conditionTextEndsWith": {
+    "message": "le texte se termine par « $1 »"
+  },
+  "conditionTextEquals": {
+    "message": "le texte est égal à « $1 »"
+  },
+  "conditionTextMatchesRegex": {
+    "message": "le texte correspond à /$1/"
+  },
+  "conditionTextNotContains": {
+    "message": "le texte ne contient plus « $1 »"
+  },
+  "conditionTextNotEquals": {
+    "message": "le texte n’est pas « $1 »"
+  },
+  "conditionTextStartsWith": {
+    "message": "le texte commence par « $1 »"
+  },
+  "confirmClearHistory": {
+    "message": "Effacer l’historique ? Cette action est irréversible."
+  },
+  "confirmDeleteAllData": {
+    "message": "Supprimer TOUTES les données AutoRefreshPage de cet appareil ? Tâches, profils, réglages et historique seront supprimés."
+  },
+  "contextDashboard": {
+    "message": "Ouvrir le tableau de bord AutoRefreshPage"
+  },
+  "contextMonitor": {
+    "message": "Surveiller une partie de cette page…"
+  },
+  "contextPauseResume": {
+    "message": "Suspendre / reprendre cet onglet"
+  },
+  "contextRefresh1m": {
+    "message": "Actualiser cet onglet toutes les 1 minute"
+  },
+  "contextRefresh30": {
+    "message": "Actualiser cet onglet toutes les 30 secondes"
+  },
+  "contextRefresh5m": {
+    "message": "Actualiser cet onglet toutes les 5 minutes"
+  },
+  "contextStop": {
+    "message": "Arrêter l’actualisation de cet onglet"
+  },
+  "creating": {
+    "message": "Création…"
+  },
+  "csvConditionResult": {
+    "message": "résultat de condition"
+  },
+  "csvDiffSummary": {
+    "message": "résumé des différences"
+  },
+  "csvJobId": {
+    "message": "ID de tâche"
+  },
+  "csvMessage": {
+    "message": "contenu du message"
+  },
+  "csvMonitorId": {
+    "message": "ID de surveillance"
+  },
+  "csvNewNumber": {
+    "message": "nouveau nombre"
+  },
+  "csvNewValue": {
+    "message": "nouvelle valeur"
+  },
+  "csvOldNumber": {
+    "message": "ancien nombre"
+  },
+  "csvOldValue": {
+    "message": "ancienne valeur"
+  },
+  "csvPageTitle": {
+    "message": "titre de la page"
+  },
+  "csvTimestamp": {
+    "message": "horodatage"
+  },
+  "csvType": {
+    "message": "catégorie"
+  },
+  "csvUrl": {
+    "message": "URL"
+  },
+  "currentTab": {
+    "message": "Onglet actuel"
+  },
+  "custom": {
+    "message": "Personnalisé"
+  },
+  "dashboardHistory": {
+    "message": "Tableau de bord et historique"
+  },
+  "dashboardPageTitle": {
+    "message": "AutoRefreshPage — Tableau de bord"
+  },
+  "daysToKeep": {
+    "message": "Jours à conserver"
+  },
+  "defaultInterval": {
+    "message": "Intervalle par défaut"
+  },
+  "defaultProfileName": {
+    "message": "Profil"
+  },
+  "defaults": {
+    "message": "Valeurs par défaut"
+  },
+  "delete": {
+    "message": "Supprimer"
+  },
+  "deleteAllLocalData": {
+    "message": "Supprimer toutes les données locales"
+  },
+  "description": {
+    "message": "Descriptif"
+  },
+  "desktopNotifications": {
+    "message": "Notifications de bureau pour les surveillances"
+  },
+  "diffCharactersChanged": {
+    "message": "+$1 / −$2 caractères"
+  },
+  "diffLinesChanged": {
+    "message": "$1 ligne(s) ajoutée(s), $2 supprimée(s)"
+  },
+  "diffNoChange": {
+    "message": "Aucun changement"
+  },
+  "done": {
+    "message": "Terminé"
+  },
+  "duration15Minutes": {
+    "message": "15 minutes "
+  },
+  "duration1Minute": {
+    "message": "1 minute "
+  },
+  "duration30Seconds": {
+    "message": "30 secondes"
+  },
+  "duration5Minutes": {
+    "message": "5 minutes "
+  },
+  "durationHoursLong": {
+    "message": "$1 heure(s)"
+  },
+  "durationHoursMinutesShort": {
+    "message": "$1 h $2 min"
+  },
+  "durationHoursShort": {
+    "message": "$1 h"
+  },
+  "durationMinutesLong": {
+    "message": "$1 minute(s) "
+  },
+  "durationMinutesSecondsShort": {
+    "message": "$1 min $2 s"
+  },
+  "durationMinutesShort": {
+    "message": "$1 min"
+  },
+  "durationNow": {
+    "message": "maintenant"
+  },
+  "durationSecondsLong": {
+    "message": "$1 seconde(s)"
+  },
+  "durationSecondsShort": {
+    "message": "$1 s"
+  },
+  "emptyValue": {
+    "message": "(vide)"
+  },
+  "ended": {
+    "message": "Terminées"
+  },
+  "errorPageLoadTimeout": {
+    "message": "La page a mis trop de temps à charger."
+  },
+  "errorTabReloadFailed": {
+    "message": "Impossible de recharger l’onglet."
+  },
+  "eventAutoclickAttempted": {
+    "message": "clic automatique tenté"
+  },
+  "eventAutoclickFailed": {
+    "message": "échec du clic automatique"
+  },
+  "eventAutoclickSucceeded": {
+    "message": "clic automatique réussi"
+  },
+  "eventBaselineCreated": {
+    "message": "référence créée"
+  },
+  "eventBaselineReset": {
+    "message": "référence réinitialisée"
+  },
+  "eventChangeDetected": {
+    "message": "changement détecté"
+  },
+  "eventConditionCleared": {
+    "message": "condition effacée"
+  },
+  "eventConditionMatched": {
+    "message": "condition remplie"
+  },
+  "eventError": {
+    "message": "erreur"
+  },
+  "eventJobCreated": {
+    "message": "tâche créée"
+  },
+  "eventJobPaused": {
+    "message": "tâche suspendue"
+  },
+  "eventJobResumed": {
+    "message": "tâche reprise"
+  },
+  "eventJobStarted": {
+    "message": "tâche démarrée"
+  },
+  "eventJobStopped": {
+    "message": "tâche arrêtée"
+  },
+  "eventNotificationClicked": {
+    "message": "notification cliquée"
+  },
+  "eventNotificationShown": {
+    "message": "notification affichée"
+  },
+  "eventPermissionGranted": {
+    "message": "autorisation accordée"
+  },
+  "eventPermissionRevoked": {
+    "message": "autorisation révoquée"
+  },
+  "eventRefreshCompleted": {
+    "message": "actualisation terminée"
+  },
+  "eventRefreshDelayed": {
+    "message": "actualisation retardée"
+  },
+  "eventRefreshFailed": {
+    "message": "échec de l’actualisation"
+  },
+  "eventRefreshInitiated": {
+    "message": "actualisation lancée"
+  },
+  "eventSelectorFailed": {
+    "message": "échec du sélecteur"
+  },
+  "eventSelectorRecovered": {
+    "message": "sélecteur récupéré"
+  },
+  "exportConfig": {
+    "message": "Exporter la configuration"
+  },
+  "exportEverythingJson": {
+    "message": "Exporter tout (JSON)"
+  },
+  "exportHistoryCsv": {
+    "message": "Exporter l’historique (CSV)"
+  },
+  "extDesc": {
+    "message": "Actualisez des onglets, surveillez les pages et recevez des alertes locales quand textes, nombres, prix ou éléments changent."
+  },
+  "extName": {
+    "message": "AutoRefreshPage – Actualisation d’onglets et surveillance de pages"
+  },
+  "extShortName": {
+    "message": "AutoRefreshPage"
+  },
+  "extractErrorGeneric": {
+    "message": "Impossible de lire le contenu de la page."
+  },
+  "extractErrorMissingPermission": {
+    "message": "L’accès au site est nécessaire pour lire cette page."
+  },
+  "extractErrorNumberParse": {
+    "message": "AutoRefreshPage a trouvé le texte, mais n’a pas pu le lire comme nombre."
+  },
+  "extractErrorSelectorAmbiguous": {
+    "message": "Ce sélecteur correspond désormais à plusieurs éléments. Choisissez à nouveau l’élément."
+  },
+  "extractErrorSelectorMissing": {
+    "message": "L’élément sélectionné est introuvable. La mise en page a peut-être changé."
+  },
+  "fastBadge": {
+    "message": "rapide"
+  },
+  "fastModeHint": {
+    "message": "Le mode rapide (moins de 30 s) est en best effort : onglets inactifs, veille ou bridage du navigateur peuvent le retarder."
+  },
+  "feedback": {
+    "message": "Commentaires"
+  },
+  "feedbackBug": {
+    "message": "Rapport de bug"
+  },
+  "feedbackErrorDescribe": {
+    "message": "Décrivez votre commentaire."
+  },
+  "feedbackErrorSend": {
+    "message": "Impossible d’envoyer le commentaire. Réessayez."
+  },
+  "feedbackOther": {
+    "message": "Autre"
+  },
+  "feedbackPlaceholder": {
+    "message": "Décrivez votre commentaire…"
+  },
+  "feedbackPraise": {
+    "message": "Compliment"
+  },
+  "feedbackSuggestion": {
+    "message": "Proposition"
+  },
+  "feedbackThanks": {
+    "message": "Merci — votre commentaire a été envoyé."
+  },
+  "feedbackType": {
+    "message": "Type de commentaire"
+  },
+  "focusThisTab": {
+    "message": "Activer cet onglet"
+  },
+  "hardReloadBypassCache": {
+    "message": "Rechargement complet (sans cache)"
+  },
+  "hardReloadDefault": {
+    "message": "Rechargement complet par défaut"
+  },
+  "helpTitle": {
+    "message": "Aide et fonctionnement"
+  },
+  "history": {
+    "message": "Historique"
+  },
+  "historyMigrationFailed": {
+    "message": "Échec de la migration du stockage ($1). Tâches suspendues ; données préservées."
+  },
+  "historyPausedReason": {
+    "message": "Suspendu : $1"
+  },
+  "historyRefreshDelayed": {
+    "message": "Cette vérification a été retardée car Chrome ou l’ordinateur était inactif."
+  },
+  "historySelectorRecovered": {
+    "message": "Sélecteur récupéré : $1"
+  },
+  "historyStoppedReason": {
+    "message": "Arrêté : $1"
+  },
+  "historyTabClosedStopped": {
+    "message": "L’onglet a été fermé ; cette tâche a donc été arrêtée."
+  },
+  "ignoreCapitalization": {
+    "message": "Ignorer la casse"
+  },
+  "import": {
+    "message": "Importer…"
+  },
+  "importFailed": {
+    "message": "Échec de l’importation."
+  },
+  "importSuccess": {
+    "message": "Paramètres et profils importés."
+  },
+  "keyboardShortcuts": {
+    "message": "Raccourcis clavier"
+  },
+  "keyboardShortcutsBodyBefore": {
+    "message": "Définissez des raccourcis pour démarrer/suspendre, arrêter, actualiser maintenant et sélectionner un élément dans"
+  },
+  "labelActions": {
+    "message": "Commandes"
+  },
+  "labelDetails": {
+    "message": "Détails"
+  },
+  "labelEvent": {
+    "message": "Événement"
+  },
+  "labelPage": {
+    "message": "Page web"
+  },
+  "labelRefreshes": {
+    "message": "Actualisations"
+  },
+  "labelSchedule": {
+    "message": "Planification"
+  },
+  "labelStatus": {
+    "message": "État"
+  },
+  "labelTime": {
+    "message": "Heure"
+  },
+  "labelWatching": {
+    "message": "Surveillance"
+  },
+  "lastRefresh": {
+    "message": "Dernière actualisation"
+  },
+  "lastValue": {
+    "message": "dernier $1"
+  },
+  "leaveEmpty": {
+    "message": "Laissez ce champ vide"
+  },
+  "loading": {
+    "message": "Chargement…"
+  },
+  "localOnly": {
+    "message": "● Local uniquement"
+  },
+  "localOnlyNoAccountNoServer": {
+    "message": "● Local uniquement · sans compte · sans serveur"
+  },
+  "matchesElements": {
+    "message": "· correspond à $1 éléments"
+  },
+  "maxEventsKept": {
+    "message": "Nombre max. d’événements conservés"
+  },
+  "maxSeconds": {
+    "message": "Max. (secondes)"
+  },
+  "messageErrorApplyProfile": {
+    "message": "Impossible d’appliquer le profil ici."
+  },
+  "messageErrorInvalid": {
+    "message": "Message non valide."
+  },
+  "messageErrorJobNotFound": {
+    "message": "Tâche introuvable."
+  },
+  "messageErrorNoActiveTab": {
+    "message": "Aucun onglet actif."
+  },
+  "messageErrorPickerStart": {
+    "message": "Impossible de démarrer le sélecteur sur cette page."
+  },
+  "messageErrorRequestSiteAccess": {
+    "message": "Demandez l’accès au site depuis la fenêtre contextuelle."
+  },
+  "messageErrorSenderMismatch": {
+    "message": "Expéditeur non concordant."
+  },
+  "migrationNewerVersion": {
+    "message": "Les données ont été écrites par une version plus récente d’AutoRefreshPage."
+  },
+  "minSeconds": {
+    "message": "Min. (secondes)"
+  },
+  "monitorIntro": {
+    "message": "Surveillez un élément précis — prix, statut, expression ou nombre. Rien n’est envoyé nulle part."
+  },
+  "monitorPartPage": {
+    "message": "Surveiller une partie de la page…"
+  },
+  "muteAllSounds": {
+    "message": "Couper tous les sons"
+  },
+  "navAbout": {
+    "message": "À propos"
+  },
+  "navHelp": {
+    "message": "Aide"
+  },
+  "navHistory": {
+    "message": "Historique"
+  },
+  "navJobs": {
+    "message": "Tâches"
+  },
+  "navProfiles": {
+    "message": "Profils"
+  },
+  "navSettings": {
+    "message": "Réglages"
+  },
+  "navigationTimeoutSeconds": {
+    "message": "Délai de navigation (secondes)"
+  },
+  "next": {
+    "message": "Suivant"
+  },
+  "noActiveJobs": {
+    "message": "Aucune tâche active. Ouvrez la fenêtre contextuelle sur une page pour en lancer une."
+  },
+  "noActiveTab": {
+    "message": "Aucun onglet actif."
+  },
+  "noEvents": {
+    "message": "Aucun événement pour le moment."
+  },
+  "noProfiles": {
+    "message": "Aucun profil pour le moment."
+  },
+  "notificationErrorTitle": {
+    "message": "$1 — suspendu"
+  },
+  "notificationMatchTitle": {
+    "message": "$1 — $2"
+  },
+  "notificationOpenPage": {
+    "message": "Ouvrir la page"
+  },
+  "notificationStopMonitor": {
+    "message": "Arrêter la surveillance"
+  },
+  "notifyContinue": {
+    "message": "Me notifier et continuer l’actualisation"
+  },
+  "notifyPause": {
+    "message": "Me notifier et suspendre"
+  },
+  "notifyStop": {
+    "message": "Me notifier et arrêter l’actualisation"
+  },
+  "opAppears": {
+    "message": "apparaît"
+  },
+  "opChanges": {
+    "message": "change"
+  },
+  "opChangesAtAll": {
+    "message": "change du tout"
+  },
+  "opChangesByAtLeastPct": {
+    "message": "change d’au moins (%)"
+  },
+  "opContains": {
+    "message": "contient"
+  },
+  "opCrossesAbove": {
+    "message": "passe au-dessus"
+  },
+  "opCrossesBelow": {
+    "message": "passe sous"
+  },
+  "opDecreases": {
+    "message": "diminue"
+  },
+  "opDisappears": {
+    "message": "disparaît"
+  },
+  "opDropsBelow": {
+    "message": "descend sous"
+  },
+  "opEquals": {
+    "message": "est égal à"
+  },
+  "opGoesAbove": {
+    "message": "passe au-dessus de"
+  },
+  "opIncreases": {
+    "message": "augmente"
+  },
+  "opIsAbove": {
+    "message": "est supérieur à"
+  },
+  "opIsBelow": {
+    "message": "est inférieur à"
+  },
+  "opMatchesRegex": {
+    "message": "correspond à l’expression régulière"
+  },
+  "opNoLongerContains": {
+    "message": "ne contient plus"
+  },
+  "opPhraseAppears": {
+    "message": "une expression apparaît"
+  },
+  "opPhraseDisappears": {
+    "message": "une expression disparaît"
+  },
+  "pause": {
+    "message": "Suspendre"
+  },
+  "pauseDifferentSite": {
+    "message": "Suspendre si la page passe à un autre site"
+  },
+  "pauseLoginCaptcha": {
+    "message": "Suspendre sur les pages de connexion / CAPTCHA"
+  },
+  "pauseReasonAddressChanged": {
+    "message": "la page a changé d’adresse"
+  },
+  "pauseReasonMatch": {
+    "message": "correspondance"
+  },
+  "pauseReasonNeedsAttention": {
+    "message": "la page peut nécessiter votre attention"
+  },
+  "pauseWhileTyping": {
+    "message": "Suspendre pendant la saisie (nécessite l’accès au site)"
+  },
+  "pickerCaptured": {
+    "message": "Élément capturé — ouverture de l’éditeur de surveillance…"
+  },
+  "pickerInstructions": {
+    "message": "Cliquez sur un élément à surveiller. Échap pour annuler · Flèches pour ajuster la sélection."
+  },
+  "placeholderUnlimited": {
+    "message": "illimité"
+  },
+  "playLocalSound": {
+    "message": "Jouer un son local"
+  },
+  "policyActive": {
+    "message": "Actif (au premier plan)"
+  },
+  "policyAlways": {
+    "message": "Toujours"
+  },
+  "policyInactive": {
+    "message": "Inactif (arrière-plan)"
+  },
+  "popupPageTitle": {
+    "message": "AutoRefreshPage"
+  },
+  "preset10s": {
+    "message": "10 s"
+  },
+  "preset15m": {
+    "message": "15 min"
+  },
+  "preset1h": {
+    "message": "1 h"
+  },
+  "preset1m": {
+    "message": "1 min"
+  },
+  "preset30m": {
+    "message": "30 min"
+  },
+  "preset30s": {
+    "message": "30 s"
+  },
+  "preset5m": {
+    "message": "5 min"
+  },
+  "preset5s": {
+    "message": "5 s"
+  },
+  "previewElementAbsent": {
+    "message": "L’élément est absent"
+  },
+  "previewElementPresent": {
+    "message": "L’élément est présent"
+  },
+  "previewMatchingElements": {
+    "message": "$1 élément(s) correspondant(s)"
+  },
+  "previewParsedNumber": {
+    "message": "Nombre analysé : $1 (depuis « $2 »)"
+  },
+  "previewReadFailed": {
+    "message": "Impossible de lire une valeur ($1)."
+  },
+  "privacy": {
+    "message": "Confidentialité"
+  },
+  "privacyBody": {
+    "message": "Tout — réglages, surveillances, valeurs capturées et historique — reste dans le stockage local du navigateur. Supprimez l’extension pour tout effacer."
+  },
+  "profileApplied": {
+    "message": "Appliqué à l’onglet actuel."
+  },
+  "profileApplyFailed": {
+    "message": "Impossible de l’appliquer ici."
+  },
+  "profilesDescription": {
+    "message": "Enregistrez les réglages d’une tâche depuis l’onglet Tâches, puis appliquez-les à n’importe quel onglet en un clic."
+  },
+  "promptProfileName": {
+    "message": "Nom du profil ?"
+  },
+  "protectUnsavedForms": {
+    "message": "Protéger les modifications de formulaire non enregistrées"
+  },
+  "quotedText": {
+    "message": "“$1”"
+  },
+  "randomInterval": {
+    "message": "Intervalle aléatoire"
+  },
+  "refresh": {
+    "message": "Actualiser"
+  },
+  "refreshBehavior": {
+    "message": "Comportement d’actualisation"
+  },
+  "refreshNow": {
+    "message": "Actualiser maintenant"
+  },
+  "refreshOnly": {
+    "message": "Actualisation seule"
+  },
+  "refreshPlusMonitor": {
+    "message": "Actualiser + surveiller"
+  },
+  "refreshWhen": {
+    "message": "Actualiser seulement lorsque l’onglet est"
+  },
+  "removeUrlQuery": {
+    "message": "Supprimer la requête et le fragment d’URL de l’historique"
+  },
+  "resume": {
+    "message": "Reprendre"
+  },
+  "retention": {
+    "message": "Conservation"
+  },
+  "review": {
+    "message": "Révision"
+  },
+  "reviewAfterContinue": {
+    "message": "Continuer l’actualisation après l’alerte."
+  },
+  "reviewAfterPause": {
+    "message": "Suspendre après l’alerte."
+  },
+  "reviewAfterStop": {
+    "message": "Arrêter l’actualisation après l’alerte."
+  },
+  "reviewFreqLive": {
+    "message": "Surveiller cet élément en direct et"
+  },
+  "reviewFreqReload": {
+    "message": "Toutes les $1, recharger cette page et"
+  },
+  "reviewPrivacy": {
+    "message": "Tout reste sur cet appareil. La première valeur devient la référence et ne déclenche jamais d’alerte."
+  },
+  "reviewSentence": {
+    "message": "$1 me notifier lorsque $2 $3. $4"
+  },
+  "reviewValueCount": {
+    "message": "le nombre de correspondances"
+  },
+  "reviewValueElement": {
+    "message": "l’élément"
+  },
+  "reviewValueNumber": {
+    "message": "le nombre"
+  },
+  "reviewValueText": {
+    "message": "le texte"
+  },
+  "sampleValue": {
+    "message": "Exemple : $1"
+  },
+  "save": {
+    "message": "Enregistrer"
+  },
+  "saved": {
+    "message": "Enregistré"
+  },
+  "savedProfiles": {
+    "message": "Profils enregistrés"
+  },
+  "scheduleErrorBelow30": {
+    "message": "Chrome peut retarder les minuteurs en arrière-plan de moins de 30 secondes. Utilisez le mode rapide en best effort ou choisissez 30 secondes ou plus."
+  },
+  "scheduleErrorFastLong": {
+    "message": "Le mode rapide prend en charge 5 à 29 secondes. Utilisez le mode standard pour une durée plus longue."
+  },
+  "scheduleErrorFastRange": {
+    "message": "Le mode rapide prend en charge 5 à 29 secondes."
+  },
+  "scheduleErrorMaxMin": {
+    "message": "Le maximum doit être au moins égal au minimum."
+  },
+  "scheduleErrorMinMax": {
+    "message": "Saisissez un minimum et un maximum."
+  },
+  "scheduleErrorRandomBelow30": {
+    "message": "Chrome peut retarder les minuteurs en arrière-plan de moins de 30 secondes. Utilisez le mode rapide ou choisissez 30 secondes ou plus."
+  },
+  "scheduleErrorTooShort": {
+    "message": "L’intervalle est trop court."
+  },
+  "scheduleErrorValidInterval": {
+    "message": "Saisissez un intervalle valide."
+  },
+  "scheduleEvery": {
+    "message": "toutes les $1"
+  },
+  "scheduleFastSuffix": {
+    "message": " · rapide (best effort)"
+  },
+  "scheduleRange": {
+    "message": "$1–$2"
+  },
+  "selectElementToMonitor": {
+    "message": "Sélectionner un élément à surveiller"
+  },
+  "selectedOn": {
+    "message": "Sélectionné sur"
+  },
+  "sendFeedback": {
+    "message": "Envoyer les commentaires"
+  },
+  "sendFeedbackSubtitle": {
+    "message": "Aidez à améliorer AutoRefreshPage"
+  },
+  "sendFeedbackTitle": {
+    "message": "Envoyer un commentaire"
+  },
+  "sending": {
+    "message": "Envoi…"
+  },
+  "settings": {
+    "message": "Réglages"
+  },
+  "showDesktopNotification": {
+    "message": "Afficher une notification de bureau"
+  },
+  "siteAccess": {
+    "message": "Accès au site"
+  },
+  "siteAccessBody": {
+    "message": "La simple actualisation automatique ne nécessite pas l’accès à la page. La surveillance, le surlignage d’éléments et la pause liée aux interactions nécessitent l’accès au site choisi. Rien n’est jamais envoyé."
+  },
+  "siteAccessDenied": {
+    "message": "L’accès au site n’a pas été accordé. Vous pouvez toujours utiliser le mode actualisation seule."
+  },
+  "siteAccessHint": {
+    "message": "L’accès à ce site sera demandé afin de lire la page localement."
+  },
+  "snooze15m": {
+    "message": "15 min"
+  },
+  "snooze1h": {
+    "message": "1 h"
+  },
+  "snooze5m": {
+    "message": "Reporter 5 min"
+  },
+  "stableChecks": {
+    "message": "Exiger que la condition tienne pendant N vérifications"
+  },
+  "startAutoRefresh": {
+    "message": "Démarrer l’actualisation automatique"
+  },
+  "startMonitoring": {
+    "message": "Démarrer la surveillance"
+  },
+  "starting": {
+    "message": "Démarrage…"
+  },
+  "statusChecking": {
+    "message": "Vérification…"
+  },
+  "statusDraft": {
+    "message": "Brouillon"
+  },
+  "statusError": {
+    "message": "Erreur"
+  },
+  "statusMatched": {
+    "message": "Changement détecté"
+  },
+  "statusOrphaned": {
+    "message": "Onglet fermé"
+  },
+  "statusPaused": {
+    "message": "Suspendu"
+  },
+  "statusPostponed": {
+    "message": "Reporté"
+  },
+  "statusReloading": {
+    "message": "Actualisation…"
+  },
+  "statusRunning": {
+    "message": "En cours"
+  },
+  "statusStopped": {
+    "message": "Arrêté"
+  },
+  "stop": {
+    "message": "Arrêter"
+  },
+  "stopAfterN": {
+    "message": "Arrêter après N actualisations (facultatif)"
+  },
+  "stopReasonMatch": {
+    "message": "correspondance"
+  },
+  "stopReasonReachedRefreshLimit": {
+    "message": "limite d’actualisations atteinte"
+  },
+  "stopReasonReachedStopTime": {
+    "message": "heure d’arrêt atteinte"
+  },
+  "stopRefreshOnChange": {
+    "message": "Arrêter l’actualisation lorsqu’un changement est détecté"
+  },
+  "supportedPages": {
+    "message": "Pages prises en charge"
+  },
+  "supportedPagesBodyAfter": {
+    "message": "fonctionnent. Les pages système Chrome, le Web Store et les pages d’autres extensions ne peuvent pas être actualisés ni lus — c’est une restriction du navigateur."
+  },
+  "supportedPagesBodyBefore": {
+    "message": "Les pages normales"
+  },
+  "tabMonitor": {
+    "message": "Surveiller"
+  },
+  "tabRefresh": {
+    "message": "Actualiser"
+  },
+  "targetAll": {
+    "message": "Tous les onglets du navigateur"
+  },
+  "targetSameDomain": {
+    "message": "Tous les onglets de ce site"
+  },
+  "targetThisTab": {
+    "message": "Cet onglet"
+  },
+  "targetWindow": {
+    "message": "Tous les onglets de cette fenêtre"
+  },
+  "testOnPage": {
+    "message": "Tester sur la page"
+  },
+  "text": {
+    "message": "Texte"
+  },
+  "timerLimits": {
+    "message": "Limites du minuteur"
+  },
+  "timerLimitsBodyAfter": {
+    "message": ": les onglets inactifs, la veille et le bridage du navigateur peuvent les retarder."
+  },
+  "timerLimitsBodyBefore": {
+    "message": "Les intervalles de 30 secondes ou plus sont fiables. Les intervalles plus rapides (5–29 s) sont"
+  },
+  "unitHours": {
+    "message": "heures"
+  },
+  "unitMinutes": {
+    "message": "minutes "
+  },
+  "unitSeconds": {
+    "message": "secondes"
+  },
+  "unknown": {
+    "message": "inconnu"
+  },
+  "unsupportedBrowserPageRefreshInspect": {
+    "message": "Chrome n’autorise pas les extensions à actualiser ou inspecter cette page."
+  },
+  "unsupportedBrowserPageRun": {
+    "message": "Chrome n’autorise pas les extensions à s’exécuter sur cette page."
+  },
+  "unsupportedInvalidUrl": {
+    "message": "Cette page n’a pas d’adresse web valide."
+  },
+  "unsupportedPage": {
+    "message": "Page non prise en charge"
+  },
+  "validatorEnterSelector": {
+    "message": "Saisissez un sélecteur."
+  },
+  "validatorInvalidCssSelector": {
+    "message": "Ce n’est pas un sélecteur CSS valide."
+  },
+  "validatorInvalidJson": {
+    "message": "Le fichier n’est pas un JSON valide."
+  },
+  "validatorInvalidPattern": {
+    "message": "Motif non valide : $1"
+  },
+  "validatorInvalidRegexFlags": {
+    "message": "Options d’expression régulière non valides."
+  },
+  "validatorNoImportData": {
+    "message": "Aucun réglage, profil ou tâche trouvé dans le fichier."
+  },
+  "validatorPatternTooLong": {
+    "message": "Le motif est trop long."
+  },
+  "validatorSelectorTooLong": {
+    "message": "Le sélecteur est trop long."
+  },
+  "validatorUnexpectedImportShape": {
+    "message": "Le fichier d’importation a une structure inattendue."
+  },
+  "value": {
+    "message": "Valeur"
+  },
+  "valueAbsent": {
+    "message": "non présent"
+  },
+  "valueAttribute": {
+    "message": "Un attribut"
+  },
+  "valueCount": {
+    "message": "Nombre de correspondances"
+  },
+  "valueExists": {
+    "message": "S’il existe"
+  },
+  "valueInnerHtml": {
+    "message": "HTML interne"
+  },
+  "valueNumberPrice": {
+    "message": "Nombre / prix"
+  },
+  "valuePresent": {
+    "message": "présent"
+  },
+  "valueText": {
+    "message": "Texte"
+  },
+  "watchLive": {
+    "message": "Surveiller en direct sans recharger (idéal pour les applications monopages)"
+  },
+  "watchingValue": {
+    "message": "Surveillance : $1"
+  },
+  "wizardAlertWhen": {
+    "message": "M’alerter lorsque la valeur…"
+  },
+  "wizardFrequencyQuestion": {
+    "message": "À quelle fréquence vérifier ?"
+  },
+  "wizardOnChange": {
+    "message": "Lorsqu’un changement est détecté…"
+  },
+  "wizardStepAlert": {
+    "message": "Alerte"
+  },
+  "wizardStepCondition": {
+    "message": "Critère"
+  },
+  "wizardStepFrequency": {
+    "message": "Fréquence"
+  },
+  "wizardStepReview": {
+    "message": "Révision"
+  },
+  "wizardStepValue": {
+    "message": "Valeur"
+  },
+  "wizardWatchQuestion": {
+    "message": "Que dois-je surveiller sur cet élément ?"
+  }
+}

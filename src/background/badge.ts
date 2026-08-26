@@ -1,5 +1,6 @@
 import type { RefreshJob } from '../shared/models';
 import { isFastSchedule } from '../shared/schedule';
+import { t } from '../shared/i18n';
 
 /**
  * Badge management (spec 5.6). Badges are set per-tab for the tab that owns a
@@ -41,7 +42,7 @@ export async function updateJobBadge(job: RefreshJob, approxNextMs?: number): Pr
       await setBadge(tabId, '!', COLORS.alert);
       return;
     case 'error':
-      await setBadge(tabId, 'ERR', COLORS.error);
+      await setBadge(tabId, t('badgeError'), COLORS.error);
       return;
     case 'paused':
     case 'postponed':
@@ -53,7 +54,7 @@ export async function updateJobBadge(job: RefreshJob, approxNextMs?: number): Pr
       return;
     default: {
       if (isFastSchedule(job.schedule)) {
-        await setBadge(tabId, 'FAST', COLORS.running);
+        await setBadge(tabId, t('badgeFast'), COLORS.running);
       } else if (approxNextMs != null) {
         await setBadge(tabId, formatCountdown(approxNextMs), COLORS.running);
       } else {

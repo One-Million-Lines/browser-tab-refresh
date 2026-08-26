@@ -1,0 +1,1259 @@
+{
+  "aboutBody1": {
+    "message": " $1 免费且开源。浏览代码、报告问题或在 GitHub 上贡献。"
+  },
+  "aboutBody2After": {
+    "message": "项目的一部分。试试我们的所有工具——它们免费且开源。"
+  },
+  "aboutBody2Before": {
+    "message": "它是"
+  },
+  "aboutTitle": {
+    "message": "关于 $1"
+  },
+  "actionTitle": {
+    "message": "AutoRefreshPage — 自动刷新和监控"
+  },
+  "activeJobs": {
+    "message": "活动任务"
+  },
+  "advancedOptions": {
+    "message": "高级选项"
+  },
+  "alerts": {
+    "message": "提醒"
+  },
+  "allJobs": {
+    "message": "所有任务"
+  },
+  "applyCurrentTab": {
+    "message": "应用到当前标签页"
+  },
+  "applyTo": {
+    "message": "应用到"
+  },
+  "attributeName": {
+    "message": "属性名称"
+  },
+  "autoClickAmbiguousTarget": {
+    "message": "目标不明确"
+  },
+  "autoClickBlockedInputType": {
+    "message": "已阻止的输入类型"
+  },
+  "autoClickCooldown": {
+    "message": "冷却中"
+  },
+  "autoClickHighRiskLabel": {
+    "message": "高风险标签：$1"
+  },
+  "autoClickPaymentField": {
+    "message": "付款字段"
+  },
+  "autoClickTargetNotFound": {
+    "message": "未找到目标"
+  },
+  "back": {
+    "message": "返回"
+  },
+  "backupData": {
+    "message": "备份和数据"
+  },
+  "badgeError": {
+    "message": "错"
+  },
+  "badgeFast": {
+    "message": "快"
+  },
+  "baseline": {
+    "message": "基准"
+  },
+  "baselineFirst": {
+    "message": "与第一个值比较"
+  },
+  "baselinePrevious": {
+    "message": "与上一次检查比较"
+  },
+  "bestEffort": {
+    "message": "尽力而为"
+  },
+  "cancel": {
+    "message": "取消"
+  },
+  "clear": {
+    "message": "清除"
+  },
+  "close": {
+    "message": "关闭"
+  },
+  "cmdOpen": {
+    "message": "打开 AutoRefreshPage"
+  },
+  "cmdPickElement": {
+    "message": "选择要监控的元素"
+  },
+  "cmdRefreshNow": {
+    "message": "立即刷新当前标签页"
+  },
+  "cmdStopCurrent": {
+    "message": "停止当前标签页的自动刷新"
+  },
+  "cmdToggleCurrent": {
+    "message": "启动 / 暂停当前标签页的自动刷新"
+  },
+  "condition": {
+    "message": "条件"
+  },
+  "conditionAnyChange": {
+    "message": "任何变化"
+  },
+  "conditionCountChanges": {
+    "message": "匹配数量发生变化"
+  },
+  "conditionCountCrossesAbove": {
+    "message": "匹配数量升至 $2 以上"
+  },
+  "conditionCountCrossesBelow": {
+    "message": "匹配数量降至 $2 以下"
+  },
+  "conditionCountDecreases": {
+    "message": "匹配数量减少"
+  },
+  "conditionCountEquals": {
+    "message": "匹配数量等于 $2"
+  },
+  "conditionCountGreaterThan": {
+    "message": "匹配数量高于 $2"
+  },
+  "conditionCountIncreases": {
+    "message": "匹配数量增加"
+  },
+  "conditionCountLessThan": {
+    "message": "匹配数量低于 $2"
+  },
+  "conditionElementAppears": {
+    "message": "元素出现"
+  },
+  "conditionElementDisappears": {
+    "message": "元素消失"
+  },
+  "conditionJoinAnd": {
+    "message": " 和 "
+  },
+  "conditionJoinOr": {
+    "message": " 或 "
+  },
+  "conditionNumAnyChange": {
+    "message": "数字发生变化"
+  },
+  "conditionNumChangesByAbs": {
+    "message": "数字至少变化 $2"
+  },
+  "conditionNumChangesByPct": {
+    "message": "数字至少变化 $2%"
+  },
+  "conditionNumCrossesAbove": {
+    "message": "数字升至 $2 以上"
+  },
+  "conditionNumCrossesBelow": {
+    "message": "数字降至 $2 以下"
+  },
+  "conditionNumDecreases": {
+    "message": "数字减少"
+  },
+  "conditionNumEquals": {
+    "message": "数字等于 $2"
+  },
+  "conditionNumGreaterEqual": {
+    "message": "数字至少为 $2"
+  },
+  "conditionNumGreaterThan": {
+    "message": "数字高于 $2"
+  },
+  "conditionNumIncreases": {
+    "message": "数字增加"
+  },
+  "conditionNumLessEqual": {
+    "message": "数字最多为 $2"
+  },
+  "conditionNumLessThan": {
+    "message": "数字低于 $2"
+  },
+  "conditionNumNotEquals": {
+    "message": "数字不等于 $2"
+  },
+  "conditionTextAnyChange": {
+    "message": "文本发生变化"
+  },
+  "conditionTextAppears": {
+    "message": "“$1” 出现"
+  },
+  "conditionTextChangesByChars": {
+    "message": "文本至少变化 $2 个字符"
+  },
+  "conditionTextContains": {
+    "message": "文本包含“$1”"
+  },
+  "conditionTextDisappears": {
+    "message": "“$1” 消失"
+  },
+  "conditionTextEndsWith": {
+    "message": "文本以“$1”结尾"
+  },
+  "conditionTextEquals": {
+    "message": "文本等于“$1”"
+  },
+  "conditionTextMatchesRegex": {
+    "message": "文本匹配 /$1/"
+  },
+  "conditionTextNotContains": {
+    "message": "文本不再包含“$1”"
+  },
+  "conditionTextNotEquals": {
+    "message": "文本不是“$1”"
+  },
+  "conditionTextStartsWith": {
+    "message": "文本以“$1”开头"
+  },
+  "confirmClearHistory": {
+    "message": "清除历史记录？此操作无法撤销。"
+  },
+  "confirmDeleteAllData": {
+    "message": "删除此设备上的所有 AutoRefreshPage 数据？任务、配置文件、设置和历史记录都会被移除。"
+  },
+  "contextDashboard": {
+    "message": "打开 AutoRefreshPage 控制面板"
+  },
+  "contextMonitor": {
+    "message": "监控此页面的一部分…"
+  },
+  "contextPauseResume": {
+    "message": "暂停 / 继续此标签页"
+  },
+  "contextRefresh1m": {
+    "message": "每 1 分钟刷新此标签页"
+  },
+  "contextRefresh30": {
+    "message": "每 30 秒刷新此标签页"
+  },
+  "contextRefresh5m": {
+    "message": "每 5 分钟刷新此标签页"
+  },
+  "contextStop": {
+    "message": "停止刷新此标签页"
+  },
+  "creating": {
+    "message": "正在创建…"
+  },
+  "csvConditionResult": {
+    "message": "条件结果"
+  },
+  "csvDiffSummary": {
+    "message": "差异摘要"
+  },
+  "csvJobId": {
+    "message": "任务 ID"
+  },
+  "csvMessage": {
+    "message": "消息"
+  },
+  "csvMonitorId": {
+    "message": "监控 ID"
+  },
+  "csvNewNumber": {
+    "message": "新数字"
+  },
+  "csvNewValue": {
+    "message": "新值"
+  },
+  "csvOldNumber": {
+    "message": "旧数字"
+  },
+  "csvOldValue": {
+    "message": "旧值"
+  },
+  "csvPageTitle": {
+    "message": "页面标题"
+  },
+  "csvTimestamp": {
+    "message": "时间戳"
+  },
+  "csvType": {
+    "message": "类型"
+  },
+  "csvUrl": {
+    "message": "URL"
+  },
+  "currentTab": {
+    "message": "当前标签页"
+  },
+  "custom": {
+    "message": "自定义"
+  },
+  "dashboardHistory": {
+    "message": "控制面板和历史记录"
+  },
+  "dashboardPageTitle": {
+    "message": "AutoRefreshPage — 控制面板"
+  },
+  "daysToKeep": {
+    "message": "保留天数"
+  },
+  "defaultInterval": {
+    "message": "默认间隔"
+  },
+  "defaultProfileName": {
+    "message": "配置文件"
+  },
+  "defaults": {
+    "message": "默认值"
+  },
+  "delete": {
+    "message": "删除"
+  },
+  "deleteAllLocalData": {
+    "message": "删除所有本地数据"
+  },
+  "description": {
+    "message": "描述"
+  },
+  "desktopNotifications": {
+    "message": "监控的桌面通知"
+  },
+  "diffCharactersChanged": {
+    "message": "+$1 / −$2 个字符"
+  },
+  "diffLinesChanged": {
+    "message": "新增 $1 行，删除 $2 行"
+  },
+  "diffNoChange": {
+    "message": "无变化"
+  },
+  "done": {
+    "message": "完成"
+  },
+  "duration15Minutes": {
+    "message": "15 分钟"
+  },
+  "duration1Minute": {
+    "message": "1 分钟"
+  },
+  "duration30Seconds": {
+    "message": "30 秒"
+  },
+  "duration5Minutes": {
+    "message": "5 分钟"
+  },
+  "durationHoursLong": {
+    "message": "$1 小时"
+  },
+  "durationHoursMinutesShort": {
+    "message": "$1小时 $2分"
+  },
+  "durationHoursShort": {
+    "message": "$1小时"
+  },
+  "durationMinutesLong": {
+    "message": "$1 分钟"
+  },
+  "durationMinutesSecondsShort": {
+    "message": "$1分 $2秒"
+  },
+  "durationMinutesShort": {
+    "message": "$1分"
+  },
+  "durationNow": {
+    "message": "现在"
+  },
+  "durationSecondsLong": {
+    "message": "$1 秒"
+  },
+  "durationSecondsShort": {
+    "message": "$1秒"
+  },
+  "emptyValue": {
+    "message": "（空）"
+  },
+  "ended": {
+    "message": "已结束"
+  },
+  "errorPageLoadTimeout": {
+    "message": "页面加载耗时过长。"
+  },
+  "errorTabReloadFailed": {
+    "message": "无法重新加载标签页。"
+  },
+  "eventAutoclickAttempted": {
+    "message": "已尝试自动点击"
+  },
+  "eventAutoclickFailed": {
+    "message": "自动点击失败"
+  },
+  "eventAutoclickSucceeded": {
+    "message": "自动点击成功"
+  },
+  "eventBaselineCreated": {
+    "message": "已创建基准"
+  },
+  "eventBaselineReset": {
+    "message": "已重置基准"
+  },
+  "eventChangeDetected": {
+    "message": "检测到变化"
+  },
+  "eventConditionCleared": {
+    "message": "条件已清除"
+  },
+  "eventConditionMatched": {
+    "message": "条件匹配"
+  },
+  "eventError": {
+    "message": "错误"
+  },
+  "eventJobCreated": {
+    "message": "任务已创建"
+  },
+  "eventJobPaused": {
+    "message": "任务已暂停"
+  },
+  "eventJobResumed": {
+    "message": "任务已继续"
+  },
+  "eventJobStarted": {
+    "message": "任务已启动"
+  },
+  "eventJobStopped": {
+    "message": "任务已停止"
+  },
+  "eventNotificationClicked": {
+    "message": "通知已点击"
+  },
+  "eventNotificationShown": {
+    "message": "通知已显示"
+  },
+  "eventPermissionGranted": {
+    "message": "权限已授予"
+  },
+  "eventPermissionRevoked": {
+    "message": "权限已撤销"
+  },
+  "eventRefreshCompleted": {
+    "message": "刷新完成"
+  },
+  "eventRefreshDelayed": {
+    "message": "刷新延迟"
+  },
+  "eventRefreshFailed": {
+    "message": "刷新失败"
+  },
+  "eventRefreshInitiated": {
+    "message": "刷新已开始"
+  },
+  "eventSelectorFailed": {
+    "message": "选择器失败"
+  },
+  "eventSelectorRecovered": {
+    "message": "选择器已恢复"
+  },
+  "exportConfig": {
+    "message": "导出配置"
+  },
+  "exportEverythingJson": {
+    "message": "导出全部 (JSON)"
+  },
+  "exportHistoryCsv": {
+    "message": "导出历史记录 (CSV)"
+  },
+  "extDesc": {
+    "message": "自动刷新标签页、监控页面变化，并在文本、数字、价格或元素变化时发送本地提醒。"
+  },
+  "extName": {
+    "message": "AutoRefreshPage – 标签页刷新和页面监控"
+  },
+  "extShortName": {
+    "message": "AutoRefreshPage"
+  },
+  "extractErrorGeneric": {
+    "message": "无法读取页面内容。"
+  },
+  "extractErrorMissingPermission": {
+    "message": "需要站点访问权限才能读取此页面。"
+  },
+  "extractErrorNumberParse": {
+    "message": "AutoRefreshPage 找到了文本，但无法将其读取为数字。"
+  },
+  "extractErrorSelectorAmbiguous": {
+    "message": "此选择器现在匹配多个元素。请重新选择元素。"
+  },
+  "extractErrorSelectorMissing": {
+    "message": "找不到所选元素。页面布局可能已更改。"
+  },
+  "fastBadge": {
+    "message": "快速"
+  },
+  "fastModeHint": {
+    "message": "快速模式（低于 30 秒）为尽力而为：非活动标签页、睡眠或浏览器限流可能会造成延迟。"
+  },
+  "feedback": {
+    "message": "反馈"
+  },
+  "feedbackBug": {
+    "message": "错误报告"
+  },
+  "feedbackErrorDescribe": {
+    "message": "请描述你的反馈。"
+  },
+  "feedbackErrorSend": {
+    "message": "无法发送反馈。请重试。"
+  },
+  "feedbackOther": {
+    "message": "其他"
+  },
+  "feedbackPlaceholder": {
+    "message": "描述你的反馈…"
+  },
+  "feedbackPraise": {
+    "message": "表扬"
+  },
+  "feedbackSuggestion": {
+    "message": "建议"
+  },
+  "feedbackThanks": {
+    "message": "谢谢——你的反馈已发送。"
+  },
+  "feedbackType": {
+    "message": "反馈类型"
+  },
+  "focusThisTab": {
+    "message": "聚焦此标签页"
+  },
+  "hardReloadBypassCache": {
+    "message": "强制重新加载（绕过缓存）"
+  },
+  "hardReloadDefault": {
+    "message": "默认强制重新加载"
+  },
+  "helpTitle": {
+    "message": "帮助与工作原理"
+  },
+  "history": {
+    "message": "历史记录"
+  },
+  "historyMigrationFailed": {
+    "message": "存储迁移失败（$1）。任务已暂停；数据已保留。"
+  },
+  "historyPausedReason": {
+    "message": "已暂停：$1"
+  },
+  "historyRefreshDelayed": {
+    "message": "由于 Chrome 或电脑处于非活动状态，本次检查运行较晚。"
+  },
+  "historySelectorRecovered": {
+    "message": "已恢复选择器：$1"
+  },
+  "historyStoppedReason": {
+    "message": "已停止：$1"
+  },
+  "historyTabClosedStopped": {
+    "message": "标签页已关闭，因此此任务已停止。"
+  },
+  "ignoreCapitalization": {
+    "message": "忽略大小写"
+  },
+  "import": {
+    "message": "导入…"
+  },
+  "importFailed": {
+    "message": "导入失败。"
+  },
+  "importSuccess": {
+    "message": "已导入设置和配置文件。"
+  },
+  "keyboardShortcuts": {
+    "message": "键盘快捷键"
+  },
+  "keyboardShortcutsBodyBefore": {
+    "message": "在这里设置开始/暂停、停止、立即刷新和选择元素的快捷键："
+  },
+  "labelActions": {
+    "message": "操作"
+  },
+  "labelDetails": {
+    "message": "详细信息"
+  },
+  "labelEvent": {
+    "message": "事件"
+  },
+  "labelPage": {
+    "message": "页面"
+  },
+  "labelRefreshes": {
+    "message": "刷新次数"
+  },
+  "labelSchedule": {
+    "message": "计划"
+  },
+  "labelStatus": {
+    "message": "状态"
+  },
+  "labelTime": {
+    "message": "时间"
+  },
+  "labelWatching": {
+    "message": "正在监控"
+  },
+  "lastRefresh": {
+    "message": "上次刷新"
+  },
+  "lastValue": {
+    "message": "上次 $1"
+  },
+  "leaveEmpty": {
+    "message": "请留空"
+  },
+  "loading": {
+    "message": "正在加载…"
+  },
+  "localOnly": {
+    "message": "● 仅本地"
+  },
+  "localOnlyNoAccountNoServer": {
+    "message": "● 仅本地 · 无需账号 · 无服务器"
+  },
+  "matchesElements": {
+    "message": "· 匹配 $1 个元素"
+  },
+  "maxEventsKept": {
+    "message": "最大保留事件数"
+  },
+  "maxSeconds": {
+    "message": "最大（秒）"
+  },
+  "messageErrorApplyProfile": {
+    "message": "无法在此处应用配置文件。"
+  },
+  "messageErrorInvalid": {
+    "message": "消息无效。"
+  },
+  "messageErrorJobNotFound": {
+    "message": "找不到任务。"
+  },
+  "messageErrorNoActiveTab": {
+    "message": "没有活动标签页。"
+  },
+  "messageErrorPickerStart": {
+    "message": "无法在此页面启动选择器。"
+  },
+  "messageErrorRequestSiteAccess": {
+    "message": "请从弹窗请求站点访问权限。"
+  },
+  "messageErrorSenderMismatch": {
+    "message": "发送方不匹配。"
+  },
+  "migrationNewerVersion": {
+    "message": "数据由较新版本的 AutoRefreshPage 写入。"
+  },
+  "minSeconds": {
+    "message": "最小（秒）"
+  },
+  "monitorIntro": {
+    "message": "监控特定元素的变化，例如价格、状态、短语或数量。不会向任何地方发送数据。"
+  },
+  "monitorPartPage": {
+    "message": "监控页面的一部分…"
+  },
+  "muteAllSounds": {
+    "message": "静音所有声音"
+  },
+  "navAbout": {
+    "message": "关于"
+  },
+  "navHelp": {
+    "message": "帮助"
+  },
+  "navHistory": {
+    "message": "历史"
+  },
+  "navJobs": {
+    "message": "任务"
+  },
+  "navProfiles": {
+    "message": "配置文件"
+  },
+  "navSettings": {
+    "message": "设置"
+  },
+  "navigationTimeoutSeconds": {
+    "message": "导航超时（秒）"
+  },
+  "next": {
+    "message": "下一步"
+  },
+  "noActiveJobs": {
+    "message": "没有活动任务。请在任意页面打开弹窗以启动一个任务。"
+  },
+  "noActiveTab": {
+    "message": "没有活动标签页。"
+  },
+  "noEvents": {
+    "message": "还没有事件。"
+  },
+  "noProfiles": {
+    "message": "还没有配置文件。"
+  },
+  "notificationErrorTitle": {
+    "message": "$1 — 已暂停"
+  },
+  "notificationMatchTitle": {
+    "message": "$1 — $2"
+  },
+  "notificationOpenPage": {
+    "message": "打开页面"
+  },
+  "notificationStopMonitor": {
+    "message": "停止监控"
+  },
+  "notifyContinue": {
+    "message": "通知我并继续刷新"
+  },
+  "notifyPause": {
+    "message": "通知我并暂停"
+  },
+  "notifyStop": {
+    "message": "通知我并停止刷新"
+  },
+  "opAppears": {
+    "message": "出现"
+  },
+  "opChanges": {
+    "message": "变化"
+  },
+  "opChangesAtAll": {
+    "message": "发生任何变化"
+  },
+  "opChangesByAtLeastPct": {
+    "message": "至少变化 (%)"
+  },
+  "opContains": {
+    "message": "包含"
+  },
+  "opCrossesAbove": {
+    "message": "上穿"
+  },
+  "opCrossesBelow": {
+    "message": "下穿"
+  },
+  "opDecreases": {
+    "message": "减少"
+  },
+  "opDisappears": {
+    "message": "消失"
+  },
+  "opDropsBelow": {
+    "message": "降至以下"
+  },
+  "opEquals": {
+    "message": "等于"
+  },
+  "opGoesAbove": {
+    "message": "升至以上"
+  },
+  "opIncreases": {
+    "message": "增加"
+  },
+  "opIsAbove": {
+    "message": "高于"
+  },
+  "opIsBelow": {
+    "message": "低于"
+  },
+  "opMatchesRegex": {
+    "message": "匹配正则表达式"
+  },
+  "opNoLongerContains": {
+    "message": "不再包含"
+  },
+  "opPhraseAppears": {
+    "message": "短语出现"
+  },
+  "opPhraseDisappears": {
+    "message": "短语消失"
+  },
+  "pause": {
+    "message": "暂停"
+  },
+  "pauseDifferentSite": {
+    "message": "如果页面更改为其他站点则暂停"
+  },
+  "pauseLoginCaptcha": {
+    "message": "在登录 / CAPTCHA 页面暂停"
+  },
+  "pauseReasonAddressChanged": {
+    "message": "页面更改为不同地址"
+  },
+  "pauseReasonMatch": {
+    "message": "匹配"
+  },
+  "pauseReasonNeedsAttention": {
+    "message": "页面可能需要你的注意"
+  },
+  "pauseWhileTyping": {
+    "message": "我输入时暂停（需要站点访问权限）"
+  },
+  "pickerCaptured": {
+    "message": "已捕获元素——正在打开监控编辑器…"
+  },
+  "pickerInstructions": {
+    "message": "点击要监控的元素。按 Esc 取消 · 使用方向键调整选择。"
+  },
+  "placeholderUnlimited": {
+    "message": "无限制"
+  },
+  "playLocalSound": {
+    "message": "播放本地声音"
+  },
+  "policyActive": {
+    "message": "活动（聚焦）"
+  },
+  "policyAlways": {
+    "message": "始终"
+  },
+  "policyInactive": {
+    "message": "非活动（后台）"
+  },
+  "popupPageTitle": {
+    "message": "AutoRefreshPage"
+  },
+  "preset10s": {
+    "message": "10 秒"
+  },
+  "preset15m": {
+    "message": "15 分钟"
+  },
+  "preset1h": {
+    "message": "1 小时"
+  },
+  "preset1m": {
+    "message": "1 分钟"
+  },
+  "preset30m": {
+    "message": "30 分钟"
+  },
+  "preset30s": {
+    "message": "30 秒"
+  },
+  "preset5m": {
+    "message": "5 分钟"
+  },
+  "preset5s": {
+    "message": "5 秒"
+  },
+  "previewElementAbsent": {
+    "message": "元素不存在"
+  },
+  "previewElementPresent": {
+    "message": "元素存在"
+  },
+  "previewMatchingElements": {
+    "message": "$1 个匹配元素"
+  },
+  "previewParsedNumber": {
+    "message": "解析的数字：$1（来自“$2”）"
+  },
+  "previewReadFailed": {
+    "message": "无法读取值（$1）。"
+  },
+  "privacy": {
+    "message": "隐私"
+  },
+  "privacyBody": {
+    "message": "所有内容——设置、监控、捕获的值和历史记录——都保存在浏览器本地存储中。移除扩展即可清除全部内容。"
+  },
+  "profileApplied": {
+    "message": "已应用到当前标签页。"
+  },
+  "profileApplyFailed": {
+    "message": "无法在此处应用。"
+  },
+  "profilesDescription": {
+    "message": "从“任务”标签页保存任务设置，然后一键应用到任意标签页。"
+  },
+  "promptProfileName": {
+    "message": "配置文件名称？"
+  },
+  "protectUnsavedForms": {
+    "message": "保护未保存的表单编辑"
+  },
+  "quotedText": {
+    "message": "“$1”"
+  },
+  "randomInterval": {
+    "message": "随机间隔"
+  },
+  "refresh": {
+    "message": "刷新"
+  },
+  "refreshBehavior": {
+    "message": "刷新行为"
+  },
+  "refreshNow": {
+    "message": "立即刷新"
+  },
+  "refreshOnly": {
+    "message": "仅刷新"
+  },
+  "refreshPlusMonitor": {
+    "message": "刷新 + 监控"
+  },
+  "refreshWhen": {
+    "message": "仅当标签页为以下状态时刷新"
+  },
+  "removeUrlQuery": {
+    "message": "从历史记录中移除 URL 查询和片段"
+  },
+  "resume": {
+    "message": "继续"
+  },
+  "retention": {
+    "message": "保留"
+  },
+  "review": {
+    "message": "检查"
+  },
+  "reviewAfterContinue": {
+    "message": "提醒后继续刷新。"
+  },
+  "reviewAfterPause": {
+    "message": "提醒后暂停。"
+  },
+  "reviewAfterStop": {
+    "message": "提醒后停止刷新。"
+  },
+  "reviewFreqLive": {
+    "message": "实时监控此元素并"
+  },
+  "reviewFreqReload": {
+    "message": "每 $1，重新加载此页面并"
+  },
+  "reviewPrivacy": {
+    "message": "所有内容都保留在此设备上。第一个值会成为基准，且不会触发提醒。"
+  },
+  "reviewSentence": {
+    "message": "$1在 $2 $3 时通知我。$4"
+  },
+  "reviewValueCount": {
+    "message": "匹配数量"
+  },
+  "reviewValueElement": {
+    "message": "元素"
+  },
+  "reviewValueNumber": {
+    "message": "数字"
+  },
+  "reviewValueText": {
+    "message": "文本"
+  },
+  "sampleValue": {
+    "message": "示例：$1"
+  },
+  "save": {
+    "message": "保存"
+  },
+  "saved": {
+    "message": "已保存"
+  },
+  "savedProfiles": {
+    "message": "已保存的配置文件"
+  },
+  "scheduleErrorBelow30": {
+    "message": "Chrome 可能会延迟 30 秒以下的后台计时器。请使用尽力而为的快速模式，或选择 30 秒及以上。"
+  },
+  "scheduleErrorFastLong": {
+    "message": "快速模式支持 5–29 秒。更长时间请使用标准模式。"
+  },
+  "scheduleErrorFastRange": {
+    "message": "快速模式支持 5–29 秒。"
+  },
+  "scheduleErrorMaxMin": {
+    "message": "最大值必须至少等于最小值。"
+  },
+  "scheduleErrorMinMax": {
+    "message": "请输入最小值和最大值。"
+  },
+  "scheduleErrorRandomBelow30": {
+    "message": "Chrome 可能会延迟 30 秒以下的后台计时器。请使用快速模式，或选择 30 秒及以上。"
+  },
+  "scheduleErrorTooShort": {
+    "message": "间隔太短。"
+  },
+  "scheduleErrorValidInterval": {
+    "message": "请输入有效的间隔。"
+  },
+  "scheduleEvery": {
+    "message": "每 $1"
+  },
+  "scheduleFastSuffix": {
+    "message": " · 快速（尽力而为）"
+  },
+  "scheduleRange": {
+    "message": "$1–$2"
+  },
+  "selectElementToMonitor": {
+    "message": "选择要监控的元素"
+  },
+  "selectedOn": {
+    "message": "已在以下网站选择"
+  },
+  "sendFeedback": {
+    "message": "发送反馈"
+  },
+  "sendFeedbackSubtitle": {
+    "message": "帮助改进 AutoRefreshPage"
+  },
+  "sendFeedbackTitle": {
+    "message": "发送反馈"
+  },
+  "sending": {
+    "message": "正在发送…"
+  },
+  "settings": {
+    "message": "设置"
+  },
+  "showDesktopNotification": {
+    "message": "显示桌面通知"
+  },
+  "siteAccess": {
+    "message": "站点访问"
+  },
+  "siteAccessBody": {
+    "message": "普通自动刷新不需要页面访问权限。监控、元素高亮和交互感知暂停需要访问你选择的特定站点。绝不会发送任何内容。"
+  },
+  "siteAccessDenied": {
+    "message": "未授予站点访问权限。你仍可使用仅刷新模式。"
+  },
+  "siteAccessHint": {
+    "message": "系统会请求访问此站点，以便在本地读取页面。"
+  },
+  "snooze15m": {
+    "message": "15 分钟"
+  },
+  "snooze1h": {
+    "message": "1 小时"
+  },
+  "snooze5m": {
+    "message": "推迟 5 分钟"
+  },
+  "stableChecks": {
+    "message": "要求条件连续成立 N 次检查"
+  },
+  "startAutoRefresh": {
+    "message": "开始自动刷新"
+  },
+  "startMonitoring": {
+    "message": "开始监控"
+  },
+  "starting": {
+    "message": "正在启动…"
+  },
+  "statusChecking": {
+    "message": "正在检查…"
+  },
+  "statusDraft": {
+    "message": "草稿"
+  },
+  "statusError": {
+    "message": "错误"
+  },
+  "statusMatched": {
+    "message": "检测到变化"
+  },
+  "statusOrphaned": {
+    "message": "标签页已关闭"
+  },
+  "statusPaused": {
+    "message": "已暂停"
+  },
+  "statusPostponed": {
+    "message": "已推迟"
+  },
+  "statusReloading": {
+    "message": "正在重新加载…"
+  },
+  "statusRunning": {
+    "message": "运行中"
+  },
+  "statusStopped": {
+    "message": "已停止"
+  },
+  "stop": {
+    "message": "停止"
+  },
+  "stopAfterN": {
+    "message": "N 次刷新后停止（可选）"
+  },
+  "stopReasonMatch": {
+    "message": "匹配"
+  },
+  "stopReasonReachedRefreshLimit": {
+    "message": "达到刷新限制"
+  },
+  "stopReasonReachedStopTime": {
+    "message": "达到停止时间"
+  },
+  "stopRefreshOnChange": {
+    "message": "检测到变化时停止刷新"
+  },
+  "supportedPages": {
+    "message": "支持的页面"
+  },
+  "supportedPagesBodyAfter": {
+    "message": "页面可用。Chrome 系统页面、网上应用店以及其他扩展页面无法刷新或读取——这是浏览器限制。"
+  },
+  "supportedPagesBodyBefore": {
+    "message": "普通"
+  },
+  "tabMonitor": {
+    "message": "监控"
+  },
+  "tabRefresh": {
+    "message": "刷新"
+  },
+  "targetAll": {
+    "message": "所有浏览器标签页"
+  },
+  "targetSameDomain": {
+    "message": "此站点的所有标签页"
+  },
+  "targetThisTab": {
+    "message": "此标签页"
+  },
+  "targetWindow": {
+    "message": "此窗口中的所有标签页"
+  },
+  "testOnPage": {
+    "message": "在页面上测试"
+  },
+  "text": {
+    "message": "文本"
+  },
+  "timerLimits": {
+    "message": "计时器限制"
+  },
+  "timerLimitsBodyAfter": {
+    "message": "：非活动标签页、睡眠和浏览器限流可能会造成延迟。"
+  },
+  "timerLimitsBodyBefore": {
+    "message": "30 秒或更长的间隔较为可靠。更快的间隔（5–29 秒）属于"
+  },
+  "unitHours": {
+    "message": "小时"
+  },
+  "unitMinutes": {
+    "message": "分钟"
+  },
+  "unitSeconds": {
+    "message": "秒"
+  },
+  "unknown": {
+    "message": "未知"
+  },
+  "unsupportedBrowserPageRefreshInspect": {
+    "message": "Chrome 不允许扩展刷新或检查此页面。"
+  },
+  "unsupportedBrowserPageRun": {
+    "message": "Chrome 不允许扩展在此页面上运行。"
+  },
+  "unsupportedInvalidUrl": {
+    "message": "此页面没有有效的网址。"
+  },
+  "unsupportedPage": {
+    "message": "不支持的页面"
+  },
+  "validatorEnterSelector": {
+    "message": "请输入选择器。"
+  },
+  "validatorInvalidCssSelector": {
+    "message": "这不是有效的 CSS 选择器。"
+  },
+  "validatorInvalidJson": {
+    "message": "文件不是有效的 JSON。"
+  },
+  "validatorInvalidPattern": {
+    "message": "无效模式：$1"
+  },
+  "validatorInvalidRegexFlags": {
+    "message": "正则表达式标志无效。"
+  },
+  "validatorNoImportData": {
+    "message": "文件中未找到设置、配置文件或任务。"
+  },
+  "validatorPatternTooLong": {
+    "message": "模式太长。"
+  },
+  "validatorSelectorTooLong": {
+    "message": "选择器太长。"
+  },
+  "validatorUnexpectedImportShape": {
+    "message": "导入文件的结构不符合预期。"
+  },
+  "value": {
+    "message": "值"
+  },
+  "valueAbsent": {
+    "message": "不存在"
+  },
+  "valueAttribute": {
+    "message": "一个属性"
+  },
+  "valueCount": {
+    "message": "匹配数量"
+  },
+  "valueExists": {
+    "message": "是否存在"
+  },
+  "valueInnerHtml": {
+    "message": "内部 HTML"
+  },
+  "valueNumberPrice": {
+    "message": "数字 / 价格"
+  },
+  "valuePresent": {
+    "message": "存在"
+  },
+  "valueText": {
+    "message": "文本"
+  },
+  "watchLive": {
+    "message": "实时监控，无需重新加载（最适合单页应用）"
+  },
+  "watchingValue": {
+    "message": "正在监控：$1"
+  },
+  "wizardAlertWhen": {
+    "message": "当值…时提醒我"
+  },
+  "wizardFrequencyQuestion": {
+    "message": "我应该多久检查一次？"
+  },
+  "wizardOnChange": {
+    "message": "检测到变化时…"
+  },
+  "wizardStepAlert": {
+    "message": "提醒"
+  },
+  "wizardStepCondition": {
+    "message": "条件"
+  },
+  "wizardStepFrequency": {
+    "message": "频率"
+  },
+  "wizardStepReview": {
+    "message": "检查"
+  },
+  "wizardStepValue": {
+    "message": "值"
+  },
+  "wizardWatchQuestion": {
+    "message": "我应该监控此元素的什么内容？"
+  }
+}

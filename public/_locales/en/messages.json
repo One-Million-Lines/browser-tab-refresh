@@ -1,0 +1,1678 @@
+{
+  "aboutBody1": {
+    "description": "UI text.",
+    "message": "$1 is free and open source. Browse the code, report an issue, or contribute on GitHub."
+  },
+  "aboutBody2After": {
+    "description": "UI text.",
+    "message": "project. Try all our tools — they're free and open source."
+  },
+  "aboutBody2Before": {
+    "description": "UI text.",
+    "message": "It's part of the"
+  },
+  "aboutTitle": {
+    "description": "UI text.",
+    "message": "About $1"
+  },
+  "actionTitle": {
+    "description": "UI text.",
+    "message": "AutoRefreshPage — auto refresh & monitor"
+  },
+  "activeJobs": {
+    "description": "UI text.",
+    "message": "Active jobs"
+  },
+  "advancedOptions": {
+    "description": "UI text.",
+    "message": "Advanced options"
+  },
+  "alerts": {
+    "description": "UI text.",
+    "message": "Alerts"
+  },
+  "allJobs": {
+    "description": "UI text.",
+    "message": "All jobs"
+  },
+  "applyCurrentTab": {
+    "description": "UI text.",
+    "message": "Apply to current tab"
+  },
+  "applyTo": {
+    "description": "UI text.",
+    "message": "Apply to"
+  },
+  "attributeName": {
+    "description": "UI text.",
+    "message": "Attribute name"
+  },
+  "autoClickAmbiguousTarget": {
+    "description": "UI text.",
+    "message": "ambiguous target"
+  },
+  "autoClickBlockedInputType": {
+    "description": "UI text.",
+    "message": "blocked input type"
+  },
+  "autoClickCooldown": {
+    "description": "UI text.",
+    "message": "cooldown"
+  },
+  "autoClickHighRiskLabel": {
+    "description": "UI text.",
+    "message": "high-risk label: $1"
+  },
+  "autoClickPaymentField": {
+    "description": "UI text.",
+    "message": "payment field"
+  },
+  "autoClickTargetNotFound": {
+    "description": "UI text.",
+    "message": "target not found"
+  },
+  "back": {
+    "description": "UI text.",
+    "message": "Back"
+  },
+  "backupData": {
+    "description": "UI text.",
+    "message": "Backup & data"
+  },
+  "badgeError": {
+    "description": "UI text.",
+    "message": "ERR"
+  },
+  "badgeFast": {
+    "description": "UI text.",
+    "message": "FAST"
+  },
+  "baseline": {
+    "description": "UI text.",
+    "message": "Baseline"
+  },
+  "baselineFirst": {
+    "description": "UI text.",
+    "message": "Compare with the first value"
+  },
+  "baselinePrevious": {
+    "description": "UI text.",
+    "message": "Compare with the previous check"
+  },
+  "bestEffort": {
+    "description": "UI text.",
+    "message": "best effort"
+  },
+  "cancel": {
+    "description": "UI text.",
+    "message": "Cancel"
+  },
+  "clear": {
+    "description": "UI text.",
+    "message": "Clear"
+  },
+  "close": {
+    "description": "UI text.",
+    "message": "Close"
+  },
+  "cmdOpen": {
+    "description": "UI text.",
+    "message": "Open AutoRefreshPage"
+  },
+  "cmdPickElement": {
+    "description": "UI text.",
+    "message": "Select an element to monitor"
+  },
+  "cmdRefreshNow": {
+    "description": "UI text.",
+    "message": "Refresh the current tab now"
+  },
+  "cmdStopCurrent": {
+    "description": "UI text.",
+    "message": "Stop auto refresh for the current tab"
+  },
+  "cmdToggleCurrent": {
+    "description": "UI text.",
+    "message": "Start / pause auto refresh for the current tab"
+  },
+  "condition": {
+    "description": "UI text.",
+    "message": "Condition"
+  },
+  "conditionAnyChange": {
+    "description": "UI text.",
+    "message": "any change"
+  },
+  "conditionCountChanges": {
+    "description": "UI text.",
+    "message": "the match count changes"
+  },
+  "conditionCountCrossesAbove": {
+    "description": "UI text.",
+    "message": "the match count rises above $2"
+  },
+  "conditionCountCrossesBelow": {
+    "description": "UI text.",
+    "message": "the match count drops below $2"
+  },
+  "conditionCountDecreases": {
+    "description": "UI text.",
+    "message": "the match count decreases"
+  },
+  "conditionCountEquals": {
+    "description": "UI text.",
+    "message": "the match count equals $2"
+  },
+  "conditionCountGreaterThan": {
+    "description": "UI text.",
+    "message": "the match count is above $2"
+  },
+  "conditionCountIncreases": {
+    "description": "UI text.",
+    "message": "the match count increases"
+  },
+  "conditionCountLessThan": {
+    "description": "UI text.",
+    "message": "the match count is below $2"
+  },
+  "conditionElementAppears": {
+    "description": "UI text.",
+    "message": "the element appears"
+  },
+  "conditionElementDisappears": {
+    "description": "UI text.",
+    "message": "the element disappears"
+  },
+  "conditionJoinAnd": {
+    "description": "UI text.",
+    "message": " and "
+  },
+  "conditionJoinOr": {
+    "description": "UI text.",
+    "message": " or "
+  },
+  "conditionNumAnyChange": {
+    "description": "UI text.",
+    "message": "the number changes"
+  },
+  "conditionNumChangesByAbs": {
+    "description": "UI text.",
+    "message": "the number changes by at least $2"
+  },
+  "conditionNumChangesByPct": {
+    "description": "UI text.",
+    "message": "the number changes by at least $2%"
+  },
+  "conditionNumCrossesAbove": {
+    "description": "UI text.",
+    "message": "the number rises above $2"
+  },
+  "conditionNumCrossesBelow": {
+    "description": "UI text.",
+    "message": "the number drops below $2"
+  },
+  "conditionNumDecreases": {
+    "description": "UI text.",
+    "message": "the number decreases"
+  },
+  "conditionNumEquals": {
+    "description": "UI text.",
+    "message": "the number equals $2"
+  },
+  "conditionNumGreaterEqual": {
+    "description": "UI text.",
+    "message": "the number is at least $2"
+  },
+  "conditionNumGreaterThan": {
+    "description": "UI text.",
+    "message": "the number is above $2"
+  },
+  "conditionNumIncreases": {
+    "description": "UI text.",
+    "message": "the number increases"
+  },
+  "conditionNumLessEqual": {
+    "description": "UI text.",
+    "message": "the number is at most $2"
+  },
+  "conditionNumLessThan": {
+    "description": "UI text.",
+    "message": "the number is below $2"
+  },
+  "conditionNumNotEquals": {
+    "description": "UI text.",
+    "message": "the number is not $2"
+  },
+  "conditionTextAnyChange": {
+    "description": "UI text.",
+    "message": "the text changes"
+  },
+  "conditionTextAppears": {
+    "description": "UI text.",
+    "message": "“$1” appears"
+  },
+  "conditionTextChangesByChars": {
+    "description": "UI text.",
+    "message": "the text changes by at least $2 characters"
+  },
+  "conditionTextContains": {
+    "description": "UI text.",
+    "message": "the text contains “$1”"
+  },
+  "conditionTextDisappears": {
+    "description": "UI text.",
+    "message": "“$1” disappears"
+  },
+  "conditionTextEndsWith": {
+    "description": "UI text.",
+    "message": "the text ends with “$1”"
+  },
+  "conditionTextEquals": {
+    "description": "UI text.",
+    "message": "the text equals “$1”"
+  },
+  "conditionTextMatchesRegex": {
+    "description": "UI text.",
+    "message": "the text matches /$1/"
+  },
+  "conditionTextNotContains": {
+    "description": "UI text.",
+    "message": "the text no longer contains “$1”"
+  },
+  "conditionTextNotEquals": {
+    "description": "UI text.",
+    "message": "the text is not “$1”"
+  },
+  "conditionTextStartsWith": {
+    "description": "UI text.",
+    "message": "the text starts with “$1”"
+  },
+  "confirmClearHistory": {
+    "description": "UI text.",
+    "message": "Clear history? This cannot be undone."
+  },
+  "confirmDeleteAllData": {
+    "description": "UI text.",
+    "message": "Delete ALL AutoRefreshPage data on this device? Jobs, profiles, settings, and history will be removed."
+  },
+  "contextDashboard": {
+    "description": "UI text.",
+    "message": "Open AutoRefreshPage dashboard"
+  },
+  "contextMonitor": {
+    "description": "UI text.",
+    "message": "Monitor part of this page…"
+  },
+  "contextPauseResume": {
+    "description": "UI text.",
+    "message": "Pause / resume this tab"
+  },
+  "contextRefresh1m": {
+    "description": "UI text.",
+    "message": "Refresh this tab every 1 minute"
+  },
+  "contextRefresh30": {
+    "description": "UI text.",
+    "message": "Refresh this tab every 30 seconds"
+  },
+  "contextRefresh5m": {
+    "description": "UI text.",
+    "message": "Refresh this tab every 5 minutes"
+  },
+  "contextStop": {
+    "description": "UI text.",
+    "message": "Stop refreshing this tab"
+  },
+  "creating": {
+    "description": "UI text.",
+    "message": "Creating…"
+  },
+  "csvConditionResult": {
+    "description": "UI text.",
+    "message": "conditionResult"
+  },
+  "csvDiffSummary": {
+    "description": "UI text.",
+    "message": "diffSummary"
+  },
+  "csvJobId": {
+    "description": "UI text.",
+    "message": "jobId"
+  },
+  "csvMessage": {
+    "description": "UI text.",
+    "message": "message"
+  },
+  "csvMonitorId": {
+    "description": "UI text.",
+    "message": "monitorId"
+  },
+  "csvNewNumber": {
+    "description": "UI text.",
+    "message": "newNumber"
+  },
+  "csvNewValue": {
+    "description": "UI text.",
+    "message": "newValue"
+  },
+  "csvOldNumber": {
+    "description": "UI text.",
+    "message": "oldNumber"
+  },
+  "csvOldValue": {
+    "description": "UI text.",
+    "message": "oldValue"
+  },
+  "csvPageTitle": {
+    "description": "UI text.",
+    "message": "pageTitle"
+  },
+  "csvTimestamp": {
+    "description": "UI text.",
+    "message": "timestamp"
+  },
+  "csvType": {
+    "description": "UI text.",
+    "message": "type"
+  },
+  "csvUrl": {
+    "description": "UI text.",
+    "message": "url"
+  },
+  "currentTab": {
+    "description": "UI text.",
+    "message": "Current tab"
+  },
+  "custom": {
+    "description": "UI text.",
+    "message": "Custom"
+  },
+  "dashboardHistory": {
+    "description": "UI text.",
+    "message": "Dashboard & history"
+  },
+  "dashboardPageTitle": {
+    "description": "UI text.",
+    "message": "AutoRefreshPage — Dashboard"
+  },
+  "daysToKeep": {
+    "description": "UI text.",
+    "message": "Days to keep"
+  },
+  "defaultInterval": {
+    "description": "UI text.",
+    "message": "Default interval"
+  },
+  "defaultProfileName": {
+    "description": "UI text.",
+    "message": "Profile"
+  },
+  "defaults": {
+    "description": "UI text.",
+    "message": "Defaults"
+  },
+  "delete": {
+    "description": "UI text.",
+    "message": "Delete"
+  },
+  "deleteAllLocalData": {
+    "description": "UI text.",
+    "message": "Delete all local data"
+  },
+  "description": {
+    "description": "UI text.",
+    "message": "Description"
+  },
+  "desktopNotifications": {
+    "description": "UI text.",
+    "message": "Desktop notifications for monitors"
+  },
+  "diffCharactersChanged": {
+    "description": "UI text.",
+    "message": "+$1 / −$2 characters"
+  },
+  "diffLinesChanged": {
+    "description": "UI text.",
+    "message": "$1 line(s) added, $2 removed"
+  },
+  "diffNoChange": {
+    "description": "UI text.",
+    "message": "No change"
+  },
+  "done": {
+    "description": "UI text.",
+    "message": "Done"
+  },
+  "duration15Minutes": {
+    "description": "UI text.",
+    "message": "15 minutes"
+  },
+  "duration1Minute": {
+    "description": "UI text.",
+    "message": "1 minute"
+  },
+  "duration30Seconds": {
+    "description": "UI text.",
+    "message": "30 seconds"
+  },
+  "duration5Minutes": {
+    "description": "UI text.",
+    "message": "5 minutes"
+  },
+  "durationHoursLong": {
+    "description": "UI text.",
+    "message": "$1 hour(s)"
+  },
+  "durationHoursMinutesShort": {
+    "description": "UI text.",
+    "message": "$1h $2m"
+  },
+  "durationHoursShort": {
+    "description": "UI text.",
+    "message": "$1h"
+  },
+  "durationMinutesLong": {
+    "description": "UI text.",
+    "message": "$1 minute(s)"
+  },
+  "durationMinutesSecondsShort": {
+    "description": "UI text.",
+    "message": "$1m $2s"
+  },
+  "durationMinutesShort": {
+    "description": "UI text.",
+    "message": "$1m"
+  },
+  "durationNow": {
+    "description": "UI text.",
+    "message": "now"
+  },
+  "durationSecondsLong": {
+    "description": "UI text.",
+    "message": "$1 seconds"
+  },
+  "durationSecondsShort": {
+    "description": "UI text.",
+    "message": "$1s"
+  },
+  "emptyValue": {
+    "description": "UI text.",
+    "message": "(empty)"
+  },
+  "ended": {
+    "description": "UI text.",
+    "message": "Ended"
+  },
+  "errorPageLoadTimeout": {
+    "description": "UI text.",
+    "message": "The page took too long to load."
+  },
+  "errorTabReloadFailed": {
+    "description": "UI text.",
+    "message": "The tab could not be reloaded."
+  },
+  "eventAutoclickAttempted": {
+    "description": "UI text.",
+    "message": "auto-click attempted"
+  },
+  "eventAutoclickFailed": {
+    "description": "UI text.",
+    "message": "auto-click failed"
+  },
+  "eventAutoclickSucceeded": {
+    "description": "UI text.",
+    "message": "auto-click succeeded"
+  },
+  "eventBaselineCreated": {
+    "description": "UI text.",
+    "message": "baseline created"
+  },
+  "eventBaselineReset": {
+    "description": "UI text.",
+    "message": "baseline reset"
+  },
+  "eventChangeDetected": {
+    "description": "UI text.",
+    "message": "change detected"
+  },
+  "eventConditionCleared": {
+    "description": "UI text.",
+    "message": "condition cleared"
+  },
+  "eventConditionMatched": {
+    "description": "UI text.",
+    "message": "condition matched"
+  },
+  "eventError": {
+    "description": "UI text.",
+    "message": "error"
+  },
+  "eventJobCreated": {
+    "description": "UI text.",
+    "message": "job created"
+  },
+  "eventJobPaused": {
+    "description": "UI text.",
+    "message": "job paused"
+  },
+  "eventJobResumed": {
+    "description": "UI text.",
+    "message": "job resumed"
+  },
+  "eventJobStarted": {
+    "description": "UI text.",
+    "message": "job started"
+  },
+  "eventJobStopped": {
+    "description": "UI text.",
+    "message": "job stopped"
+  },
+  "eventNotificationClicked": {
+    "description": "UI text.",
+    "message": "notification clicked"
+  },
+  "eventNotificationShown": {
+    "description": "UI text.",
+    "message": "notification shown"
+  },
+  "eventPermissionGranted": {
+    "description": "UI text.",
+    "message": "permission granted"
+  },
+  "eventPermissionRevoked": {
+    "description": "UI text.",
+    "message": "permission revoked"
+  },
+  "eventRefreshCompleted": {
+    "description": "UI text.",
+    "message": "refresh completed"
+  },
+  "eventRefreshDelayed": {
+    "description": "UI text.",
+    "message": "refresh delayed"
+  },
+  "eventRefreshFailed": {
+    "description": "UI text.",
+    "message": "refresh failed"
+  },
+  "eventRefreshInitiated": {
+    "description": "UI text.",
+    "message": "refresh initiated"
+  },
+  "eventSelectorFailed": {
+    "description": "UI text.",
+    "message": "selector failed"
+  },
+  "eventSelectorRecovered": {
+    "description": "UI text.",
+    "message": "selector recovered"
+  },
+  "exportConfig": {
+    "description": "UI text.",
+    "message": "Export config"
+  },
+  "exportEverythingJson": {
+    "description": "UI text.",
+    "message": "Export everything (JSON)"
+  },
+  "exportHistoryCsv": {
+    "description": "UI text.",
+    "message": "Export history (CSV)"
+  },
+  "extDesc": {
+    "description": "UI text.",
+    "message": "Auto refresh tabs, monitor page changes, and get local alerts when text, numbers, prices, or elements change."
+  },
+  "extName": {
+    "description": "UI text.",
+    "message": "AutoRefreshPage – Tab Refresh & Page Monitor"
+  },
+  "extShortName": {
+    "description": "UI text.",
+    "message": "AutoRefreshPage"
+  },
+  "extractErrorGeneric": {
+    "description": "UI text.",
+    "message": "The page content could not be read."
+  },
+  "extractErrorMissingPermission": {
+    "description": "UI text.",
+    "message": "Site access is needed to read this page."
+  },
+  "extractErrorNumberParse": {
+    "description": "UI text.",
+    "message": "AutoRefreshPage found the text, but could not read it as a number."
+  },
+  "extractErrorSelectorAmbiguous": {
+    "description": "UI text.",
+    "message": "This selector now matches multiple elements. Choose the element again."
+  },
+  "extractErrorSelectorMissing": {
+    "description": "UI text.",
+    "message": "The selected element could not be found. The page layout may have changed."
+  },
+  "fastBadge": {
+    "description": "UI text.",
+    "message": "fast"
+  },
+  "fastModeHint": {
+    "description": "UI text.",
+    "message": "Fast mode (under 30s) is best effort — inactive tabs, sleep, or throttling can delay it."
+  },
+  "feedback": {
+    "description": "UI text.",
+    "message": "Feedback"
+  },
+  "feedbackBug": {
+    "description": "UI text.",
+    "message": "Bug report"
+  },
+  "feedbackErrorDescribe": {
+    "description": "UI text.",
+    "message": "Please describe your feedback."
+  },
+  "feedbackErrorSend": {
+    "description": "UI text.",
+    "message": "Could not send feedback. Please try again."
+  },
+  "feedbackOther": {
+    "description": "UI text.",
+    "message": "Other"
+  },
+  "feedbackPlaceholder": {
+    "description": "UI text.",
+    "message": "Describe your feedback…"
+  },
+  "feedbackPraise": {
+    "description": "UI text.",
+    "message": "Praise"
+  },
+  "feedbackSuggestion": {
+    "description": "UI text.",
+    "message": "Suggestion"
+  },
+  "feedbackThanks": {
+    "description": "UI text.",
+    "message": "Thanks — your feedback was sent."
+  },
+  "feedbackType": {
+    "description": "UI text.",
+    "message": "Feedback type"
+  },
+  "focusThisTab": {
+    "description": "UI text.",
+    "message": "Focus this tab"
+  },
+  "hardReloadBypassCache": {
+    "description": "UI text.",
+    "message": "Hard reload (bypass cache)"
+  },
+  "hardReloadDefault": {
+    "description": "UI text.",
+    "message": "Hard reload by default"
+  },
+  "helpTitle": {
+    "description": "UI text.",
+    "message": "Help & how it works"
+  },
+  "history": {
+    "description": "UI text.",
+    "message": "History"
+  },
+  "historyMigrationFailed": {
+    "description": "UI text.",
+    "message": "Storage migration failed ($1). Jobs paused; data preserved."
+  },
+  "historyPausedReason": {
+    "description": "UI text.",
+    "message": "Paused: $1"
+  },
+  "historyRefreshDelayed": {
+    "description": "UI text.",
+    "message": "This check ran late because Chrome or the computer was inactive."
+  },
+  "historySelectorRecovered": {
+    "description": "UI text.",
+    "message": "Recovered selector: $1"
+  },
+  "historyStoppedReason": {
+    "description": "UI text.",
+    "message": "Stopped: $1"
+  },
+  "historyTabClosedStopped": {
+    "description": "UI text.",
+    "message": "The tab was closed, so this job stopped."
+  },
+  "ignoreCapitalization": {
+    "description": "UI text.",
+    "message": "Ignore capitalization"
+  },
+  "import": {
+    "description": "UI text.",
+    "message": "Import…"
+  },
+  "importFailed": {
+    "description": "UI text.",
+    "message": "Import failed."
+  },
+  "importSuccess": {
+    "description": "UI text.",
+    "message": "Imported settings and profiles."
+  },
+  "keyboardShortcuts": {
+    "description": "UI text.",
+    "message": "Keyboard shortcuts"
+  },
+  "keyboardShortcutsBodyBefore": {
+    "description": "UI text.",
+    "message": "Set shortcuts for start/pause, stop, refresh now, and element picking at"
+  },
+  "labelActions": {
+    "description": "UI text.",
+    "message": "Actions"
+  },
+  "labelDetails": {
+    "description": "UI text.",
+    "message": "Details"
+  },
+  "labelEvent": {
+    "description": "UI text.",
+    "message": "Event"
+  },
+  "labelPage": {
+    "description": "UI text.",
+    "message": "Page"
+  },
+  "labelRefreshes": {
+    "description": "UI text.",
+    "message": "Refreshes"
+  },
+  "labelSchedule": {
+    "description": "UI text.",
+    "message": "Schedule"
+  },
+  "labelStatus": {
+    "description": "UI text.",
+    "message": "Status"
+  },
+  "labelTime": {
+    "description": "UI text.",
+    "message": "Time"
+  },
+  "labelWatching": {
+    "description": "UI text.",
+    "message": "Watching"
+  },
+  "lastRefresh": {
+    "description": "UI text.",
+    "message": "Last refresh"
+  },
+  "lastValue": {
+    "description": "UI text.",
+    "message": "last $1"
+  },
+  "leaveEmpty": {
+    "description": "UI text.",
+    "message": "Leave this empty"
+  },
+  "loading": {
+    "description": "UI text.",
+    "message": "Loading…"
+  },
+  "localOnly": {
+    "description": "UI text.",
+    "message": "● Local only"
+  },
+  "localOnlyNoAccountNoServer": {
+    "description": "UI text.",
+    "message": "● Local only · no account · no server"
+  },
+  "matchesElements": {
+    "description": "UI text.",
+    "message": "· matches $1 elements"
+  },
+  "maxEventsKept": {
+    "description": "UI text.",
+    "message": "Max events kept"
+  },
+  "maxSeconds": {
+    "description": "UI text.",
+    "message": "Max (seconds)"
+  },
+  "messageErrorApplyProfile": {
+    "description": "UI text.",
+    "message": "Could not apply profile here."
+  },
+  "messageErrorInvalid": {
+    "description": "UI text.",
+    "message": "Invalid message."
+  },
+  "messageErrorJobNotFound": {
+    "description": "UI text.",
+    "message": "Job not found."
+  },
+  "messageErrorNoActiveTab": {
+    "description": "UI text.",
+    "message": "No active tab."
+  },
+  "messageErrorPickerStart": {
+    "description": "UI text.",
+    "message": "Could not start the picker on this page."
+  },
+  "messageErrorRequestSiteAccess": {
+    "description": "UI text.",
+    "message": "Request site access from the popup."
+  },
+  "messageErrorSenderMismatch": {
+    "description": "UI text.",
+    "message": "Sender mismatch."
+  },
+  "migrationNewerVersion": {
+    "description": "UI text.",
+    "message": "Data was written by a newer version of AutoRefreshPage."
+  },
+  "minSeconds": {
+    "description": "UI text.",
+    "message": "Min (seconds)"
+  },
+  "monitorIntro": {
+    "description": "UI text.",
+    "message": "Watch a specific element for changes — a price, a status, a phrase, or a count. Nothing is sent anywhere."
+  },
+  "monitorPartPage": {
+    "description": "UI text.",
+    "message": "Monitor part of page…"
+  },
+  "muteAllSounds": {
+    "description": "UI text.",
+    "message": "Mute all sounds"
+  },
+  "navAbout": {
+    "description": "UI text.",
+    "message": "About"
+  },
+  "navHelp": {
+    "description": "UI text.",
+    "message": "Help"
+  },
+  "navHistory": {
+    "description": "UI text.",
+    "message": "History"
+  },
+  "navJobs": {
+    "description": "UI text.",
+    "message": "Jobs"
+  },
+  "navProfiles": {
+    "description": "UI text.",
+    "message": "Profiles"
+  },
+  "navSettings": {
+    "description": "UI text.",
+    "message": "Settings"
+  },
+  "navigationTimeoutSeconds": {
+    "description": "UI text.",
+    "message": "Navigation timeout (seconds)"
+  },
+  "next": {
+    "description": "UI text.",
+    "message": "Next"
+  },
+  "noActiveJobs": {
+    "description": "UI text.",
+    "message": "No active jobs. Open the popup on any page to start one."
+  },
+  "noActiveTab": {
+    "description": "UI text.",
+    "message": "No active tab."
+  },
+  "noEvents": {
+    "description": "UI text.",
+    "message": "No events yet."
+  },
+  "noProfiles": {
+    "description": "UI text.",
+    "message": "No profiles yet."
+  },
+  "notificationErrorTitle": {
+    "description": "UI text.",
+    "message": "$1 — paused"
+  },
+  "notificationMatchTitle": {
+    "description": "UI text.",
+    "message": "$1 — $2"
+  },
+  "notificationOpenPage": {
+    "description": "UI text.",
+    "message": "Open page"
+  },
+  "notificationStopMonitor": {
+    "description": "UI text.",
+    "message": "Stop monitor"
+  },
+  "notifyContinue": {
+    "description": "UI text.",
+    "message": "Notify me and keep refreshing"
+  },
+  "notifyPause": {
+    "description": "UI text.",
+    "message": "Notify me and pause"
+  },
+  "notifyStop": {
+    "description": "UI text.",
+    "message": "Notify me and stop refreshing"
+  },
+  "opAppears": {
+    "description": "UI text.",
+    "message": "appears"
+  },
+  "opChanges": {
+    "description": "UI text.",
+    "message": "changes"
+  },
+  "opChangesAtAll": {
+    "description": "UI text.",
+    "message": "changes at all"
+  },
+  "opChangesByAtLeastPct": {
+    "description": "UI text.",
+    "message": "changes by at least (%)"
+  },
+  "opContains": {
+    "description": "UI text.",
+    "message": "contains"
+  },
+  "opCrossesAbove": {
+    "description": "UI text.",
+    "message": "crosses above"
+  },
+  "opCrossesBelow": {
+    "description": "UI text.",
+    "message": "crosses below"
+  },
+  "opDecreases": {
+    "description": "UI text.",
+    "message": "decreases"
+  },
+  "opDisappears": {
+    "description": "UI text.",
+    "message": "disappears"
+  },
+  "opDropsBelow": {
+    "description": "UI text.",
+    "message": "drops below"
+  },
+  "opEquals": {
+    "description": "UI text.",
+    "message": "equals"
+  },
+  "opGoesAbove": {
+    "description": "UI text.",
+    "message": "goes above"
+  },
+  "opIncreases": {
+    "description": "UI text.",
+    "message": "increases"
+  },
+  "opIsAbove": {
+    "description": "UI text.",
+    "message": "is above"
+  },
+  "opIsBelow": {
+    "description": "UI text.",
+    "message": "is below"
+  },
+  "opMatchesRegex": {
+    "description": "UI text.",
+    "message": "matches regex"
+  },
+  "opNoLongerContains": {
+    "description": "UI text.",
+    "message": "no longer contains"
+  },
+  "opPhraseAppears": {
+    "description": "UI text.",
+    "message": "a phrase appears"
+  },
+  "opPhraseDisappears": {
+    "description": "UI text.",
+    "message": "a phrase disappears"
+  },
+  "pause": {
+    "description": "UI text.",
+    "message": "Pause"
+  },
+  "pauseDifferentSite": {
+    "description": "UI text.",
+    "message": "Pause if the page changes to a different site"
+  },
+  "pauseLoginCaptcha": {
+    "description": "UI text.",
+    "message": "Pause on login / CAPTCHA pages"
+  },
+  "pauseReasonAddressChanged": {
+    "description": "UI text.",
+    "message": "the page changed to a different address"
+  },
+  "pauseReasonMatch": {
+    "description": "UI text.",
+    "message": "match"
+  },
+  "pauseReasonNeedsAttention": {
+    "description": "UI text.",
+    "message": "the page may require your attention"
+  },
+  "pauseWhileTyping": {
+    "description": "UI text.",
+    "message": "Pause while I'm typing (needs site access)"
+  },
+  "pickerCaptured": {
+    "description": "UI text.",
+    "message": "Element captured — opening the monitor editor…"
+  },
+  "pickerInstructions": {
+    "description": "UI text.",
+    "message": "Click an element to monitor. Esc to cancel · Arrow keys to adjust selection."
+  },
+  "placeholderUnlimited": {
+    "description": "UI text.",
+    "message": "unlimited"
+  },
+  "playLocalSound": {
+    "description": "UI text.",
+    "message": "Play a local sound"
+  },
+  "policyActive": {
+    "description": "UI text.",
+    "message": "Active (focused)"
+  },
+  "policyAlways": {
+    "description": "UI text.",
+    "message": "Always"
+  },
+  "policyInactive": {
+    "description": "UI text.",
+    "message": "Inactive (background)"
+  },
+  "popupPageTitle": {
+    "description": "UI text.",
+    "message": "AutoRefreshPage"
+  },
+  "preset10s": {
+    "description": "UI text.",
+    "message": "10s"
+  },
+  "preset15m": {
+    "description": "UI text.",
+    "message": "15m"
+  },
+  "preset1h": {
+    "description": "UI text.",
+    "message": "1h"
+  },
+  "preset1m": {
+    "description": "UI text.",
+    "message": "1m"
+  },
+  "preset30m": {
+    "description": "UI text.",
+    "message": "30m"
+  },
+  "preset30s": {
+    "description": "UI text.",
+    "message": "30s"
+  },
+  "preset5m": {
+    "description": "UI text.",
+    "message": "5m"
+  },
+  "preset5s": {
+    "description": "UI text.",
+    "message": "5s"
+  },
+  "previewElementAbsent": {
+    "description": "UI text.",
+    "message": "Element is absent"
+  },
+  "previewElementPresent": {
+    "description": "UI text.",
+    "message": "Element is present"
+  },
+  "previewMatchingElements": {
+    "description": "UI text.",
+    "message": "$1 matching element(s)"
+  },
+  "previewParsedNumber": {
+    "description": "UI text.",
+    "message": "Parsed number: $1 (from “$2”)"
+  },
+  "previewReadFailed": {
+    "description": "UI text.",
+    "message": "Could not read a value ($1)."
+  },
+  "privacy": {
+    "description": "UI text.",
+    "message": "Privacy"
+  },
+  "privacyBody": {
+    "description": "UI text.",
+    "message": "Everything — settings, monitors, captured values, and history — stays in your browser's local storage. Remove the extension to erase it all."
+  },
+  "profileApplied": {
+    "description": "UI text.",
+    "message": "Applied to the current tab."
+  },
+  "profileApplyFailed": {
+    "description": "UI text.",
+    "message": "Could not apply here."
+  },
+  "profilesDescription": {
+    "description": "UI text.",
+    "message": "Save a job's settings from the Jobs tab, then apply it to any tab in one click."
+  },
+  "promptProfileName": {
+    "description": "UI text.",
+    "message": "Profile name?"
+  },
+  "protectUnsavedForms": {
+    "description": "UI text.",
+    "message": "Protect unsaved form edits"
+  },
+  "quotedText": {
+    "description": "UI text.",
+    "message": "“$1”"
+  },
+  "randomInterval": {
+    "description": "UI text.",
+    "message": "Random interval"
+  },
+  "refresh": {
+    "description": "UI text.",
+    "message": "Refresh"
+  },
+  "refreshBehavior": {
+    "description": "UI text.",
+    "message": "Refresh behavior"
+  },
+  "refreshNow": {
+    "description": "UI text.",
+    "message": "Refresh now"
+  },
+  "refreshOnly": {
+    "description": "UI text.",
+    "message": "Refresh only"
+  },
+  "refreshPlusMonitor": {
+    "description": "UI text.",
+    "message": "Refresh + monitor"
+  },
+  "refreshWhen": {
+    "description": "UI text.",
+    "message": "Refresh only when tab is"
+  },
+  "removeUrlQuery": {
+    "description": "UI text.",
+    "message": "Remove URL query & fragment from history"
+  },
+  "resume": {
+    "description": "UI text.",
+    "message": "Resume"
+  },
+  "retention": {
+    "description": "UI text.",
+    "message": "Retention"
+  },
+  "review": {
+    "description": "UI text.",
+    "message": "Review"
+  },
+  "reviewAfterContinue": {
+    "description": "UI text.",
+    "message": "Keep refreshing after the alert."
+  },
+  "reviewAfterPause": {
+    "description": "UI text.",
+    "message": "Pause after the alert."
+  },
+  "reviewAfterStop": {
+    "description": "UI text.",
+    "message": "Stop refreshing after the alert."
+  },
+  "reviewFreqLive": {
+    "description": "UI text.",
+    "message": "Watch this element live and"
+  },
+  "reviewFreqReload": {
+    "description": "UI text.",
+    "message": "Every $1, reload this page and"
+  },
+  "reviewPrivacy": {
+    "description": "UI text.",
+    "message": "Everything stays on this device. The first value becomes the baseline and never alerts."
+  },
+  "reviewSentence": {
+    "description": "UI text.",
+    "message": "$1 notify me when $2 $3. $4"
+  },
+  "reviewValueCount": {
+    "description": "UI text.",
+    "message": "the match count"
+  },
+  "reviewValueElement": {
+    "description": "UI text.",
+    "message": "the element"
+  },
+  "reviewValueNumber": {
+    "description": "UI text.",
+    "message": "the number"
+  },
+  "reviewValueText": {
+    "description": "UI text.",
+    "message": "the text"
+  },
+  "sampleValue": {
+    "description": "UI text.",
+    "message": "Sample: $1"
+  },
+  "save": {
+    "description": "UI text.",
+    "message": "Save"
+  },
+  "saved": {
+    "description": "UI text.",
+    "message": "Saved"
+  },
+  "savedProfiles": {
+    "description": "UI text.",
+    "message": "Saved profiles"
+  },
+  "scheduleErrorBelow30": {
+    "description": "UI text.",
+    "message": "Chrome may delay background timers below 30 seconds. Use Fast mode as best effort, or choose 30 seconds or more."
+  },
+  "scheduleErrorFastLong": {
+    "description": "UI text.",
+    "message": "Fast mode supports 5–29 seconds. Use standard mode for longer."
+  },
+  "scheduleErrorFastRange": {
+    "description": "UI text.",
+    "message": "Fast mode supports 5–29 seconds."
+  },
+  "scheduleErrorMaxMin": {
+    "description": "UI text.",
+    "message": "Maximum must be at least the minimum."
+  },
+  "scheduleErrorMinMax": {
+    "description": "UI text.",
+    "message": "Enter both a minimum and maximum."
+  },
+  "scheduleErrorRandomBelow30": {
+    "description": "UI text.",
+    "message": "Chrome may delay background timers below 30 seconds. Use Fast mode, or choose 30 seconds or more."
+  },
+  "scheduleErrorTooShort": {
+    "description": "UI text.",
+    "message": "Interval is too short."
+  },
+  "scheduleErrorValidInterval": {
+    "description": "UI text.",
+    "message": "Enter a valid interval."
+  },
+  "scheduleEvery": {
+    "description": "UI text.",
+    "message": "every $1"
+  },
+  "scheduleFastSuffix": {
+    "description": "UI text.",
+    "message": " · fast (best effort)"
+  },
+  "scheduleRange": {
+    "description": "UI text.",
+    "message": "$1–$2"
+  },
+  "selectElementToMonitor": {
+    "description": "UI text.",
+    "message": "Select element to monitor"
+  },
+  "selectedOn": {
+    "description": "UI text.",
+    "message": "Selected on"
+  },
+  "sendFeedback": {
+    "description": "UI text.",
+    "message": "Send feedback"
+  },
+  "sendFeedbackSubtitle": {
+    "description": "UI text.",
+    "message": "Help improve AutoRefreshPage"
+  },
+  "sendFeedbackTitle": {
+    "description": "UI text.",
+    "message": "Send feedback"
+  },
+  "sending": {
+    "description": "UI text.",
+    "message": "Sending…"
+  },
+  "settings": {
+    "description": "UI text.",
+    "message": "Settings"
+  },
+  "showDesktopNotification": {
+    "description": "UI text.",
+    "message": "Show a desktop notification"
+  },
+  "siteAccess": {
+    "description": "UI text.",
+    "message": "Site access"
+  },
+  "siteAccessBody": {
+    "description": "UI text.",
+    "message": "Plain auto-refresh needs no page access. Monitoring, element highlighting, and interaction-aware pausing require access to the specific site you choose. Nothing is ever sent anywhere."
+  },
+  "siteAccessDenied": {
+    "description": "UI text.",
+    "message": "Site access was not granted. You can still use refresh-only mode."
+  },
+  "siteAccessHint": {
+    "description": "UI text.",
+    "message": "You'll be asked for access to this site so the page can be read locally."
+  },
+  "snooze15m": {
+    "description": "UI text.",
+    "message": "15m"
+  },
+  "snooze1h": {
+    "description": "UI text.",
+    "message": "1h"
+  },
+  "snooze5m": {
+    "description": "UI text.",
+    "message": "Snooze 5m"
+  },
+  "stableChecks": {
+    "description": "UI text.",
+    "message": "Require the condition to hold for N checks"
+  },
+  "startAutoRefresh": {
+    "description": "UI text.",
+    "message": "Start auto refresh"
+  },
+  "startMonitoring": {
+    "description": "UI text.",
+    "message": "Start monitoring"
+  },
+  "starting": {
+    "description": "UI text.",
+    "message": "Starting…"
+  },
+  "statusChecking": {
+    "description": "UI text.",
+    "message": "Checking…"
+  },
+  "statusDraft": {
+    "description": "UI text.",
+    "message": "Draft"
+  },
+  "statusError": {
+    "description": "UI text.",
+    "message": "Error"
+  },
+  "statusMatched": {
+    "description": "UI text.",
+    "message": "Change detected"
+  },
+  "statusOrphaned": {
+    "description": "UI text.",
+    "message": "Tab closed"
+  },
+  "statusPaused": {
+    "description": "UI text.",
+    "message": "Paused"
+  },
+  "statusPostponed": {
+    "description": "UI text.",
+    "message": "Postponed"
+  },
+  "statusReloading": {
+    "description": "UI text.",
+    "message": "Reloading…"
+  },
+  "statusRunning": {
+    "description": "UI text.",
+    "message": "Running"
+  },
+  "statusStopped": {
+    "description": "UI text.",
+    "message": "Stopped"
+  },
+  "stop": {
+    "description": "UI text.",
+    "message": "Stop"
+  },
+  "stopAfterN": {
+    "description": "UI text.",
+    "message": "Stop after N refreshes (optional)"
+  },
+  "stopReasonMatch": {
+    "description": "UI text.",
+    "message": "match"
+  },
+  "stopReasonReachedRefreshLimit": {
+    "description": "UI text.",
+    "message": "reached refresh limit"
+  },
+  "stopReasonReachedStopTime": {
+    "description": "UI text.",
+    "message": "reached stop time"
+  },
+  "stopRefreshOnChange": {
+    "description": "UI text.",
+    "message": "Stop refreshing when a change is detected"
+  },
+  "supportedPages": {
+    "description": "UI text.",
+    "message": "Supported pages"
+  },
+  "supportedPagesBodyAfter": {
+    "description": "UI text.",
+    "message": "pages work. Chrome system pages, the Web Store, and other extension pages cannot be refreshed or read — that's a browser restriction."
+  },
+  "supportedPagesBodyBefore": {
+    "description": "UI text.",
+    "message": "Normal"
+  },
+  "tabMonitor": {
+    "description": "UI text.",
+    "message": "Monitor"
+  },
+  "tabRefresh": {
+    "description": "UI text.",
+    "message": "Refresh"
+  },
+  "targetAll": {
+    "description": "UI text.",
+    "message": "All browser tabs"
+  },
+  "targetSameDomain": {
+    "description": "UI text.",
+    "message": "All tabs on this site"
+  },
+  "targetThisTab": {
+    "description": "UI text.",
+    "message": "This tab"
+  },
+  "targetWindow": {
+    "description": "UI text.",
+    "message": "All tabs in this window"
+  },
+  "testOnPage": {
+    "description": "UI text.",
+    "message": "Test on page"
+  },
+  "text": {
+    "description": "UI text.",
+    "message": "Text"
+  },
+  "timerLimits": {
+    "description": "UI text.",
+    "message": "Timer limits"
+  },
+  "timerLimitsBodyAfter": {
+    "description": "UI text.",
+    "message": ": inactive tabs, sleep, and browser throttling can delay them."
+  },
+  "timerLimitsBodyBefore": {
+    "description": "UI text.",
+    "message": "Intervals of 30 seconds or more are reliable. Faster intervals (5–29s) are"
+  },
+  "unitHours": {
+    "description": "UI text.",
+    "message": "hours"
+  },
+  "unitMinutes": {
+    "description": "UI text.",
+    "message": "minutes"
+  },
+  "unitSeconds": {
+    "description": "UI text.",
+    "message": "seconds"
+  },
+  "unknown": {
+    "description": "UI text.",
+    "message": "unknown"
+  },
+  "unsupportedBrowserPageRefreshInspect": {
+    "description": "UI text.",
+    "message": "Chrome does not allow extensions to refresh or inspect this page."
+  },
+  "unsupportedBrowserPageRun": {
+    "description": "UI text.",
+    "message": "Chrome does not allow extensions to run on this page."
+  },
+  "unsupportedInvalidUrl": {
+    "description": "UI text.",
+    "message": "This page has no valid web address."
+  },
+  "unsupportedPage": {
+    "description": "UI text.",
+    "message": "Unsupported page"
+  },
+  "validatorEnterSelector": {
+    "description": "UI text.",
+    "message": "Enter a selector."
+  },
+  "validatorInvalidCssSelector": {
+    "description": "UI text.",
+    "message": "This is not a valid CSS selector."
+  },
+  "validatorInvalidJson": {
+    "description": "UI text.",
+    "message": "The file is not valid JSON."
+  },
+  "validatorInvalidPattern": {
+    "description": "UI text.",
+    "message": "Invalid pattern: $1"
+  },
+  "validatorInvalidRegexFlags": {
+    "description": "UI text.",
+    "message": "Invalid regex flags."
+  },
+  "validatorNoImportData": {
+    "description": "UI text.",
+    "message": "No settings, profiles, or jobs found in the file."
+  },
+  "validatorPatternTooLong": {
+    "description": "UI text.",
+    "message": "Pattern is too long."
+  },
+  "validatorSelectorTooLong": {
+    "description": "UI text.",
+    "message": "Selector is too long."
+  },
+  "validatorUnexpectedImportShape": {
+    "description": "UI text.",
+    "message": "The import file has an unexpected shape."
+  },
+  "value": {
+    "description": "UI text.",
+    "message": "Value"
+  },
+  "valueAbsent": {
+    "description": "UI text.",
+    "message": "absent"
+  },
+  "valueAttribute": {
+    "description": "UI text.",
+    "message": "An attribute"
+  },
+  "valueCount": {
+    "description": "UI text.",
+    "message": "How many match"
+  },
+  "valueExists": {
+    "description": "UI text.",
+    "message": "Whether it exists"
+  },
+  "valueInnerHtml": {
+    "description": "UI text.",
+    "message": "Inner HTML"
+  },
+  "valueNumberPrice": {
+    "description": "UI text.",
+    "message": "Number / price"
+  },
+  "valuePresent": {
+    "description": "UI text.",
+    "message": "present"
+  },
+  "valueText": {
+    "description": "UI text.",
+    "message": "Text"
+  },
+  "watchLive": {
+    "description": "UI text.",
+    "message": "Watch live without reloading (best for single-page apps)"
+  },
+  "watchingValue": {
+    "description": "UI text.",
+    "message": "Watching: $1"
+  },
+  "wizardAlertWhen": {
+    "description": "UI text.",
+    "message": "Alert me when the value…"
+  },
+  "wizardFrequencyQuestion": {
+    "description": "UI text.",
+    "message": "How often should I check?"
+  },
+  "wizardOnChange": {
+    "description": "UI text.",
+    "message": "When a change is detected…"
+  },
+  "wizardStepAlert": {
+    "description": "UI text.",
+    "message": "Alert"
+  },
+  "wizardStepCondition": {
+    "description": "UI text.",
+    "message": "Condition"
+  },
+  "wizardStepFrequency": {
+    "description": "UI text.",
+    "message": "Frequency"
+  },
+  "wizardStepReview": {
+    "description": "UI text.",
+    "message": "Review"
+  },
+  "wizardStepValue": {
+    "description": "UI text.",
+    "message": "Value"
+  },
+  "wizardWatchQuestion": {
+    "description": "UI text.",
+    "message": "What should I watch on this element?"
+  }
+}

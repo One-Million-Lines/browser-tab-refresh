@@ -1,4 +1,5 @@
 import { SCHEMA_VERSION } from '../shared/constants';
+import { t } from '../shared/i18n';
 import { getMeta, setMeta } from './repositories';
 
 /**
@@ -34,7 +35,7 @@ export async function runMigrations(): Promise<MigrationOutcome> {
       ok: false,
       from,
       to: SCHEMA_VERSION,
-      error: 'Data was written by a newer version of AutoRefreshPage.',
+      error: t('migrationNewerVersion'),
     };
   }
 

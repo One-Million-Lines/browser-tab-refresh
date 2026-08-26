@@ -1,4 +1,5 @@
 import { DIFF_TIME_BUDGET_MS, DIFF_VALUE_CAP_BYTES } from './constants';
+import { t } from './i18n';
 
 /**
  * Bounded, safe text diff for history summaries (spec 6.12). Never renders page
@@ -43,7 +44,7 @@ export function computeDiff(oldValue: string, newValue: string): DiffResult {
   const b = cap(newValue ?? '');
 
   if (a === b) {
-    return { added: 0, removed: 0, summary: 'No change', excerpt: '' };
+    return { added: 0, removed: 0, summary: t('diffNoChange'), excerpt: '' };
   }
 
   const start = Date.now();
@@ -70,14 +71,14 @@ export function computeDiff(oldValue: string, newValue: string): DiffResult {
       if (v > 0) added += v;
       else if (v < 0) removed += -v;
     }
-    if (added || removed) lineSummary = `${added} line(s) added, ${removed} removed`;
+    if (added || removed) lineSummary = t('diffLinesChanged', [String(added), String(removed)]);
   }
 
   const excerptSource = bMid || aMid;
   const excerpt = excerptSource.slice(0, 140).replace(/\s+/g, ' ').trim();
 
   const summary =
-    lineSummary || `+${addedChars} / −${removedChars} characters`;
+    lineSummary || t('diffCharactersChanged', [String(addedChars), String(removedChars)]);
 
   return { added: addedChars, removed: removedChars, summary, excerpt };
 }

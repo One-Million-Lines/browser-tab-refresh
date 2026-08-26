@@ -2,6 +2,7 @@ import { buildDescriptor, isExtensionNode } from './selector-builder';
 import { showHoverOutline, hideHoverOutline, showToast, removeOverlay } from './page-overlay';
 import { parseNumber } from '../shared/number-parser';
 import type { PickerResult } from '../shared/messages';
+import { t } from '../shared/i18n';
 
 /**
  * Visual element picker (spec 4.5). Hover highlights a candidate, click selects,
@@ -96,7 +97,7 @@ function select(el: Element): void {
     matchCount: descriptor.originalMatchCount,
   };
   cleanup();
-  showToast('Element captured — opening the monitor editor…', 2500);
+  showToast(t('pickerCaptured'), 2500);
   chrome.runtime.sendMessage({ type: 'PICKER_RESULT', payload: result }).catch(() => {});
 }
 
@@ -124,7 +125,7 @@ export function startPicker(tabId: number): void {
   document.addEventListener('click', onClick, true);
   document.addEventListener('keydown', onKeyDown, true);
   window.addEventListener('scroll', onScroll, true);
-  showToast('Click an element to monitor. Esc to cancel · Arrow keys to adjust selection.', 6000);
+  showToast(t('pickerInstructions'), 6000);
 }
 
 export function cancelPicker(): void {

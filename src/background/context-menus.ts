@@ -3,6 +3,7 @@ import { startPickerInTab } from './inject';
 import { listJobs } from '../storage/repositories';
 import { isSupportedUrl } from '../shared/url-rules';
 import type { ScheduleConfig } from '../shared/models';
+import { t } from '../shared/i18n';
 
 /**
  * Context-menu commands (spec 5.4). Only contextually valid commands are shown;
@@ -32,25 +33,25 @@ export async function createContextMenus(): Promise<void> {
   await chrome.contextMenus.removeAll();
   const parent = chrome.contextMenus.create({
     id: 'arp-root',
-    title: 'AutoRefreshPage',
+    title: t('extShortName'),
     contexts: ['page', 'action'],
   });
   chrome.contextMenus.create({
     id: MENU.refresh30,
     parentId: parent,
-    title: 'Refresh this tab every 30 seconds',
+    title: t('contextRefresh30'),
     contexts: ['page', 'action'],
   });
   chrome.contextMenus.create({
     id: MENU.refresh1m,
     parentId: parent,
-    title: 'Refresh this tab every 1 minute',
+    title: t('contextRefresh1m'),
     contexts: ['page', 'action'],
   });
   chrome.contextMenus.create({
     id: MENU.refresh5m,
     parentId: parent,
-    title: 'Refresh this tab every 5 minutes',
+    title: t('contextRefresh5m'),
     contexts: ['page', 'action'],
   });
   chrome.contextMenus.create({
@@ -62,19 +63,19 @@ export async function createContextMenus(): Promise<void> {
   chrome.contextMenus.create({
     id: MENU.monitor,
     parentId: parent,
-    title: 'Monitor part of this page…',
+    title: t('contextMonitor'),
     contexts: ['page', 'action'],
   });
   chrome.contextMenus.create({
     id: MENU.pauseResume,
     parentId: parent,
-    title: 'Pause / resume this tab',
+    title: t('contextPauseResume'),
     contexts: ['page', 'action'],
   });
   chrome.contextMenus.create({
     id: MENU.stop,
     parentId: parent,
-    title: 'Stop refreshing this tab',
+    title: t('contextStop'),
     contexts: ['page', 'action'],
   });
   chrome.contextMenus.create({
@@ -86,7 +87,7 @@ export async function createContextMenus(): Promise<void> {
   chrome.contextMenus.create({
     id: MENU.dashboard,
     parentId: parent,
-    title: 'Open AutoRefreshPage dashboard',
+    title: t('contextDashboard'),
     contexts: ['page', 'action'],
   });
 }

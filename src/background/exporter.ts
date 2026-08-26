@@ -1,6 +1,7 @@
 import { exportAll, getAllHistory, getSettings, listProfiles, putProfile, updateSettings } from '../storage/repositories';
 import { validateImport } from '../shared/validators';
 import type { HistoryEvent } from '../shared/models';
+import { t } from '../shared/i18n';
 
 /**
  * Local export/import (spec 4.14). Everything is produced in-extension and never
@@ -23,19 +24,19 @@ function csvCell(v: unknown): string {
 
 function historyToCsv(events: HistoryEvent[]): string {
   const header = [
-    'timestamp',
-    'type',
-    'jobId',
-    'monitorId',
-    'url',
-    'pageTitle',
-    'oldValue',
-    'newValue',
-    'oldNumber',
-    'newNumber',
-    'diffSummary',
-    'conditionResult',
-    'message',
+    t('csvTimestamp'),
+    t('csvType'),
+    t('csvJobId'),
+    t('csvMonitorId'),
+    t('csvUrl'),
+    t('csvPageTitle'),
+    t('csvOldValue'),
+    t('csvNewValue'),
+    t('csvOldNumber'),
+    t('csvNewNumber'),
+    t('csvDiffSummary'),
+    t('csvConditionResult'),
+    t('csvMessage'),
   ];
   const rows = events.map((e) =>
     [

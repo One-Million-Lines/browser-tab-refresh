@@ -36,6 +36,7 @@ const PERMISSIONS = [
 export function buildManifest(_target: BuildTarget = 'chrome'): Record<string, unknown> {
   const manifest: Record<string, unknown> = {
     manifest_version: 3,
+    default_locale: 'en',
     minimum_chrome_version: MINIMUM_CHROME_VERSION,
     name: PRODUCT.name,
     short_name: PRODUCT.shortName,
@@ -50,7 +51,7 @@ export function buildManifest(_target: BuildTarget = 'chrome'): Record<string, u
     },
     action: {
       default_popup: 'popup/index.html',
-      default_title: 'AutoRefreshPage — auto refresh & monitor',
+      default_title: '__MSG_actionTitle__',
       default_icon: ICONS,
     },
     options_page: 'dashboard/index.html',
@@ -66,19 +67,19 @@ export function buildManifest(_target: BuildTarget = 'chrome'): Record<string, u
     commands: {
       _execute_action: {
         suggested_key: { default: 'Alt+Shift+R' },
-        description: 'Open AutoRefreshPage',
+        description: '__MSG_cmdOpen__',
       },
       'toggle-current': {
-        description: 'Start / pause auto refresh for the current tab',
+        description: '__MSG_cmdToggleCurrent__',
       },
       'stop-current': {
-        description: 'Stop auto refresh for the current tab',
+        description: '__MSG_cmdStopCurrent__',
       },
       'refresh-now': {
-        description: 'Refresh the current tab now',
+        description: '__MSG_cmdRefreshNow__',
       },
       'pick-element': {
-        description: 'Select an element to monitor',
+        description: '__MSG_cmdPickElement__',
       },
     },
   };

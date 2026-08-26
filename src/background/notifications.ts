@@ -1,5 +1,6 @@
 import type { HistoryEvent, RefreshJob } from '../shared/models';
 import { NOTIFICATION_PREFIX } from '../shared/constants';
+import { t } from '../shared/i18n';
 
 /**
  * Local desktop notifications for detected changes (spec 4.10). Repeated alerts
@@ -72,10 +73,10 @@ export async function showMatchNotification(
     await chrome.notifications.create(id, {
       type: 'basic',
       iconUrl: iconUrl(),
-      title: `${job.name || 'AutoRefreshPage'} — ${domain}`,
+      title: t('notificationMatchTitle', [job.name || t('extShortName'), domain]),
       message: parts.join('\n'),
       contextMessage: job.pageTitle ? shortValue(job.pageTitle, 60) : undefined,
-      buttons: [{ title: 'Open page' }, { title: 'Stop monitor' }],
+      buttons: [{ title: t('notificationOpenPage') }, { title: t('notificationStopMonitor') }],
       requireInteraction: false,
       silent: true,
     });

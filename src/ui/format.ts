@@ -1,19 +1,20 @@
 import type { JobStatus, RefreshJob } from '../shared/models';
 import { describeSchedule } from '../shared/schedule';
 import { describeConditions } from '../shared/conditions';
+import { t } from '../shared/i18n';
 
 /** Shared presentation helpers for the popup and dashboard. */
 
 export function formatDuration(ms: number): string {
-  if (ms <= 0) return 'now';
+  if (ms <= 0) return t('durationNow');
   const s = Math.round(ms / 1000);
-  if (s < 60) return `${s}s`;
+  if (s < 60) return t('durationSecondsShort', String(s));
   const m = Math.floor(s / 60);
   const rem = s % 60;
-  if (m < 60) return rem ? `${m}m ${rem}s` : `${m}m`;
+  if (m < 60) return rem ? t('durationMinutesSecondsShort', [String(m), String(rem)]) : t('durationMinutesShort', String(m));
   const h = Math.floor(m / 60);
   const mm = m % 60;
-  return mm ? `${h}h ${mm}m` : `${h}h`;
+  return mm ? t('durationHoursMinutesShort', [String(h), String(mm)]) : t('durationHoursShort', String(h));
 }
 
 export function formatClock(ts?: number): string {
@@ -25,23 +26,24 @@ export function formatClock(ts?: number): string {
   });
 }
 
-const STATUS_LABELS: Record<JobStatus, string> = {
-  draft: 'Draft',
-  scheduled: 'Running',
-  running: 'Running',
-  waiting_for_load: 'Reloading…',
-  settling: 'Reloading…',
-  checking: 'Checking…',
-  postponed: 'Postponed',
-  paused: 'Paused',
-  matched: 'Change detected',
-  error: 'Error',
-  stopped: 'Stopped',
-  orphaned: 'Tab closed',
+const STATUS_LABEL_KEYS: Record<JobStatus, string> = {
+  draft: 'statusDraft',
+  scheduled: 'statusRunning',
+  running: 'statusRunning',
+  waiting_for_load: 'statusReloading',
+  settling: 'statusReloading',
+  checking: 'statusChecking',
+  postponed: 'statusPostponed',
+  paused: 'statusPaused',
+  matched: 'statusMatched',
+  error: 'statusError',
+  stopped: 'statusStopped',
+  orphaned: 'statusOrphaned',
 };
 
 export function statusLabel(status: JobStatus): string {
-  return STATUS_LABELS[status] ?? status;
+  const key = STATUS_LABEL_KEYS[status];
+  return key ? t(key) : status;
 }
 
 export function statusTone(status: JobStatus): string {
@@ -62,7 +64,7 @@ export function statusTone(status: JobStatus): string {
 
 export function jobSummary(job: RefreshJob): string {
   const sched = describeSchedule(job.schedule);
-  const mode = job.schedule.timerMode === 'fast_best_effort' ? ' · fast (best effort)' : '';
+  const mode = job.schedule.timerMode === 'fast_best_effort' ? t('scheduleFastSuffix') : '';
   return sched + mode;
 }
 

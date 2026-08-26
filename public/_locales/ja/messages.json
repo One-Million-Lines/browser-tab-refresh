@@ -1,0 +1,1259 @@
+{
+  "aboutBody1": {
+    "message": "$1 は無料のオープンソースです。コードの閲覧、問題報告、GitHub での貢献ができます。"
+  },
+  "aboutBody2After": {
+    "message": "プロジェクトの一部です。すべてのツールは無料のオープンソースです。"
+  },
+  "aboutBody2Before": {
+    "message": "これは"
+  },
+  "aboutTitle": {
+    "message": "$1 について"
+  },
+  "actionTitle": {
+    "message": "AutoRefreshPage — 自動更新と監視"
+  },
+  "activeJobs": {
+    "message": "アクティブなジョブ"
+  },
+  "advancedOptions": {
+    "message": "詳細オプション"
+  },
+  "alerts": {
+    "message": "アラート"
+  },
+  "allJobs": {
+    "message": "すべてのジョブ"
+  },
+  "applyCurrentTab": {
+    "message": "現在のタブに適用"
+  },
+  "applyTo": {
+    "message": "適用先"
+  },
+  "attributeName": {
+    "message": "属性名"
+  },
+  "autoClickAmbiguousTarget": {
+    "message": "対象があいまい"
+  },
+  "autoClickBlockedInputType": {
+    "message": "ブロックされた入力タイプ"
+  },
+  "autoClickCooldown": {
+    "message": "クールダウン中"
+  },
+  "autoClickHighRiskLabel": {
+    "message": "高リスクのラベル: $1"
+  },
+  "autoClickPaymentField": {
+    "message": "支払いフィールド"
+  },
+  "autoClickTargetNotFound": {
+    "message": "対象が見つかりません"
+  },
+  "back": {
+    "message": "戻る"
+  },
+  "backupData": {
+    "message": "バックアップとデータ"
+  },
+  "badgeError": {
+    "message": "エラー"
+  },
+  "badgeFast": {
+    "message": "高速"
+  },
+  "baseline": {
+    "message": "基準値"
+  },
+  "baselineFirst": {
+    "message": "最初の値と比較"
+  },
+  "baselinePrevious": {
+    "message": "前回のチェックと比較"
+  },
+  "bestEffort": {
+    "message": "ベストエフォート"
+  },
+  "cancel": {
+    "message": "キャンセル"
+  },
+  "clear": {
+    "message": "消去"
+  },
+  "close": {
+    "message": "閉じる"
+  },
+  "cmdOpen": {
+    "message": "AutoRefreshPage を開く"
+  },
+  "cmdPickElement": {
+    "message": "監視する要素を選択"
+  },
+  "cmdRefreshNow": {
+    "message": "現在のタブを今すぐ更新"
+  },
+  "cmdStopCurrent": {
+    "message": "現在のタブの自動更新を停止"
+  },
+  "cmdToggleCurrent": {
+    "message": "現在のタブの自動更新を開始 / 一時停止"
+  },
+  "condition": {
+    "message": "条件"
+  },
+  "conditionAnyChange": {
+    "message": "任意の変更"
+  },
+  "conditionCountChanges": {
+    "message": "一致数が変わる"
+  },
+  "conditionCountCrossesAbove": {
+    "message": "一致数が $2 を上回る"
+  },
+  "conditionCountCrossesBelow": {
+    "message": "一致数が $2 を下回る"
+  },
+  "conditionCountDecreases": {
+    "message": "一致数が減る"
+  },
+  "conditionCountEquals": {
+    "message": "一致数が $2 に等しい"
+  },
+  "conditionCountGreaterThan": {
+    "message": "一致数が $2 より大きい"
+  },
+  "conditionCountIncreases": {
+    "message": "一致数が増える"
+  },
+  "conditionCountLessThan": {
+    "message": "一致数が $2 より小さい"
+  },
+  "conditionElementAppears": {
+    "message": "要素が表示される"
+  },
+  "conditionElementDisappears": {
+    "message": "要素が消える"
+  },
+  "conditionJoinAnd": {
+    "message": " と "
+  },
+  "conditionJoinOr": {
+    "message": " または "
+  },
+  "conditionNumAnyChange": {
+    "message": "数値が変わる"
+  },
+  "conditionNumChangesByAbs": {
+    "message": "数値が少なくとも $2 変化する"
+  },
+  "conditionNumChangesByPct": {
+    "message": "数値が少なくとも $2% 変化する"
+  },
+  "conditionNumCrossesAbove": {
+    "message": "数値が $2 を上回る"
+  },
+  "conditionNumCrossesBelow": {
+    "message": "数値が $2 を下回る"
+  },
+  "conditionNumDecreases": {
+    "message": "数値が減る"
+  },
+  "conditionNumEquals": {
+    "message": "数値が $2 に等しい"
+  },
+  "conditionNumGreaterEqual": {
+    "message": "数値が $2 以上"
+  },
+  "conditionNumGreaterThan": {
+    "message": "数値が $2 より大きい"
+  },
+  "conditionNumIncreases": {
+    "message": "数値が増える"
+  },
+  "conditionNumLessEqual": {
+    "message": "数値が $2 以下"
+  },
+  "conditionNumLessThan": {
+    "message": "数値が $2 より小さい"
+  },
+  "conditionNumNotEquals": {
+    "message": "数値が $2 ではない"
+  },
+  "conditionTextAnyChange": {
+    "message": "テキストが変わる"
+  },
+  "conditionTextAppears": {
+    "message": "「$1」が表示される"
+  },
+  "conditionTextChangesByChars": {
+    "message": "テキストが少なくとも $2 文字変化する"
+  },
+  "conditionTextContains": {
+    "message": "テキストに「$1」が含まれる"
+  },
+  "conditionTextDisappears": {
+    "message": "「$1」が消える"
+  },
+  "conditionTextEndsWith": {
+    "message": "テキストが「$1」で終わる"
+  },
+  "conditionTextEquals": {
+    "message": "テキストが「$1」に等しい"
+  },
+  "conditionTextMatchesRegex": {
+    "message": "テキストが /$1/ に一致"
+  },
+  "conditionTextNotContains": {
+    "message": "テキストに「$1」が含まれなくなる"
+  },
+  "conditionTextNotEquals": {
+    "message": "テキストが「$1」ではない"
+  },
+  "conditionTextStartsWith": {
+    "message": "テキストが「$1」で始まる"
+  },
+  "confirmClearHistory": {
+    "message": "履歴を消去しますか？この操作は元に戻せません。"
+  },
+  "confirmDeleteAllData": {
+    "message": "このデバイス上の AutoRefreshPage のすべてのデータを削除しますか？ジョブ、プロファイル、設定、履歴が削除されます。"
+  },
+  "contextDashboard": {
+    "message": "AutoRefreshPage ダッシュボードを開く"
+  },
+  "contextMonitor": {
+    "message": "このページの一部を監視…"
+  },
+  "contextPauseResume": {
+    "message": "このタブを一時停止 / 再開"
+  },
+  "contextRefresh1m": {
+    "message": "このタブを1分ごとに更新"
+  },
+  "contextRefresh30": {
+    "message": "このタブを30秒ごとに更新"
+  },
+  "contextRefresh5m": {
+    "message": "このタブを5分ごとに更新"
+  },
+  "contextStop": {
+    "message": "このタブの更新を停止"
+  },
+  "creating": {
+    "message": "作成中…"
+  },
+  "csvConditionResult": {
+    "message": "条件結果"
+  },
+  "csvDiffSummary": {
+    "message": "差分サマリー"
+  },
+  "csvJobId": {
+    "message": "ジョブ ID"
+  },
+  "csvMessage": {
+    "message": "メッセージ"
+  },
+  "csvMonitorId": {
+    "message": "監視 ID"
+  },
+  "csvNewNumber": {
+    "message": "新しい数値"
+  },
+  "csvNewValue": {
+    "message": "新しい値"
+  },
+  "csvOldNumber": {
+    "message": "古い数値"
+  },
+  "csvOldValue": {
+    "message": "古い値"
+  },
+  "csvPageTitle": {
+    "message": "ページタイトル"
+  },
+  "csvTimestamp": {
+    "message": "タイムスタンプ"
+  },
+  "csvType": {
+    "message": "種類"
+  },
+  "csvUrl": {
+    "message": "URL"
+  },
+  "currentTab": {
+    "message": "現在のタブ"
+  },
+  "custom": {
+    "message": "カスタム"
+  },
+  "dashboardHistory": {
+    "message": "ダッシュボードと履歴"
+  },
+  "dashboardPageTitle": {
+    "message": "AutoRefreshPage — ダッシュボード"
+  },
+  "daysToKeep": {
+    "message": "保持日数"
+  },
+  "defaultInterval": {
+    "message": "デフォルト間隔"
+  },
+  "defaultProfileName": {
+    "message": "プロファイル"
+  },
+  "defaults": {
+    "message": "デフォルト"
+  },
+  "delete": {
+    "message": "削除"
+  },
+  "deleteAllLocalData": {
+    "message": "すべてのローカルデータを削除"
+  },
+  "description": {
+    "message": "説明"
+  },
+  "desktopNotifications": {
+    "message": "監視用のデスクトップ通知"
+  },
+  "diffCharactersChanged": {
+    "message": "+$1 / −$2 文字"
+  },
+  "diffLinesChanged": {
+    "message": "$1 行追加、$2 行削除"
+  },
+  "diffNoChange": {
+    "message": "変更なし"
+  },
+  "done": {
+    "message": "完了"
+  },
+  "duration15Minutes": {
+    "message": "15分"
+  },
+  "duration1Minute": {
+    "message": "1分"
+  },
+  "duration30Seconds": {
+    "message": "30秒"
+  },
+  "duration5Minutes": {
+    "message": "5分"
+  },
+  "durationHoursLong": {
+    "message": "$1時間"
+  },
+  "durationHoursMinutesShort": {
+    "message": "$1時間$2分"
+  },
+  "durationHoursShort": {
+    "message": "$1時間"
+  },
+  "durationMinutesLong": {
+    "message": "$1分"
+  },
+  "durationMinutesSecondsShort": {
+    "message": "$1分$2秒"
+  },
+  "durationMinutesShort": {
+    "message": "$1分"
+  },
+  "durationNow": {
+    "message": "今"
+  },
+  "durationSecondsLong": {
+    "message": "$1秒"
+  },
+  "durationSecondsShort": {
+    "message": "$1秒"
+  },
+  "emptyValue": {
+    "message": "（空）"
+  },
+  "ended": {
+    "message": "終了済み"
+  },
+  "errorPageLoadTimeout": {
+    "message": "ページの読み込みに時間がかかりすぎました。"
+  },
+  "errorTabReloadFailed": {
+    "message": "タブを再読み込みできませんでした。"
+  },
+  "eventAutoclickAttempted": {
+    "message": "自動クリックを試行"
+  },
+  "eventAutoclickFailed": {
+    "message": "自動クリック失敗"
+  },
+  "eventAutoclickSucceeded": {
+    "message": "自動クリック成功"
+  },
+  "eventBaselineCreated": {
+    "message": "基準値を作成"
+  },
+  "eventBaselineReset": {
+    "message": "基準値をリセット"
+  },
+  "eventChangeDetected": {
+    "message": "変更を検出"
+  },
+  "eventConditionCleared": {
+    "message": "条件をクリア"
+  },
+  "eventConditionMatched": {
+    "message": "条件に一致"
+  },
+  "eventError": {
+    "message": "エラー"
+  },
+  "eventJobCreated": {
+    "message": "ジョブを作成"
+  },
+  "eventJobPaused": {
+    "message": "ジョブを一時停止"
+  },
+  "eventJobResumed": {
+    "message": "ジョブを再開"
+  },
+  "eventJobStarted": {
+    "message": "ジョブを開始"
+  },
+  "eventJobStopped": {
+    "message": "ジョブを停止"
+  },
+  "eventNotificationClicked": {
+    "message": "通知をクリック"
+  },
+  "eventNotificationShown": {
+    "message": "通知を表示"
+  },
+  "eventPermissionGranted": {
+    "message": "権限を許可"
+  },
+  "eventPermissionRevoked": {
+    "message": "権限を取り消し"
+  },
+  "eventRefreshCompleted": {
+    "message": "更新完了"
+  },
+  "eventRefreshDelayed": {
+    "message": "更新遅延"
+  },
+  "eventRefreshFailed": {
+    "message": "更新失敗"
+  },
+  "eventRefreshInitiated": {
+    "message": "更新を開始"
+  },
+  "eventSelectorFailed": {
+    "message": "セレクター失敗"
+  },
+  "eventSelectorRecovered": {
+    "message": "セレクターを復旧"
+  },
+  "exportConfig": {
+    "message": "設定をエクスポート"
+  },
+  "exportEverythingJson": {
+    "message": "すべてをエクスポート（JSON）"
+  },
+  "exportHistoryCsv": {
+    "message": "履歴をエクスポート（CSV）"
+  },
+  "extDesc": {
+    "message": "タブを自動更新し、ページ変更を監視して、テキスト・数値・価格・要素の変化をローカル通知します。"
+  },
+  "extName": {
+    "message": "AutoRefreshPage – タブ更新とページ監視"
+  },
+  "extShortName": {
+    "message": "AutoRefreshPage"
+  },
+  "extractErrorGeneric": {
+    "message": "ページ内容を読み取れませんでした。"
+  },
+  "extractErrorMissingPermission": {
+    "message": "このページを読むにはサイトアクセスが必要です。"
+  },
+  "extractErrorNumberParse": {
+    "message": "AutoRefreshPage はテキストを見つけましたが、数値として読み取れませんでした。"
+  },
+  "extractErrorSelectorAmbiguous": {
+    "message": "このセレクターは複数の要素に一致しています。要素を選び直してください。"
+  },
+  "extractErrorSelectorMissing": {
+    "message": "選択した要素が見つかりません。ページレイアウトが変わった可能性があります。"
+  },
+  "fastBadge": {
+    "message": "高速"
+  },
+  "fastModeHint": {
+    "message": "高速モード（30秒未満）はベストエフォートです。非アクティブなタブ、スリープ、ブラウザー制限で遅れる場合があります。"
+  },
+  "feedback": {
+    "message": "フィードバック"
+  },
+  "feedbackBug": {
+    "message": "バグ報告"
+  },
+  "feedbackErrorDescribe": {
+    "message": "フィードバック内容を入力してください。"
+  },
+  "feedbackErrorSend": {
+    "message": "フィードバックを送信できませんでした。もう一度お試しください。"
+  },
+  "feedbackOther": {
+    "message": "その他"
+  },
+  "feedbackPlaceholder": {
+    "message": "フィードバックを入力…"
+  },
+  "feedbackPraise": {
+    "message": "称賛"
+  },
+  "feedbackSuggestion": {
+    "message": "提案"
+  },
+  "feedbackThanks": {
+    "message": "ありがとうございます。フィードバックを送信しました。"
+  },
+  "feedbackType": {
+    "message": "フィードバックの種類"
+  },
+  "focusThisTab": {
+    "message": "このタブにフォーカス"
+  },
+  "hardReloadBypassCache": {
+    "message": "ハードリロード（キャッシュを無視）"
+  },
+  "hardReloadDefault": {
+    "message": "デフォルトでハードリロード"
+  },
+  "helpTitle": {
+    "message": "ヘルプと仕組み"
+  },
+  "history": {
+    "message": "履歴"
+  },
+  "historyMigrationFailed": {
+    "message": "ストレージ移行に失敗しました（$1）。ジョブは一時停止され、データは保持されました。"
+  },
+  "historyPausedReason": {
+    "message": "一時停止: $1"
+  },
+  "historyRefreshDelayed": {
+    "message": "Chrome またはコンピューターが非アクティブだったため、このチェックは遅れて実行されました。"
+  },
+  "historySelectorRecovered": {
+    "message": "セレクターを復旧しました: $1"
+  },
+  "historyStoppedReason": {
+    "message": "停止: $1"
+  },
+  "historyTabClosedStopped": {
+    "message": "タブが閉じられたため、このジョブは停止しました。"
+  },
+  "ignoreCapitalization": {
+    "message": "大文字と小文字を区別しない"
+  },
+  "import": {
+    "message": "インポート…"
+  },
+  "importFailed": {
+    "message": "インポートに失敗しました。"
+  },
+  "importSuccess": {
+    "message": "設定とプロファイルをインポートしました。"
+  },
+  "keyboardShortcuts": {
+    "message": "キーボードショートカット"
+  },
+  "keyboardShortcutsBodyBefore": {
+    "message": "開始/一時停止、停止、今すぐ更新、要素選択のショートカットは次で設定します:"
+  },
+  "labelActions": {
+    "message": "操作"
+  },
+  "labelDetails": {
+    "message": "詳細"
+  },
+  "labelEvent": {
+    "message": "イベント"
+  },
+  "labelPage": {
+    "message": "ページ"
+  },
+  "labelRefreshes": {
+    "message": "更新回数"
+  },
+  "labelSchedule": {
+    "message": "スケジュール"
+  },
+  "labelStatus": {
+    "message": "状態"
+  },
+  "labelTime": {
+    "message": "時刻"
+  },
+  "labelWatching": {
+    "message": "監視中"
+  },
+  "lastRefresh": {
+    "message": "前回の更新"
+  },
+  "lastValue": {
+    "message": "前回 $1"
+  },
+  "leaveEmpty": {
+    "message": "ここは空欄のままにしてください"
+  },
+  "loading": {
+    "message": "読み込み中…"
+  },
+  "localOnly": {
+    "message": "● ローカルのみ"
+  },
+  "localOnlyNoAccountNoServer": {
+    "message": "● ローカルのみ · アカウント不要 · サーバーなし"
+  },
+  "matchesElements": {
+    "message": "· $1 個の要素に一致"
+  },
+  "maxEventsKept": {
+    "message": "保持する最大イベント数"
+  },
+  "maxSeconds": {
+    "message": "最大（秒）"
+  },
+  "messageErrorApplyProfile": {
+    "message": "ここではプロファイルを適用できませんでした。"
+  },
+  "messageErrorInvalid": {
+    "message": "無効なメッセージです。"
+  },
+  "messageErrorJobNotFound": {
+    "message": "ジョブが見つかりません。"
+  },
+  "messageErrorNoActiveTab": {
+    "message": "アクティブなタブがありません。"
+  },
+  "messageErrorPickerStart": {
+    "message": "このページでピッカーを開始できませんでした。"
+  },
+  "messageErrorRequestSiteAccess": {
+    "message": "ポップアップからサイトアクセスをリクエストしてください。"
+  },
+  "messageErrorSenderMismatch": {
+    "message": "送信元が一致しません。"
+  },
+  "migrationNewerVersion": {
+    "message": "データは新しいバージョンの AutoRefreshPage によって書き込まれました。"
+  },
+  "minSeconds": {
+    "message": "最小（秒）"
+  },
+  "monitorIntro": {
+    "message": "価格、状態、語句、件数など、特定の要素の変化を監視します。データはどこにも送信されません。"
+  },
+  "monitorPartPage": {
+    "message": "ページの一部を監視…"
+  },
+  "muteAllSounds": {
+    "message": "すべての音をミュート"
+  },
+  "navAbout": {
+    "message": "概要"
+  },
+  "navHelp": {
+    "message": "ヘルプ"
+  },
+  "navHistory": {
+    "message": "履歴"
+  },
+  "navJobs": {
+    "message": "ジョブ"
+  },
+  "navProfiles": {
+    "message": "プロファイル"
+  },
+  "navSettings": {
+    "message": "設定"
+  },
+  "navigationTimeoutSeconds": {
+    "message": "ナビゲーションのタイムアウト（秒）"
+  },
+  "next": {
+    "message": "次へ"
+  },
+  "noActiveJobs": {
+    "message": "アクティブなジョブはありません。任意のページでポップアップを開いて開始してください。"
+  },
+  "noActiveTab": {
+    "message": "アクティブなタブがありません。"
+  },
+  "noEvents": {
+    "message": "まだイベントはありません。"
+  },
+  "noProfiles": {
+    "message": "まだプロファイルはありません。"
+  },
+  "notificationErrorTitle": {
+    "message": "$1 — 一時停止"
+  },
+  "notificationMatchTitle": {
+    "message": "$1 — $2"
+  },
+  "notificationOpenPage": {
+    "message": "ページを開く"
+  },
+  "notificationStopMonitor": {
+    "message": "監視を停止"
+  },
+  "notifyContinue": {
+    "message": "通知して更新を続ける"
+  },
+  "notifyPause": {
+    "message": "通知して一時停止"
+  },
+  "notifyStop": {
+    "message": "通知して更新を停止"
+  },
+  "opAppears": {
+    "message": "表示される"
+  },
+  "opChanges": {
+    "message": "変わる"
+  },
+  "opChangesAtAll": {
+    "message": "何か変わる"
+  },
+  "opChangesByAtLeastPct": {
+    "message": "少なくとも（%）変化"
+  },
+  "opContains": {
+    "message": "含む"
+  },
+  "opCrossesAbove": {
+    "message": "上回る"
+  },
+  "opCrossesBelow": {
+    "message": "下回る"
+  },
+  "opDecreases": {
+    "message": "減る"
+  },
+  "opDisappears": {
+    "message": "消える"
+  },
+  "opDropsBelow": {
+    "message": "下回る"
+  },
+  "opEquals": {
+    "message": "等しい"
+  },
+  "opGoesAbove": {
+    "message": "上回る"
+  },
+  "opIncreases": {
+    "message": "増える"
+  },
+  "opIsAbove": {
+    "message": "より大きい"
+  },
+  "opIsBelow": {
+    "message": "より小さい"
+  },
+  "opMatchesRegex": {
+    "message": "正規表現に一致"
+  },
+  "opNoLongerContains": {
+    "message": "含まれなくなる"
+  },
+  "opPhraseAppears": {
+    "message": "語句が表示される"
+  },
+  "opPhraseDisappears": {
+    "message": "語句が消える"
+  },
+  "pause": {
+    "message": "一時停止"
+  },
+  "pauseDifferentSite": {
+    "message": "ページが別のサイトに変わったら一時停止"
+  },
+  "pauseLoginCaptcha": {
+    "message": "ログイン / CAPTCHA ページで一時停止"
+  },
+  "pauseReasonAddressChanged": {
+    "message": "ページが別のアドレスに変わりました"
+  },
+  "pauseReasonMatch": {
+    "message": "一致"
+  },
+  "pauseReasonNeedsAttention": {
+    "message": "ページに注意が必要な可能性があります"
+  },
+  "pauseWhileTyping": {
+    "message": "入力中は一時停止（サイトアクセスが必要）"
+  },
+  "pickerCaptured": {
+    "message": "要素を取得しました — 監視エディターを開いています…"
+  },
+  "pickerInstructions": {
+    "message": "監視する要素をクリックします。Esc でキャンセル · 矢印キーで選択を調整。"
+  },
+  "placeholderUnlimited": {
+    "message": "無制限"
+  },
+  "playLocalSound": {
+    "message": "ローカル音を再生"
+  },
+  "policyActive": {
+    "message": "アクティブ（フォーカス中）"
+  },
+  "policyAlways": {
+    "message": "常に"
+  },
+  "policyInactive": {
+    "message": "非アクティブ（バックグラウンド）"
+  },
+  "popupPageTitle": {
+    "message": "AutoRefreshPage"
+  },
+  "preset10s": {
+    "message": "10秒"
+  },
+  "preset15m": {
+    "message": "15分"
+  },
+  "preset1h": {
+    "message": "1時間"
+  },
+  "preset1m": {
+    "message": "1分"
+  },
+  "preset30m": {
+    "message": "30分"
+  },
+  "preset30s": {
+    "message": "30秒"
+  },
+  "preset5m": {
+    "message": "5分"
+  },
+  "preset5s": {
+    "message": "5秒"
+  },
+  "previewElementAbsent": {
+    "message": "要素はありません"
+  },
+  "previewElementPresent": {
+    "message": "要素があります"
+  },
+  "previewMatchingElements": {
+    "message": "$1 個の一致する要素"
+  },
+  "previewParsedNumber": {
+    "message": "解析した数値: $1（「$2」から）"
+  },
+  "previewReadFailed": {
+    "message": "値を読み取れませんでした（$1）。"
+  },
+  "privacy": {
+    "message": "プライバシー"
+  },
+  "privacyBody": {
+    "message": "すべて（設定、監視、取得した値、履歴）はブラウザーのローカルストレージに保存されます。拡張機能を削除するとすべて消去されます。"
+  },
+  "profileApplied": {
+    "message": "現在のタブに適用しました。"
+  },
+  "profileApplyFailed": {
+    "message": "ここには適用できませんでした。"
+  },
+  "profilesDescription": {
+    "message": "ジョブの設定を［ジョブ］タブから保存し、任意のタブにワンクリックで適用できます。"
+  },
+  "promptProfileName": {
+    "message": "プロファイル名は？"
+  },
+  "protectUnsavedForms": {
+    "message": "未保存のフォーム編集を保護"
+  },
+  "quotedText": {
+    "message": "“$1”"
+  },
+  "randomInterval": {
+    "message": "ランダム間隔"
+  },
+  "refresh": {
+    "message": "更新"
+  },
+  "refreshBehavior": {
+    "message": "更新時の動作"
+  },
+  "refreshNow": {
+    "message": "今すぐ更新"
+  },
+  "refreshOnly": {
+    "message": "更新のみ"
+  },
+  "refreshPlusMonitor": {
+    "message": "更新 + 監視"
+  },
+  "refreshWhen": {
+    "message": "タブが次の場合のみ更新"
+  },
+  "removeUrlQuery": {
+    "message": "履歴から URL クエリとフラグメントを削除"
+  },
+  "resume": {
+    "message": "再開"
+  },
+  "retention": {
+    "message": "保持"
+  },
+  "review": {
+    "message": "確認"
+  },
+  "reviewAfterContinue": {
+    "message": "アラート後も更新を続けます。"
+  },
+  "reviewAfterPause": {
+    "message": "アラート後に一時停止します。"
+  },
+  "reviewAfterStop": {
+    "message": "アラート後に更新を停止します。"
+  },
+  "reviewFreqLive": {
+    "message": "この要素をライブ監視し、"
+  },
+  "reviewFreqReload": {
+    "message": "$1 ごとにこのページを再読み込みし、"
+  },
+  "reviewPrivacy": {
+    "message": "すべてこのデバイス内に留まります。最初の値が基準値になり、アラートは発生しません。"
+  },
+  "reviewSentence": {
+    "message": "$1$2 が $3 のときに通知します。$4"
+  },
+  "reviewValueCount": {
+    "message": "一致数"
+  },
+  "reviewValueElement": {
+    "message": "要素"
+  },
+  "reviewValueNumber": {
+    "message": "数値"
+  },
+  "reviewValueText": {
+    "message": "テキスト"
+  },
+  "sampleValue": {
+    "message": "サンプル: $1"
+  },
+  "save": {
+    "message": "保存"
+  },
+  "saved": {
+    "message": "保存済み"
+  },
+  "savedProfiles": {
+    "message": "保存済みプロファイル"
+  },
+  "scheduleErrorBelow30": {
+    "message": "Chrome は 30 秒未満のバックグラウンドタイマーを遅らせる場合があります。ベストエフォートの高速モードを使うか、30 秒以上を選んでください。"
+  },
+  "scheduleErrorFastLong": {
+    "message": "高速モードは 5〜29 秒に対応します。それ以上は標準モードを使ってください。"
+  },
+  "scheduleErrorFastRange": {
+    "message": "高速モードは 5〜29 秒に対応します。"
+  },
+  "scheduleErrorMaxMin": {
+    "message": "最大値は最小値以上にしてください。"
+  },
+  "scheduleErrorMinMax": {
+    "message": "最小値と最大値の両方を入力してください。"
+  },
+  "scheduleErrorRandomBelow30": {
+    "message": "Chrome は 30 秒未満のバックグラウンドタイマーを遅らせる場合があります。高速モードを使うか、30 秒以上を選んでください。"
+  },
+  "scheduleErrorTooShort": {
+    "message": "間隔が短すぎます。"
+  },
+  "scheduleErrorValidInterval": {
+    "message": "有効な間隔を入力してください。"
+  },
+  "scheduleEvery": {
+    "message": "$1 ごと"
+  },
+  "scheduleFastSuffix": {
+    "message": " · 高速（ベストエフォート）"
+  },
+  "scheduleRange": {
+    "message": "$1–$2"
+  },
+  "selectElementToMonitor": {
+    "message": "監視する要素を選択"
+  },
+  "selectedOn": {
+    "message": "選択場所"
+  },
+  "sendFeedback": {
+    "message": "フィードバックを送信"
+  },
+  "sendFeedbackSubtitle": {
+    "message": "AutoRefreshPage の改善にご協力ください"
+  },
+  "sendFeedbackTitle": {
+    "message": "フィードバックを送信"
+  },
+  "sending": {
+    "message": "送信中…"
+  },
+  "settings": {
+    "message": "設定"
+  },
+  "showDesktopNotification": {
+    "message": "デスクトップ通知を表示"
+  },
+  "siteAccess": {
+    "message": "サイトアクセス"
+  },
+  "siteAccessBody": {
+    "message": "単純な自動更新にページアクセスは不要です。監視、要素のハイライト、操作に応じた一時停止には選択したサイトへのアクセスが必要です。何も送信されません。"
+  },
+  "siteAccessDenied": {
+    "message": "サイトへのアクセスが許可されませんでした。更新のみのモードは引き続き使えます。"
+  },
+  "siteAccessHint": {
+    "message": "ページをローカルで読むため、このサイトへのアクセス許可を求められます。"
+  },
+  "snooze15m": {
+    "message": "15分"
+  },
+  "snooze1h": {
+    "message": "1時間"
+  },
+  "snooze5m": {
+    "message": "5分スヌーズ"
+  },
+  "stableChecks": {
+    "message": "条件が N 回のチェックで成立する必要があります"
+  },
+  "startAutoRefresh": {
+    "message": "自動更新を開始"
+  },
+  "startMonitoring": {
+    "message": "監視を開始"
+  },
+  "starting": {
+    "message": "開始中…"
+  },
+  "statusChecking": {
+    "message": "確認中…"
+  },
+  "statusDraft": {
+    "message": "下書き"
+  },
+  "statusError": {
+    "message": "エラー"
+  },
+  "statusMatched": {
+    "message": "変更を検出"
+  },
+  "statusOrphaned": {
+    "message": "タブが閉じられました"
+  },
+  "statusPaused": {
+    "message": "一時停止中"
+  },
+  "statusPostponed": {
+    "message": "延期"
+  },
+  "statusReloading": {
+    "message": "再読み込み中…"
+  },
+  "statusRunning": {
+    "message": "実行中"
+  },
+  "statusStopped": {
+    "message": "停止済み"
+  },
+  "stop": {
+    "message": "停止"
+  },
+  "stopAfterN": {
+    "message": "N 回更新後に停止（任意）"
+  },
+  "stopReasonMatch": {
+    "message": "一致"
+  },
+  "stopReasonReachedRefreshLimit": {
+    "message": "更新上限に達しました"
+  },
+  "stopReasonReachedStopTime": {
+    "message": "停止時刻に達しました"
+  },
+  "stopRefreshOnChange": {
+    "message": "変更を検出したら更新を停止"
+  },
+  "supportedPages": {
+    "message": "対応ページ"
+  },
+  "supportedPagesBodyAfter": {
+    "message": "ページは動作します。Chrome システムページ、ウェブストア、他の拡張機能ページは更新や読み取りができません。これはブラウザーの制限です。"
+  },
+  "supportedPagesBodyBefore": {
+    "message": "通常の"
+  },
+  "tabMonitor": {
+    "message": "監視"
+  },
+  "tabRefresh": {
+    "message": "更新"
+  },
+  "targetAll": {
+    "message": "すべてのブラウザータブ"
+  },
+  "targetSameDomain": {
+    "message": "このサイトのすべてのタブ"
+  },
+  "targetThisTab": {
+    "message": "このタブ"
+  },
+  "targetWindow": {
+    "message": "このウィンドウのすべてのタブ"
+  },
+  "testOnPage": {
+    "message": "ページでテスト"
+  },
+  "text": {
+    "message": "テキスト"
+  },
+  "timerLimits": {
+    "message": "タイマーの制限"
+  },
+  "timerLimitsBodyAfter": {
+    "message": "。非アクティブなタブ、スリープ、ブラウザー制限によって遅れる場合があります。"
+  },
+  "timerLimitsBodyBefore": {
+    "message": "30秒以上の間隔は信頼性があります。より短い間隔（5〜29秒）は"
+  },
+  "unitHours": {
+    "message": "時間"
+  },
+  "unitMinutes": {
+    "message": "分"
+  },
+  "unitSeconds": {
+    "message": "秒"
+  },
+  "unknown": {
+    "message": "不明"
+  },
+  "unsupportedBrowserPageRefreshInspect": {
+    "message": "Chrome は拡張機能によるこのページの更新や検査を許可していません。"
+  },
+  "unsupportedBrowserPageRun": {
+    "message": "Chrome は拡張機能がこのページで実行されることを許可していません。"
+  },
+  "unsupportedInvalidUrl": {
+    "message": "このページには有効なウェブアドレスがありません。"
+  },
+  "unsupportedPage": {
+    "message": "未対応のページ"
+  },
+  "validatorEnterSelector": {
+    "message": "セレクターを入力してください。"
+  },
+  "validatorInvalidCssSelector": {
+    "message": "有効な CSS セレクターではありません。"
+  },
+  "validatorInvalidJson": {
+    "message": "ファイルは有効な JSON ではありません。"
+  },
+  "validatorInvalidPattern": {
+    "message": "無効なパターン: $1"
+  },
+  "validatorInvalidRegexFlags": {
+    "message": "正規表現フラグが無効です。"
+  },
+  "validatorNoImportData": {
+    "message": "ファイルに設定、プロファイル、ジョブが見つかりません。"
+  },
+  "validatorPatternTooLong": {
+    "message": "パターンが長すぎます。"
+  },
+  "validatorSelectorTooLong": {
+    "message": "セレクターが長すぎます。"
+  },
+  "validatorUnexpectedImportShape": {
+    "message": "インポートファイルの形式が予期したものではありません。"
+  },
+  "value": {
+    "message": "値"
+  },
+  "valueAbsent": {
+    "message": "なし"
+  },
+  "valueAttribute": {
+    "message": "属性"
+  },
+  "valueCount": {
+    "message": "一致数"
+  },
+  "valueExists": {
+    "message": "存在するかどうか"
+  },
+  "valueInnerHtml": {
+    "message": "内部 HTML"
+  },
+  "valueNumberPrice": {
+    "message": "数値 / 価格"
+  },
+  "valuePresent": {
+    "message": "あり"
+  },
+  "valueText": {
+    "message": "テキスト"
+  },
+  "watchLive": {
+    "message": "再読み込みせずライブ監視（シングルページアプリに最適）"
+  },
+  "watchingValue": {
+    "message": "監視中: $1"
+  },
+  "wizardAlertWhen": {
+    "message": "値が次の場合に通知…"
+  },
+  "wizardFrequencyQuestion": {
+    "message": "どのくらいの頻度でチェックしますか？"
+  },
+  "wizardOnChange": {
+    "message": "変更を検出したら…"
+  },
+  "wizardStepAlert": {
+    "message": "アラート"
+  },
+  "wizardStepCondition": {
+    "message": "条件"
+  },
+  "wizardStepFrequency": {
+    "message": "頻度"
+  },
+  "wizardStepReview": {
+    "message": "確認"
+  },
+  "wizardStepValue": {
+    "message": "値"
+  },
+  "wizardWatchQuestion": {
+    "message": "この要素の何を監視しますか？"
+  }
+}

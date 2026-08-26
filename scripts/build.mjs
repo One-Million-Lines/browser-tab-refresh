@@ -159,6 +159,7 @@ async function main() {
   // Assets.
   copyDir(resolve(ROOT, 'public/icons'), resolve(DIST, 'icons'));
   copyDir(resolve(ROOT, 'public/sounds'), resolve(DIST, 'sounds'));
+  copyDir(resolve(ROOT, 'public/_locales'), resolve(DIST, '_locales'));
 
   // Build report.
   const report = config.manifestReport(target);

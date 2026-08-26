@@ -1,5 +1,6 @@
 import type { UrlMatchMode, TargetPolicy } from './models';
 import { BLOCKED_URL_SCHEMES, UNSUPPORTED_HOST_PATTERNS } from './constants';
+import { t } from './i18n';
 
 /**
  * URL helpers: support detection, wildcard matching, redirect policy, and
@@ -24,26 +25,26 @@ export interface SupportResult {
 /** Whether AutoRefreshPage may script/monitor a URL. Reloads are less strict. */
 export function isSupportedUrl(url: string | undefined): SupportResult {
   const parsed = safeParseUrl(url);
-  if (!parsed) return { supported: false, reason: 'This page has no valid web address.' };
+  if (!parsed) return { supported: false, reason: t('unsupportedInvalidUrl') };
 
   const scheme = parsed.protocol.toLowerCase();
   if (BLOCKED_URL_SCHEMES.includes(scheme)) {
     return {
       supported: false,
-      reason: 'Chrome does not allow extensions to refresh or inspect this page.',
+      reason: t('unsupportedBrowserPageRefreshInspect'),
     };
   }
   if (scheme !== 'http:' && scheme !== 'https:' && scheme !== 'file:') {
     return {
       supported: false,
-      reason: 'Chrome does not allow extensions to refresh or inspect this page.',
+      reason: t('unsupportedBrowserPageRefreshInspect'),
     };
   }
   for (const re of UNSUPPORTED_HOST_PATTERNS) {
     if (re.test(parsed.hostname)) {
       return {
         supported: false,
-        reason: 'Chrome does not allow extensions to run on this page.',
+        reason: t('unsupportedBrowserPageRun'),
       };
     }
   }

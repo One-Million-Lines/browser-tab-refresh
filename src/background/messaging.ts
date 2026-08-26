@@ -23,6 +23,7 @@ import { buildCurrentTabState } from './current-tab';
 import { buildExport, applyImport } from './exporter';
 import { startPickerInTab, highlightInTab, extractFromTab } from './inject';
 import { sanitizeJobPatch } from './patch';
+import { t } from '../shared/i18n';
 
 /**
  * Central message router. Every inbound message is structurally validated, and
@@ -33,7 +34,7 @@ import { sanitizeJobPatch } from './patch';
 export function registerMessaging(): void {
   chrome.runtime.onMessage.addListener((raw, sender, sendResponse) => {
     if (!isExtensionMessage(raw)) {
-      sendResponse({ ok: false, error: 'Invalid message.' });
+      sendResponse({ ok: false, error: t('messageErrorInvalid') });
       return false;
     }
     handle(raw, sender)
@@ -50,7 +51,7 @@ async function handle(
   switch (msg.type) {
     case 'GET_CURRENT_TAB_STATE': {
       const state = await buildCurrentTabState();
-      if (!state) return { ok: false, error: 'No active tab.' };
+      if (!state) return { ok: false, error: t('messageErrorNoActiveTab') };
       return { ok: true, state };
     }
 
@@ -86,7 +87,7 @@ async function handle(
         Object.assign(j, patch);
         j.generation += 1;
       });
-      if (!job) return { ok: false, error: 'Job not found.' };
+      if (!job) return { ok: false, error: t('messageErrorJobNotFound') };
       // Reconfigure content watchers and reschedule.
       await configureContentWatchers(job);
       await controlJob(msg.jobId, 'resume');
@@ -109,7 +110,7 @@ async function handle(
 
     case 'START_PICKER': {
       const ok = await startPickerInTab(msg.tabId);
-      return ok ? { ok: true } : { ok: false, error: 'Could not start the picker on this page.' };
+      return ok ? { ok: true } : { ok: false, error: t('messageErrorPickerStart') };
     }
 
     case 'CANCEL_PICKER':
@@ -118,7 +119,7 @@ async function handle(
 
     case 'PICKER_RESULT': {
       // From content script: verify sender tab.
-      if (sender.tab?.id !== msg.payload.tabId) return { ok: false, error: 'Sender mismatch.' };
+      if (sender.tab?.id !== msg.payload.tabId) return { ok: false, error: t('messageErrorSenderMismatch') };
       await storePendingPicker({
         ...msg.payload,
         url: sender.tab.url,
@@ -149,14 +150,14 @@ async function handle(
 
     case 'FAST_TIMER_DUE': {
       const job = await getJob(msg.jobId);
-      if (!job || sender.tab?.id !== job.tabId) return { ok: false, error: 'Sender mismatch.' };
+      if (!job || sender.tab?.id !== job.tabId) return { ok: false, error: t('messageErrorSenderMismatch') };
       await handleFastTimerDue(msg.jobId, msg.generation);
       return { ok: true };
     }
 
     case 'LIVE_CHANGE': {
       const job = await getJob(msg.payload.jobId);
-      if (!job || sender.tab?.id !== job.tabId) return { ok: false, error: 'Sender mismatch.' };
+      if (!job || sender.tab?.id !== job.tabId) return { ok: false, error: t('messageErrorSenderMismatch') };
       if (msg.payload.value) await handleLiveChange(msg.payload.jobId, msg.payload.value);
       return { ok: true };
     }
@@ -191,7 +192,7 @@ async function handle(
     case 'APPLY_PROFILE': {
       const { applyProfileToActiveTab } = await import('./profiles');
       const job = await applyProfileToActiveTab(msg.profileId);
-      return job ? ({ ok: true, job } as MessageResponse) : { ok: false, error: 'Could not apply profile here.' };
+      return job ? ({ ok: true, job } as MessageResponse) : { ok: false, error: t('messageErrorApplyProfile') };
     }
 
     case 'OPEN_DASHBOARD':
@@ -200,7 +201,7 @@ async function handle(
 
     case 'REQUEST_HOST_PERMISSION':
       // Requests must come from a user gesture in the popup/dashboard.
-      return { ok: false, error: 'Request site access from the popup.' };
+      return { ok: false, error: t('messageErrorRequestSiteAccess') };
 
     default:
       return { ok: true };
