@@ -1,6 +1,6 @@
 {
   "name": "browser-tab-refresh",
-  "version": "1.2.0",
+  "version": "1.2.1",
   "private": true,
   "description": "AutoRefreshPage — auto refresh tabs, monitor page changes, and get local alerts when text, numbers, prices, or elements change. 100% local, no account, no server.",
   "license": "MIT",

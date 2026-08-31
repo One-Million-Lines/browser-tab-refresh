@@ -413,7 +413,7 @@ function FeedbackModal({ onClose }: { onClose: () => void }) {
             <div class="title">{t('sendFeedbackTitle')}</div>
             <div class="host">{t('sendFeedbackSubtitle')}</div>
           </div>
-          <button class="btn ghost" onClick={onClose}>{t('close')}</button>
+          <button type="button" class="btn ghost" onClick={onClose}>{t('close')}</button>
         </div>
         {success ? (
           <div class="notice">
@@ -455,11 +455,11 @@ function FeedbackModal({ onClose }: { onClose: () => void }) {
         )}
         <div class="feedback-actions">
           {success ? (
-            <button class="btn primary" onClick={onClose}>{t('done')}</button>
+            <button type="button" class="btn primary" onClick={onClose}>{t('done')}</button>
           ) : (
             <>
-              <button class="btn ghost" onClick={onClose} disabled={submitting}>{t('cancel')}</button>
-              <button class="btn primary" onClick={submit} disabled={submitting}>
+              <button type="button" class="btn ghost" onClick={onClose} disabled={submitting}>{t('cancel')}</button>
+              <button type="button" class="btn primary" onClick={submit} disabled={submitting}>
                 {submitting ? t('sending') : t('sendFeedback')}
               </button>
             </>

@@ -939,7 +939,7 @@
     "message": "すべてこのデバイス内に留まります。最初の値が基準値になり、アラートは発生しません。"
   },
   "reviewSentence": {
-    "message": "$1$2 が $3 のときに通知します。$4"
+    "message": "$1 $2 が $3 のときに通知します。$4"
   },
   "reviewValueCount": {
     "message": "一致数"

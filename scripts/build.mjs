@@ -51,6 +51,7 @@ async function buildEntry(input, outFileName, watch) {
   await viteBuild({
     root: ROOT,
     configFile: false,
+    publicDir: false,
     logLevel: 'warn',
     resolve: { alias: ALIAS },
     build: {
@@ -77,6 +78,10 @@ async function buildPage(name, watch) {
   await viteBuild({
     root: pageRoot,
     base: './',
+    // Runtime assets are copied explicitly below. Do not let Vite copy every
+    // file from the repository's public directory into the extension package
+    // (including store-listing screenshots).
+    publicDir: false,
     configFile: false,
     logLevel: 'warn',
     resolve: { alias: ALIAS },
@@ -109,6 +114,23 @@ function copyDir(from, to) {
   cpSync(from, to, { recursive: true });
 }
 
+function validateLocaleMessages() {
+  const localesDir = resolve(ROOT, 'public/_locales');
+  for (const locale of readdirSync(localesDir)) {
+    const file = join(localesDir, locale, 'messages.json');
+    if (!existsSync(file)) continue;
+    const messages = JSON.parse(readFileSync(file, 'utf8'));
+    for (const [key, message] of Object.entries(messages)) {
+      // Chrome substitutions are written as $1, $2, etc. A closing `$` makes
+      // Chrome treat the token as a named variable and reject the extension if
+      // it is not declared in `placeholders`.
+      if (typeof message?.message === 'string' && /\$\d+\$/.test(message.message)) {
+        throw new Error(`Invalid i18n substitution in ${locale}/${key}`);
+      }
+    }
+  }
+}
+
 function walk(dir, base = dir, out = {}) {
   for (const name of readdirSync(dir)) {
     const full = join(dir, name);
@@ -131,6 +153,7 @@ function zipDir(dir, name) {
 /* ---------------------------------- main ----------------------------------- */
 
 async function main() {
+  validateLocaleMessages();
   const config = await loadConfig();
   const target = getArg('target') ?? 'chrome';
   const watch = has('watch');
