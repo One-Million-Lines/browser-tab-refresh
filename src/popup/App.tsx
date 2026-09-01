@@ -16,6 +16,8 @@ import {
 import { formatDuration, formatClock, statusLabel, statusTone, jobSummary, monitorSummary } from '../ui/format';
 import { t } from '../shared/i18n';
 import { RELEASE_VERSION } from '../config';
+import { recordUsage, shouldPromptForReview } from '../ui/review';
+import { ReviewPrompt } from './ReviewPrompt';
 
 type Unit = 'seconds' | 'minutes' | 'hours';
 const UNIT_MS: Record<Unit, number> = { seconds: 1000, minutes: 60_000, hours: 3_600_000 };
@@ -27,11 +29,13 @@ type FeedbackType = 'bug' | 'suggestion' | 'praise' | 'other';
 export function App() {
   const [state, setState] = useState<CurrentTabState | null>(null);
   const [loading, setLoading] = useState(true);
+  const [showReview, setShowReview] = useState(false);
 
   const refresh = async () => {
     const s = await getCurrentTabState();
     setState(s);
     setLoading(false);
+    setShowReview(await shouldPromptForReview());
   };
 
   useEffect(() => {
@@ -53,6 +57,7 @@ export function App() {
         <SetupView state={state} onStarted={refresh} />
       )}
       <Footer />
+      {showReview && <ReviewPrompt onClose={() => setShowReview(false)} />}
     </div>
   );
 }
@@ -122,6 +127,7 @@ function SetupView({ state, onStarted }: { state: CurrentTabState; onStarted: ()
         target,
       };
       await createJob(payload);
+      void recordUsage();
       if (target === 'current') {
         onStarted();
       } else {
