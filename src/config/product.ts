@@ -1,6 +1,6 @@
 /** Product identity and release metadata. Manifests are generated, not hand-edited. */
 
-export const RELEASE_VERSION = '1.2.2';
+export const RELEASE_VERSION = '1.2.3';
 
 // `chrome.offscreen`, the newest required API, shipped in Chrome 109. Keeping
 // this aligned with the actual API floor lets older Linux test runners install

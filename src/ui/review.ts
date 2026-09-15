@@ -12,7 +12,7 @@ import { RELEASE_VERSION } from '../config';
 export const REVIEW = {
   extensionId: 'browser-tab-refresh',
   /** Replace REPLACE_WITH_EXTENSION_ID with the published Chrome Web Store id. */
-  chromeStoreReviewUrl: 'https://chromewebstore.google.com/detail/REPLACE_WITH_EXTENSION_ID/reviews',
+  chromeStoreReviewUrl: 'https://chromewebstore.google.com/detail/apnhgfepnncllfbgaeaeockhghfhmihh/reviews',
   promptAfterUses: 3,
   feedbackEndpoint: 'https://api.onemillionlines.com/api/extension-feedback',
 } as const;
