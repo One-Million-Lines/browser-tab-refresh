@@ -24,3 +24,6 @@ stats.html
 test-results/
 playwright-report/
 .cache/
+
+# TypeScript build cache
+*.tsbuildinfo

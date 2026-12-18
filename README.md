@@ -48,7 +48,7 @@ requests** from the extension. Your configuration, captured values, and history 
 ## Install (unpacked, for development)
 
 ```bash
-npm install
+npm ci --include=dev
 npm run build
 ```
 
