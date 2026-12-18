@@ -1,6 +1,6 @@
 {
   "name": "browser-tab-refresh",
-  "version": "1.2.3",
+  "version": "1.2.4",
   "private": true,
   "description": "AutoRefreshPage — auto refresh tabs, monitor page changes, and get local alerts when text, numbers, prices, or elements change. 100% local, no account, no server.",
   "license": "MIT",
@@ -29,17 +29,17 @@
     "release:major": "node scripts/release.mjs major"
   },
   "dependencies": {
-    "preact": "^10.24.3"
+    "preact": "^11.3.0"
   },
   "devDependencies": {
-    "@playwright/test": "^1.62.1",
-    "@preact/preset-vite": "^2.9.1",
-    "@types/chrome": "^0.0.278",
-    "esbuild": "^0.24.0",
-    "fflate": "^0.8.2",
-    "jsdom": "^25.0.1",
-    "typescript": "^5.6.3",
-    "vite": "^5.4.10",
-    "vitest": "^2.1.4"
+    "@playwright/test": "^1.66.1",
+    "@preact/preset-vite": "^2.10.6",
+    "@types/chrome": "^0.3.10",
+    "esbuild": "^0.28.2",
+    "fflate": "^0.8.4",
+    "jsdom": "^31.3.0",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.4",
+    "vitest": "^5.1.2"
   }
 }
